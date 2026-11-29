@@ -306,9 +306,47 @@
       "score": 4.96
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Politics & Government",
+      "title": "Spanish election turnout hits 45.74% by 2 pm, highest on record at this hour",
+      "summary": "Turnout at 2 pm in 2023 was 40.48%. Higher mobilisation is expected for these polarised elections. This site gives live updates on official turnout for the 29N elections.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
+      "date": "2026-11-29T15:34:08+00:00",
+      "age": 0.049127518055555555,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Spanish election turnout hits 45.74% by 2 pm, highest on record at this hour",
+          "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
+          "date": "2026-11-29T15:34:08+00:00"
+        },
+        {
+          "name": "Politico Europe",
+          "title": "Spanish election turnout hits record high — live updates",
+          "url": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-11-29T15:18:33+00:00"
+        },
+        {
+          "name": "Politico Europe",
+          "title": "Record turnout in pivotal Spanish election",
+          "url": "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-11-29T14:27:07+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 7.5,
+      "expanded": "By 2 pm on election day, voter turnout in Spain reached 45.74 %, the highest recorded at that hour in 2023 when it was 40.48 %. The figure is being tracked live as the country votes in a highly polarized contest.",
+      "why": "Higher early turnout may influence the outcome of the tightly contested election, affecting the balance of power between the ruling Socialists and the opposition People’s Party.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "ScienceDaily: ParseError: junk after document element: line 440, column 46",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-11-29T16:37:04.859049+01:00"
 }
