@@ -1,65 +1,139 @@
 {
-  "edition_date": "2026-11-29",
-  "generated_at": "2026-11-29T06:43:15.600706+01:00",
+  "edition_date": "2026-11-30",
+  "generated_at": "2026-11-30T06:56:16.679888+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
       "cat": "Politics & Government",
-      "title": "Spain votes as far right eyes first government role in half a century",
-      "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
-      "date": "2026-11-29T04:50:30+00:00",
-      "age": 0.8793335330555556,
+      "title": "Spain's conservatives and far-right win general election",
+      "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results mark an end to Pedro Sanchez's leftist leadership.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-11-29T23:16:00+00:00",
+      "age": 6.671299972777778,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "Spain votes as far right eyes first government role in half a century",
-          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
-          "date": "2026-11-29T04:50:30+00:00"
+          "name": "Deutsche Welle",
+          "title": "Spain's conservatives and far-right win general election",
+          "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-11-29T23:16:00+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
+          "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+          "date": "2026-11-29T22:30:29+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
+          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+          "date": "2026-11-29T18:00:48+00:00"
+        },
+        {
+          "name": "CBC News",
+          "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
+          "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss",
+          "date": "2026-11-29T16:35:25+00:00"
+        }
+      ],
+      "source_count": 4,
+      "malta_relevant": false,
+      "score": 12.81,
+      "expanded": "Spain’s general election resulted in a combined majority for the mainstream conservative People’s Party and the far‑right Vox, ending Pedro Sánchez’s left‑wing government. Alberto Núñez Feijóo of the People’s Party is expected to become prime minister if the two parties form a coalition.",
+      "why": "The shift signals a move away from left‑leaning policies and could alter Spain’s domestic and European policy direction.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Spanish general election 2026: live results",
+      "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+      "date": "2026-11-29T22:19:43+00:00",
+      "age": 7.609355528333333,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Spanish general election 2026: live results",
+          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+          "date": "2026-11-29T22:19:43+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 8.29
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+      "summary": "the victory of the People’s party (PP) and Vox in Spain’s general election as a signal of a “patriotic wave” set to sweep across the continent, as they look ahead to major elections in some of the EU’s largest countries over the next 12 months.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "date": "2026-11-30T03:17:40+00:00",
+      "age": 2.643522195,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+          "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+          "date": "2026-11-30T03:17:40+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "Why Spain's election is so important",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T08:41:47+00:00"
         },
         {
           "name": "Deutsche Welle",
           "title": "As Spain votes, what could change for Europe?",
           "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-xml-mrss",
           "date": "2026-11-28T11:24:00+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Spain to vote in election that could put far right in power for first time since Franco",
-          "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-          "date": "2026-11-28T11:00:39+00:00"
         }
       ],
       "source_count": 3,
       "malta_relevant": false,
-      "score": 9.98,
-      "expanded": "Spain held a snap general election on Sunday after Prime Minister Pedro Sánchez called the vote following a failed attempt to pass emergency housing legislation. The election could bring the far‑right Vox party into government for the first time since the 1975 transition, with the conservative People's Party likely needing Vox’s support to form a majority.",
-      "why": "A shift to the right in Spain could influence EU positions on migration, defense, and the Gaza conflict.",
+      "score": 7.93,
+      "expanded": "Spain’s general election resulted in a right‑wing majority for the People’s Party and Vox, ending Pedro Sánchez’s government. The victory is being hailed by European right‑wing leaders, including Marine Le Pen, who view it as evidence of a growing “patriotic wave” across the EU.",
+      "why": "It signals a shift in Spain’s policy on migration, defense and the Gaza conflict, and may influence upcoming elections in other major EU states.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Major World Events",
-      "title": "Four votes, one treaty and Australia's bid to turn the tide against China",
-      "summary": "The Australian government has created calmer waters in the Pacific amid domestic headwinds, with the \"permanent contest\" against China taking an unexpected turn.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-11-29/australia-creates-unexpected-turn-in-pacific-power-contest/107390394",
-      "date": "2026-11-28T18:00:00+00:00",
-      "age": 11.721000199722223,
+      "title": "Spain votes en masse as right eyes end of the Sanchez era",
+      "summary": "Oscar Martinez Tapla, political scientist currently serving as Academic Director of the Bachelor in Political Science IE University, is our guest.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/spain-votes-en-masse-as-right-eyes-end-of-the-sanchez-era",
+      "date": "2026-11-29T17:32:10+00:00",
+      "age": 12.401855528333334,
       "sources": [
         {
-          "name": "ABC News Australia",
-          "title": "Four votes, one treaty and Australia's bid to turn the tide against China",
-          "url": "https://www.abc.net.au/news/2026-11-29/australia-creates-unexpected-turn-in-pacific-power-contest/107390394",
-          "date": "2026-11-28T18:00:00+00:00"
+          "name": "France 24",
+          "title": "Spain votes en masse as right eyes end of the Sanchez era",
+          "url": "https://www.france24.com/en/spain-votes-en-masse-as-right-eyes-end-of-the-sanchez-era",
+          "date": "2026-11-29T17:32:10+00:00"
+        },
+        {
+          "name": "NPR",
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+          "date": "2026-11-29T09:38:16+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Spain vote count under way in election that could see right unseat Sanchez",
+          "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
+          "date": "2026-11-29T20:23:22+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 9.67,
-      "expanded": "The Australian government has taken steps to calm tensions in the Pacific, despite domestic challenges, and the ongoing rivalry with China has shifted in an unexpected way.",
-      "why": "",
+      "score": 6.16,
+      "expanded": "Spain held a national election in which the right‑wing coalition is positioned to potentially unseat Prime Minister Pedro Sánchez, who is currently fighting to retain his position.",
+      "why": "The outcome could mark a significant shift in Spanish politics, ending Sánchez’s tenure.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
@@ -70,7 +144,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T23:41:19+00:00",
-      "age": 6.032389088611111,
+      "age": 30.249355528333336,
       "sources": [
         {
           "name": "BBC News",
@@ -81,7 +155,7 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.83
+      "score": 6.16
     },
     {
       "cat": "Crime, War & Justice",
@@ -90,7 +164,7 @@
       "source": "PBS NewsHour",
       "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
       "date": "2026-11-28T22:57:54+00:00",
-      "age": 6.756000199722222,
+      "age": 30.972966639444447,
       "sources": [
         {
           "name": "PBS NewsHour",
@@ -101,7 +175,7 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.81,
+      "score": 6.14,
       "expanded": "The Supreme Court is set to rule on whether bans on assault weapons conflict with the Second Amendment. Nicole Hockley, grieving the death of her 6‑year‑old son Dylan, carried a photo of him—shot by an AR‑15‑style rifle—at the Connecticut Capitol.",
       "why": "The Court’s decision will shape federal gun‑control policy and the legal status of assault‑style firearms.",
       "story_so_far": "",
@@ -109,244 +183,165 @@
     },
     {
       "cat": "Major World Events",
-      "title": "How sifting through sewage could help scientists spot the next pandemic",
-      "summary": "Swiss scientists already use wastewater testing to detect flu, COVID-19 and RSV. Next, they want to use it to flag unknown threats.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/28/how-sifting-through-sewage-could-help-scientists-spot-the-next-pandemic",
-      "date": "2026-11-28T07:00:47+00:00",
-      "age": 22.707944644166666,
+      "title": "Switzerland votes to ease strict arms export rules",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T14:09:46+00:00",
+      "age": 15.775188861666667,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "How sifting through sewage could help scientists spot the next pandemic",
-          "url": "https://www.euronews.com/2026/11/28/how-sifting-through-sewage-could-help-scientists-spot-the-next-pandemic",
-          "date": "2026-11-28T07:00:47+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.37,
-      "expanded": "Swiss researchers use wastewater analysis to detect flu, COVID‑19 and RSV, and are now aiming to extend the method to identify unknown viral threats.",
-      "why": "Early detection of emerging pathogens could enable faster public health responses.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-      "summary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-      "date": "2026-11-29T00:25:48+00:00",
-      "age": 5.291000199722221,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-          "date": "2026-11-29T00:25:48+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.85
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-      "summary": "oys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California , on Saturday morning, according to the United States Geological Survey (USGS), triggering more than 40 aftershocks.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-      "date": "2026-11-29T00:12:00+00:00",
-      "age": 5.521000199722222,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
-          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-          "date": "2026-11-29T00:12:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.85,
-      "expanded": "A magnitude‑5 earthquake struck the Manhattan Beach area of Los Angeles on Saturday morning, producing over 40 aftershocks. The Los Angeles Fire Department activated its earthquake response, sending crews from 106 stations to inspect buildings for damage. No injuries or structural damage were reported.",
-      "why": "The event prompted a large-scale emergency response, indicating the region’s vulnerability to seismic activity and the importance of preparedness.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Spain's Sanchez makes final appeal to voters before election",
-      "summary": "Spanish Prime Minister Pedro Sanchez told people to turn out in large numbers so the country does not go \"backwards.\" Polls suggest an end to his eight-year leftist leadership of Spain.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-11-28T00:51:00+00:00",
-      "age": 28.87100019972222,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Spain's Sanchez makes final appeal to voters before election",
-          "url": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-11-28T00:51:00+00:00"
+          "name": "BBC News",
+          "title": "Switzerland votes to ease strict arms export rules",
+          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-29T14:09:46+00:00"
         },
         {
-          "name": "Euronews",
-          "title": "Spain election 2026: What are voters worried about?",
-          "url": "https://www.euronews.com/video/2026/11/27/spain-election-2026-what-are-voters-worried-about",
-          "date": "2026-11-27T16:03:48+00:00"
+          "name": "Deutsche Welle",
+          "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
+          "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-11-29T09:32:00+00:00"
         }
       ],
       "source_count": 2,
       "malta_relevant": false,
-      "score": 5.7,
-      "expanded": "Spanish Prime Minister Pedro Sanchez urged voters to turn out in large numbers to prevent Spain from going \"backwards\" as polls indicate his eight‑year left‑wing government may end. Voters face choices between keeping the left in power or supporting Vox, with housing, living costs and immigration key concerns.",
-      "why": "The election could end Sanchez’s long rule and shift Spain’s political direction, affecting domestic policy and European relations.",
+      "score": 6.06,
+      "expanded": "Switzerland approved a referendum that relaxes its weapons export rules, allowing sales to 36 Western nations even if they are at war. The amendment passed with 54% support, marking a shift in the country’s longstanding neutrality stance.",
+      "why": "The change could enable Swiss arms to reach conflict zones, raising concerns about neutrality and international security.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Politics & Government",
-      "title": "Greek junior minister resigns amid public contracts controversy",
-      "summary": "Vangelis Liakos was put in post two weeks ago after another scandal led to a minister resigning from Kyriakos Mitsotakis's government.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-11-28T13:08:02+00:00",
-      "age": 16.587111310833333,
+      "cat": "Major World Events",
+      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+      "summary": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures reviewed by AFP on Sunday.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+      "date": "2026-11-30T03:51:47+00:00",
+      "age": 2.074911083888889,
       "sources": [
         {
-          "name": "Politico Europe",
-          "title": "Greek junior minister resigns amid public contracts controversy",
-          "url": "https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-11-28T13:08:02+00:00"
+          "name": "France 24",
+          "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+          "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+          "date": "2026-11-30T03:51:47+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.54
+      "score": 5.94
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+      "summary": "Clashes erupted between police and anti-government protesters in Albania's capital for a second consecutive day, on Sunday 29 November 2026. Demonstrators are demanding the resignation of Prime Minister Edi Rama.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+      "date": "2026-11-29T21:18:28+00:00",
+      "age": 8.630188861666667,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+          "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
+          "date": "2026-11-29T21:18:28+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Albania: Protesters call for PM resignation amid clashes",
+          "url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs",
+          "date": "2026-11-28T13:25:21+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.76,
+      "expanded": "In Tirana, Albania, police and anti‑government protesters clashed on Saturday and again on Sunday, 29 November 2026. Demonstrators demanded the resignation of Prime Minister Edi Rama.",
+      "why": "The sustained unrest signals growing public opposition to the current government.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Science & Technology",
-      "title": "Fiber-optic sensing unearths surprising complexity in small California earthquake",
-      "summary": "More than 20,000 earthquakes are located worldwide each year, but the vast majority of those are small—many too small to be felt by humans.",
+      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+      "summary": "An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage.",
       "source": "Phys.org",
-      "url": "https://phys.org/news/2026-11-fiber-optic-unearths-complexity-small.html",
-      "date": "2026-11-27T22:40:01+00:00",
-      "age": 31.054055755277776,
+      "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
+      "date": "2026-11-29T10:50:59+00:00",
+      "age": 19.088244417222224,
       "sources": [
         {
           "name": "Phys.org",
-          "title": "Fiber-optic sensing unearths surprising complexity in small California earthquake",
-          "url": "https://phys.org/news/2026-11-fiber-optic-unearths-complexity-small.html",
-          "date": "2026-11-27T22:40:01+00:00"
+          "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+          "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
+          "date": "2026-11-29T10:50:59+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.14,
-      "expanded": "Scientists used fiber‑optic sensing to study a small California earthquake, revealing that even minor quakes can have complex rupture patterns rather than simple, circular slips.",
-      "why": "",
+      "score": 5.47,
+      "expanded": "A preliminary magnitude‑5 earthquake struck Southern California on Saturday morning, according to USGS. No immediate injuries or significant damage were reported.",
+      "why": "The quake’s size and lack of damage suggest limited impact, but monitoring continues for aftershocks.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
-      "summary": "An airstrike in the Yemeni capital Sanaa early Saturday wounded at least 15 people, according to the Iran-backed Houthis, and another strike in a Red Sea port city ignited a fire at a power plant.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
-      "date": "2026-11-28T15:53:36+00:00",
-      "age": 13.82766686638889,
+      "title": "Duterte on ICC trial over Philippines drug war killings",
+      "summary": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+      "date": "2026-11-29T19:40:26+00:00",
+      "age": 10.264077750555556,
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
-          "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news",
-          "date": "2026-11-28T15:53:36+00:00"
+          "name": "Euronews",
+          "title": "Duterte on ICC trial over Philippines drug war killings",
+          "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
+          "date": "2026-11-29T19:40:26+00:00"
         },
         {
-          "name": "France 24",
-          "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
-          "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
-          "date": "2026-11-28T13:32:17+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Israeli strike kills two Doctors Without Borders staff in Gaza",
-          "url": "https://www.france24.com/en/israeli-strike-kills-two-doctors-without-borders-staff-in-gaza",
-          "date": "2026-11-28T11:23:55+00:00"
+          "name": "CBC News",
+          "title": "Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings",
+          "url": "https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918?cmp=rss",
+          "date": "2026-11-29T14:18:06+00:00"
         }
       ],
       "source_count": 2,
       "malta_relevant": false,
-      "score": 5.12,
-      "expanded": "Doctors Without Borders (MSF) reported that an Israeli airstrike on a clinic in Gaza City killed two of its staff members. The Israeli army described the deceased as Hamas “terrorists.” The incident prompted widespread condemnation, including from the UN’s World Health Organization.",
-      "why": "The killing of medical personnel in a conflict zone violates international humanitarian law and threatens the delivery of essential health services to civilians.",
+      "score": 5.21,
+      "expanded": "Former Philippine president Rodrigo Duterte is on trial at the International Criminal Court, accused of overseeing a campaign of extrajudicial killings during his anti‑drug crackdown, which prosecutors say amount to crimes against humanity.",
+      "why": "The trial could hold a former head of state accountable for widespread human‑rights violations.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Politics & Government",
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T04:12:53+00:00",
-      "age": 1.5062779775,
+      "title": "Spanish election may give far right power for first time since dictatorship",
+      "summary": "One of Europe's last leftist leaders has been defeated in Spain, where the conservative People's Party is expected to form a coalition with the far-right Vox party.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758",
+      "date": "2026-11-30T04:06:49+00:00",
+      "age": 1.8243555283333333,
       "sources": [
         {
-          "name": "BBC News",
-          "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-          "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29T04:12:53+00:00"
+          "name": "ABC News Australia",
+          "title": "Spanish election may give far right power for first time since dictatorship",
+          "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758",
+          "date": "2026-11-30T04:06:49+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.96
-    }
-  ],
-  "afternoon": [
-    {
-      "cat": "Politics & Government",
-      "title": "Spanish election turnout hits 45.74% by 2 pm, highest on record at this hour",
-      "summary": "Turnout at 2 pm in 2023 was 40.48%. Higher mobilisation is expected for these polarised elections. This site gives live updates on official turnout for the 29N elections.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
-      "date": "2026-11-29T15:34:08+00:00",
-      "age": 0.049127518055555555,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Spanish election turnout hits 45.74% by 2 pm, highest on record at this hour",
-          "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
-          "date": "2026-11-29T15:34:08+00:00"
-        },
-        {
-          "name": "Politico Europe",
-          "title": "Spanish election turnout hits record high — live updates",
-          "url": "https://www.politico.eu/article/spanish-election-2026-live-updates-spain-goes-to-polls/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-11-29T15:18:33+00:00"
-        },
-        {
-          "name": "Politico Europe",
-          "title": "Record turnout in pivotal Spanish election",
-          "url": "https://www.politico.eu/article/record-turnout-marks-pivotal-spanish-election-2026/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-11-29T14:27:07+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 7.5,
-      "expanded": "By 2 pm on election day, voter turnout in Spain reached 45.74 %, the highest recorded at that hour in 2023 when it was 40.48 %. The figure is being tracked live as the country votes in a highly polarized contest.",
-      "why": "Higher early turnout may influence the outcome of the tightly contested election, affecting the balance of power between the ruling Socialists and the opposition People’s Party.",
+      "score": 4.95,
+      "expanded": "Spain’s general election has seen the defeat of a long‑standing left‑wing leader, with the conservative People's Party projected to form a coalition with the far‑right Vox party.",
+      "why": "It could mark the first time the far right holds power in Spain since the dictatorship era.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
-    "ScienceDaily: ParseError: junk after document element: line 440, column 46",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-11-29T16:37:04.859049+01:00"
+  ]
 }
