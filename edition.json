@@ -340,8 +340,130 @@
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Health & Wellness",
+      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+      "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+      "date": "2026-11-30T12:34:53+00:00",
+      "age": 3.3434683930555558,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+          "date": "2026-11-30T12:34:53+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 11.91,
+      "expanded": "New research contests a Nobel Prize‑winning theory of hearing, showing that low‑frequency sounds cause synchronized vibrations in distant parts of the inner ear, a finding that could reshape our understanding of auditory processing.",
+      "why": "If confirmed, the discovery may lead to significant advances in cochlear implant technology.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-30T15:46:43+00:00",
+      "age": 0.14624617083333333,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-30T15:46:43+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "After election loss, Spanish Prime Minister Pedro Sánchez resigns as leader of the Socialist Party",
+          "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party",
+          "date": "2026-11-30T15:24:05+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+          "date": "2026-11-30T15:19:59+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Spain's Sanchez resigns as Socialist Party leader after election loss",
+          "url": "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss",
+          "date": "2026-11-30T14:53:54+00:00"
+        },
+        {
+          "name": "Al Jazeera English",
+          "title": "Spain’s Sanchez resigns as Socialist Party leader following election defeat",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss",
+          "date": "2026-11-30T13:00:09+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Spain's Pedro Sánchez quits as Socialist leader after bruising election loss, party says",
+          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
+          "date": "2026-11-30T10:59:25+00:00"
+        },
+        {
+          "name": "Politico Europe",
+          "title": "Spain’s Sánchez quits as Socialist leader after election defeat",
+          "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-11-30T10:56:41+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Spain’s benchmark stock index rises as right-wing parties win election majority",
+          "url": "https://www.euronews.com/2026/11/30/spains-benchmark-stock-index-rises-as-right-wing-parties-win-election-majority",
+          "date": "2026-11-30T09:51:51+00:00"
+        }
+      ],
+      "source_count": 7,
+      "malta_relevant": false,
+      "score": 8.0,
+      "expanded": "Spanish Prime Minister Pedro Sánchez has resigned as leader of the Socialist Party following a snap election in which his party lost its majority. The right‑wing People's Party, led by Alberto Núñez Feijóo, can secure a governing majority if it partners with the anti‑immigration Vox party.",
+      "why": "It marks the end of nearly a decade of progressive leadership in Spain and signals a shift toward a right‑wing coalition government.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami",
+      "summary": "A magnitude 7.4 earthquake rattled Alaska's Rat Islands Sunday evening but did not set off a tsunami.",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
+      "date": "2026-11-30T14:20:02+00:00",
+      "age": 1.5909683930555556,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "title": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami",
+          "url": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
+          "date": "2026-11-30T14:20:02+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Magnitude 7.4 earthquake in Bering Sea prompts tsunami warning in Alaska",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
+          "date": "2026-11-30T14:13:21+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 7.46,
+      "expanded": "A 7.4‑magnitude earthquake struck the Rat Islands in southwestern Alaska on Sunday evening, near the uninhabited island of Kiska in the Bering Sea. The quake did not trigger a tsunami.",
+      "why": "The event prompted a brief tsunami warning, but no tsunami occurred, indicating the quake’s impact was limited to seismic shaking.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-11-30T16:55:29.486198+01:00"
 }
