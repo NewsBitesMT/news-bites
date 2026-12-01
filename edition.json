@@ -308,9 +308,91 @@
       "score": 3.91
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Health & Wellness",
+      "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak",
+      "summary": "No vaccine or treatment is currently approved for the Bundibugyo strain of the virus that’s behind the current Ebola outbreak, which was declared just over six months ago and is the 17th recorded in the country.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
+      "date": "2026-12-01T12:53:01+00:00",
+      "age": 3.9204677205555556,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak",
+          "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
+          "date": "2026-12-01T12:53:01+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.89
+    },
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "Channel 4 board member resigns over Huw Edwards documentary",
+      "summary": "The resignation comes after criticism from sexual abuse survivors of the decision to air the programme.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T14:09:23+00:00",
+      "age": 2.647689942777778,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Channel 4 board member resigns over Huw Edwards documentary",
+          "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-01T14:09:23+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Channel 4 board member resigns over Huw Edwards documentary",
+          "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary",
+          "date": "2026-12-01T13:48:08+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 7.43,
+      "expanded": "Channel 4 board member Alex Burford resigned after the broadcaster decided to air a documentary about former BBC presenter Huw Edwards, who was convicted of indecent images of children. The resignation followed criticism from sexual‑abuse survivors and mounting backlash over the programme.",
+      "why": "The move highlights growing scrutiny of media coverage of sexual‑abuse cases and the impact of such programming on survivors.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "UN investigation says Israel committed war crimes of murder, forcible transfer in Lebanon",
+      "summary": "A UN investigation found on Tuesday that Israel committed war crimes in Lebanon this year, citing examples of the mass forcible transfer of people in the south and lethal drone strikes on civilians such as uniformed rescue workers.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/united-nations-investigation-lebanon-israel-war-crimes-9.7442964?cmp=rss",
+      "date": "2026-12-01T13:24:50+00:00",
+      "age": 3.390189942777778,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "UN investigation says Israel committed war crimes of murder, forcible transfer in Lebanon",
+          "url": "https://www.cbc.ca/news/world/united-nations-investigation-lebanon-israel-war-crimes-9.7442964?cmp=rss",
+          "date": "2026-12-01T13:24:50+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "Israel might have committed war crimes in Lebanon — UN",
+          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-01T11:58:00+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 7.41,
+      "expanded": "A UN human rights investigation concluded that Israel committed war crimes in Lebanon, citing mass forcible transfer of civilians in the south and lethal drone strikes that killed civilians, including uniformed rescue workers. The UN said it had reasonable grounds to believe these violations occurred.",
+      "why": "The findings could influence international accountability and diplomatic relations between Israel and Lebanon, and may affect future UN actions or sanctions.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
     "Literary Hub: ParseError: not well-formed (invalid token): line 264, column 28"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-01T17:48:14.683782+01:00"
 }
