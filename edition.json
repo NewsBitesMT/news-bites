@@ -1,346 +1,8 @@
 {
-  "edition_date": "2026-11-30",
-  "generated_at": "2026-11-30T06:56:16.679888+01:00",
+  "edition_date": "2026-12-01",
+  "generated_at": "2026-12-01T08:01:17.655347+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
-    {
-      "cat": "Politics & Government",
-      "title": "Spain's conservatives and far-right win general election",
-      "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results mark an end to Pedro Sanchez's leftist leadership.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-11-29T23:16:00+00:00",
-      "age": 6.671299972777778,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Spain's conservatives and far-right win general election",
-          "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-11-29T23:16:00+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
-          "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
-          "date": "2026-11-29T22:30:29+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Conservative and far-right parties win Spain's national election, defeating Pedro Sánchez",
-          "url": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
-          "date": "2026-11-29T18:00:48+00:00"
-        },
-        {
-          "name": "CBC News",
-          "title": "Conservative, far-right parties defeat Socialist PM in Spain's election",
-          "url": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss",
-          "date": "2026-11-29T16:35:25+00:00"
-        }
-      ],
-      "source_count": 4,
-      "malta_relevant": false,
-      "score": 12.81,
-      "expanded": "Spain’s general election resulted in a combined majority for the mainstream conservative People’s Party and the far‑right Vox, ending Pedro Sánchez’s left‑wing government. Alberto Núñez Feijóo of the People’s Party is expected to become prime minister if the two parties form a coalition.",
-      "why": "The shift signals a move away from left‑leaning policies and could alter Spain’s domestic and European policy direction.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Spanish general election 2026: live results",
-      "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-      "date": "2026-11-29T22:19:43+00:00",
-      "age": 7.609355528333333,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Spanish general election 2026: live results",
-          "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-          "date": "2026-11-29T22:19:43+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 8.29
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-      "summary": "the victory of the People’s party (PP) and Vox in Spain’s general election as a signal of a “patriotic wave” set to sweep across the continent, as they look ahead to major elections in some of the EU’s largest countries over the next 12 months.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
-      "date": "2026-11-30T03:17:40+00:00",
-      "age": 2.643522195,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
-          "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
-          "date": "2026-11-30T03:17:40+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "Why Spain's election is so important",
-          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29T08:41:47+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "As Spain votes, what could change for Europe?",
-          "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-11-28T11:24:00+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 7.93,
-      "expanded": "Spain’s general election resulted in a right‑wing majority for the People’s Party and Vox, ending Pedro Sánchez’s government. The victory is being hailed by European right‑wing leaders, including Marine Le Pen, who view it as evidence of a growing “patriotic wave” across the EU.",
-      "why": "It signals a shift in Spain’s policy on migration, defense and the Gaza conflict, and may influence upcoming elections in other major EU states.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Spain votes en masse as right eyes end of the Sanchez era",
-      "summary": "Oscar Martinez Tapla, political scientist currently serving as Academic Director of the Bachelor in Political Science IE University, is our guest.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/spain-votes-en-masse-as-right-eyes-end-of-the-sanchez-era",
-      "date": "2026-11-29T17:32:10+00:00",
-      "age": 12.401855528333334,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Spain votes en masse as right eyes end of the Sanchez era",
-          "url": "https://www.france24.com/en/spain-votes-en-masse-as-right-eyes-end-of-the-sanchez-era",
-          "date": "2026-11-29T17:32:10+00:00"
-        },
-        {
-          "name": "NPR",
-          "title": "Spaniards vote in contentious election that could see far-right gains",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-          "date": "2026-11-29T09:38:16+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Spain vote count under way in election that could see right unseat Sanchez",
-          "url": "https://www.france24.com/en/spain-vote-count-under-way-in-election-that-could-see-right-unseat-sanchez",
-          "date": "2026-11-29T20:23:22+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.16,
-      "expanded": "Spain held a national election in which the right‑wing coalition is positioned to potentially unseat Prime Minister Pedro Sánchez, who is currently fighting to retain his position.",
-      "why": "The outcome could mark a significant shift in Spanish politics, ending Sánchez’s tenure.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Health & Wellness",
-      "title": "Investigation under way into E.coli outbreak linked to nursery",
-      "summary": "The Public Health Agency is managing the outbreak, but did not confirm how many children have been affected.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T23:41:19+00:00",
-      "age": 30.249355528333336,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Investigation under way into E.coli outbreak linked to nursery",
-          "url": "https://www.bbc.co.uk/news/articles/c3j4ryq2nv4zo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-28T23:41:19+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.16
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-      "summary": "Nicole Hockley was still in a fog of grief when she carried a photo of her 6-year-old son Dylan to the Connecticut Capitol.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
-      "date": "2026-11-28T22:57:54+00:00",
-      "age": 30.972966639444447,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-          "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
-          "date": "2026-11-28T22:57:54+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.14,
-      "expanded": "The Supreme Court is set to rule on whether bans on assault weapons conflict with the Second Amendment. Nicole Hockley, grieving the death of her 6‑year‑old son Dylan, carried a photo of him—shot by an AR‑15‑style rifle—at the Connecticut Capitol.",
-      "why": "The Court’s decision will shape federal gun‑control policy and the legal status of assault‑style firearms.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T14:09:46+00:00",
-      "age": 15.775188861666667,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Switzerland votes to ease strict arms export rules",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-29T14:09:46+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
-          "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-11-29T09:32:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.06,
-      "expanded": "Switzerland approved a referendum that relaxes its weapons export rules, allowing sales to 36 Western nations even if they are at war. The amendment passed with 54% support, marking a shift in the country’s longstanding neutrality stance.",
-      "why": "The change could enable Swiss arms to reach conflict zones, raising concerns about neutrality and international security.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-      "summary": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures reviewed by AFP on Sunday.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-      "date": "2026-11-30T03:51:47+00:00",
-      "age": 2.074911083888889,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-          "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-          "date": "2026-11-30T03:51:47+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.94
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
-      "summary": "Clashes erupted between police and anti-government protesters in Albania's capital for a second consecutive day, on Sunday 29 November 2026. Demonstrators are demanding the resignation of Prime Minister Edi Rama.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
-      "date": "2026-11-29T21:18:28+00:00",
-      "age": 8.630188861666667,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
-          "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
-          "date": "2026-11-29T21:18:28+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "Albania: Protesters call for PM resignation amid clashes",
-          "url": "https://www.euronews.com/2026/11/28/albania-protesters-call-for-pm-resignation-amid-clashs",
-          "date": "2026-11-28T13:25:21+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.76,
-      "expanded": "In Tirana, Albania, police and anti‑government protesters clashed on Saturday and again on Sunday, 29 November 2026. Demonstrators demanded the resignation of Prime Minister Edi Rama.",
-      "why": "The sustained unrest signals growing public opposition to the current government.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-      "summary": "An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
-      "date": "2026-11-29T10:50:59+00:00",
-      "age": 19.088244417222224,
-      "sources": [
-        {
-          "name": "Phys.org",
-          "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-          "url": "https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html",
-          "date": "2026-11-29T10:50:59+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.47,
-      "expanded": "A preliminary magnitude‑5 earthquake struck Southern California on Saturday morning, according to USGS. No immediate injuries or significant damage were reported.",
-      "why": "The quake’s size and lack of damage suggest limited impact, but monitoring continues for aftershocks.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Duterte on ICC trial over Philippines drug war killings",
-      "summary": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-      "date": "2026-11-29T19:40:26+00:00",
-      "age": 10.264077750555556,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Duterte on ICC trial over Philippines drug war killings",
-          "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-          "date": "2026-11-29T19:40:26+00:00"
-        },
-        {
-          "name": "CBC News",
-          "title": "Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings",
-          "url": "https://www.cbc.ca/news/world/philippines-duterte-icc-trial-9.7440918?cmp=rss",
-          "date": "2026-11-29T14:18:06+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 5.21,
-      "expanded": "Former Philippine president Rodrigo Duterte is on trial at the International Criminal Court, accused of overseeing a campaign of extrajudicial killings during his anti‑drug crackdown, which prosecutors say amount to crimes against humanity.",
-      "why": "The trial could hold a former head of state accountable for widespread human‑rights violations.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Spanish election may give far right power for first time since dictatorship",
-      "summary": "One of Europe's last leftist leaders has been defeated in Spain, where the conservative People's Party is expected to form a coalition with the far-right Vox party.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758",
-      "date": "2026-11-30T04:06:49+00:00",
-      "age": 1.8243555283333333,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Spanish election may give far right power for first time since dictatorship",
-          "url": "https://www.abc.net.au/news/2026-11-30/spain-election-results-may-bring-far-right-party-into-coalition/107441758",
-          "date": "2026-11-30T04:06:49+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.95,
-      "expanded": "Spain’s general election has seen the defeat of a long‑standing left‑wing leader, with the conservative People's Party projected to form a coalition with the far‑right Vox party.",
-      "why": "It could mark the first time the far right holds power in Spain since the dictatorship era.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    }
-  ],
-  "afternoon": [
     {
       "cat": "Health & Wellness",
       "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
@@ -348,7 +10,7 @@
       "source": "ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
       "date": "2026-11-30T12:34:53+00:00",
-      "age": 3.3434683930555558,
+      "age": 18.44018204361111,
       "sources": [
         {
           "name": "ScienceDaily",
@@ -359,33 +21,21 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 11.91,
-      "expanded": "New research contests a Nobel Prize‑winning theory of hearing, showing that low‑frequency sounds cause synchronized vibrations in distant parts of the inner ear, a finding that could reshape our understanding of auditory processing.",
-      "why": "If confirmed, the discovery may lead to significant advances in cochlear implant technology.",
+      "score": 11.49,
+      "expanded": "New research shows low‑frequency sounds cause synchronized vibrations in distant parts of the inner ear, challenging the Nobel‑Prize‑winning theory that hearing relies on localized vibrations.",
+      "why": "If confirmed, this could reshape hearing science and improve cochlear implant design.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Politics & Government",
-      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30T15:46:43+00:00",
-      "age": 0.14624617083333333,
+      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+      "summary": "election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path toward progress.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
+      "date": "2026-11-30T15:19:59+00:00",
+      "age": 15.688515376944446,
       "sources": [
-        {
-          "name": "BBC News",
-          "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
-          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-30T15:46:43+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "After election loss, Spanish Prime Minister Pedro Sánchez resigns as leader of the Socialist Party",
-          "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party",
-          "date": "2026-11-30T15:24:05+00:00"
-        },
         {
           "name": "The Guardian",
           "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
@@ -393,77 +43,274 @@
           "date": "2026-11-30T15:19:59+00:00"
         },
         {
-          "name": "France 24",
-          "title": "Spain's Sanchez resigns as Socialist Party leader after election loss",
-          "url": "https://www.france24.com/en/video/20261130-spain-s-sanchez-resigns-as-socialist-party-leader-after-election-loss",
-          "date": "2026-11-30T14:53:54+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "Spain’s Sanchez resigns as Socialist Party leader following election defeat",
-          "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss",
-          "date": "2026-11-30T13:00:09+00:00"
-        },
-        {
           "name": "Euronews",
           "title": "Spain's Pedro Sánchez quits as Socialist leader after bruising election loss, party says",
           "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
           "date": "2026-11-30T10:59:25+00:00"
-        },
-        {
-          "name": "Politico Europe",
-          "title": "Spain’s Sánchez quits as Socialist leader after election defeat",
-          "url": "https://www.politico.eu/article/spain-sanchez-resigns-socialist-leader-after-election-defeat/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-11-30T10:56:41+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "Spain’s benchmark stock index rises as right-wing parties win election majority",
-          "url": "https://www.euronews.com/2026/11/30/spains-benchmark-stock-index-rises-as-right-wing-parties-win-election-majority",
-          "date": "2026-11-30T09:51:51+00:00"
         }
       ],
-      "source_count": 7,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 8.0,
-      "expanded": "Spanish Prime Minister Pedro Sánchez has resigned as leader of the Socialist Party following a snap election in which his party lost its majority. The right‑wing People's Party, led by Alberto Núñez Feijóo, can secure a governing majority if it partners with the anti‑immigration Vox party.",
-      "why": "It marks the end of nearly a decade of progressive leadership in Spain and signals a shift toward a right‑wing coalition government.",
+      "score": 11.06,
+      "expanded": "Pedro Sánchez announced his resignation as leader of Spain’s Socialist Workers’ Party after the party lost its majority in a snap election, ending his eight‑year tenure. He said he would remain active for causes of equality and progress.",
+      "why": "The loss ends Sánchez’s era and signals a shift to right‑wing governance in Spain.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "date": "2026-12-01T06:21:51+00:00",
+      "age": 0.6574042658333333,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "date": "2026-12-01T06:21:51+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.98,
+      "expanded": "The Canadian government reported detecting unauthorized activity in its networks that appears to involve artificial intelligence tools, and warned that some public websites and services could go offline.",
+      "why": "It indicates a potential AI‑driven cyber threat targeting government infrastructure, raising concerns about service availability and national security.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
+      "summary": "The disclosures follow an AI-assisted attack on the European Commission, highlighting a growing threat to public institutions as attackers use the technology to find and exploit security weaknesses faster.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+      "date": "2026-12-01T04:02:49+00:00",
+      "age": 2.9746264880555553,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
+          "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+          "date": "2026-12-01T04:02:49+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.92
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
+      "summary": "ly news podcast Anthony Albanese has sought to hose down concerns over federal Labor’s performance by distancing himself from the party’s disastrous defeat in the Victorian election, saying the outcome was a “referendum” on the state government.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
+      "date": "2026-12-01T01:55:08+00:00",
+      "age": 5.102682043611111,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
+          "date": "2026-12-01T01:55:08+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.86,
+      "expanded": "Prime Minister Anthony Albanese said the Victorian election loss was a ‘referendum’ on the state government and that the 12‑year‑old Victorian Labor administration was ‘not a positive for us’ during the 2025 federal election. He used the result to distance federal Labor from the state party’s performance.",
+      "why": "It signals a strategic shift by the federal party to separate itself from the state government’s record, potentially affecting future electoral strategy and public perception of Labor’s national leadership.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Science & Technology",
-      "title": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami",
-      "summary": "A magnitude 7.4 earthquake rattled Alaska's Rat Islands Sunday evening but did not set off a tsunami.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
-      "date": "2026-11-30T14:20:02+00:00",
-      "age": 1.5909683930555556,
+      "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+      "summary": "Foreign minister says Canada's trade portal was temporarily suspended following a security breach.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+      "date": "2026-12-01T04:01:01+00:00",
+      "age": 3.0046264880555555,
       "sources": [
         {
-          "name": "Phys.org",
-          "title": "A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami",
-          "url": "https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html",
-          "date": "2026-11-30T14:20:02+00:00"
+          "name": "Al Jazeera English",
+          "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+          "date": "2026-12-01T04:01:01+00:00"
         },
         {
           "name": "The Guardian",
-          "title": "Magnitude 7.4 earthquake in Bering Sea prompts tsunami warning in Alaska",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
-          "date": "2026-11-30T14:13:21+00:00"
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "date": "2026-12-01T03:19:08+00:00"
         }
       ],
       "source_count": 2,
       "malta_relevant": false,
-      "score": 7.46,
-      "expanded": "A 7.4‑magnitude earthquake struck the Rat Islands in southwestern Alaska on Sunday evening, near the uninhabited island of Kiska in the Bering Sea. The quake did not trigger a tsunami.",
-      "why": "The event prompted a brief tsunami warning, but no tsunami occurred, indicating the quake’s impact was limited to seismic shaking.",
+      "score": 6.42,
+      "expanded": "Canada’s government has detected AI‑enabled cyberattacks on its digital networks, including a temporary suspension of its trade portal. Officials warn that several public websites and services could be taken offline as security patches are applied.",
+      "why": "The attacks could disrupt access to government services and trade information, highlighting growing risks from AI‑driven hacking.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "Comment | A chance discovery in a museum’s storage room changed my life",
+      "summary": "How a misidentified portrait led to an art-historical revelation and a new life in Scotland",
+      "source": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/11/30/chance-discovery-museums-storage-room-changed-my-life",
+      "date": "2026-11-30T16:20:14+00:00",
+      "age": 14.684348710277778,
+      "sources": [
+        {
+          "name": "The Art Newspaper",
+          "title": "Comment | A chance discovery in a museum’s storage room changed my life",
+          "url": "https://www.theartnewspaper.com/2026/11/30/chance-discovery-museums-storage-room-changed-my-life",
+          "date": "2026-11-30T16:20:14+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.59
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "News Wrap: College Board investigating 'sophisticated AI' cyberattack",
+      "summary": "ck that exposed some user data, the Supreme Court heard arguments on whether school employees can sue their employers directly under Title IX and former Philippines President Duterte pleaded not guilty to three counts of crimes against humanity.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack",
+      "date": "2026-11-30T23:50:41+00:00",
+      "age": 7.176848710277778,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "News Wrap: College Board investigating 'sophisticated AI' cyberattack",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack",
+          "date": "2026-11-30T23:50:41+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.8
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
+      "summary": "The British leader wants a global pact on the technology when his country takes over the G20 presidency next year.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
+      "date": "2026-11-30T16:56:02+00:00",
+      "age": 14.087682043611112,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
+          "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
+          "date": "2026-11-30T16:56:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.61
+    },
+    {
+      "cat": "Major World Events",
+      "title": "North Korea's Kim Jong Un arrives in China",
+      "summary": "Kim's armored train pulled into Beijing Railway Station. The North Korean leader is expected to meet Chinese President Xi Jinping during the state visit.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-01T06:49:00+00:00",
+      "age": 0.20490426583333332,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "North Korea's Kim Jong Un arrives in China",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-01T06:49:00+00:00"
+        },
+        {
+          "name": "Al Jazeera English",
+          "title": "North Korea’s Kim Jong Un travels to China for first state visit",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+          "date": "2026-12-01T05:15:15+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "North Korea's Kim Jong-un arrives in China for first state visit with Xi Jinping",
+          "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
+          "date": "2026-12-01T04:49:15+00:00"
+        },
+        {
+          "name": "NPR",
+          "title": "North Korea's Kim Jong Un heads to China for first state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "date": "2026-12-01T01:47:24+00:00"
+        },
+        {
+          "name": "NPR",
+          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+          "date": "2026-11-30T08:40:34+00:00"
+        }
+      ],
+      "source_count": 4,
+      "malta_relevant": false,
+      "score": 3.99,
+      "expanded": "North Korean leader Kim Jong Un arrived in Beijing on a state visit, arriving by armored train at the railway station. He is scheduled to meet Chinese President Xi Jinping to discuss bilateral relations, regional issues and strategic trust.",
+      "why": "The visit marks a rare high‑level engagement between North Korea and China, potentially influencing regional security dynamics and diplomatic efforts involving the United States.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Brother of one of four friends killed in crash shares indescribable heartbreak",
+      "summary": "Jackson Zenke says his world will never be the same after his 18-year-old brother and three friends died in a car crash in the Lockyer Valley on Sunday.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-01/families-grieve-four-friends-killed-lockyer-valley-car-crash/107446512",
+      "date": "2026-12-01T04:18:45+00:00",
+      "age": 2.7090709325,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Brother of one of four friends killed in crash shares indescribable heartbreak",
+          "url": "https://www.abc.net.au/news/2026-12-01/families-grieve-four-friends-killed-lockyer-valley-car-crash/107446512",
+          "date": "2026-12-01T04:18:45+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 3.92,
+      "expanded": "Jackson Zenke, 18, was killed in a car crash in Lockyer Valley on Sunday along with three friends. His brother says the loss will forever change his life.",
+      "why": "The incident highlights the tragic impact of road accidents on young lives.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Tankers on fire, bombs falling amid fears of return to US-Iran war",
+      "summary": "Attacks on ships in the Strait of Hormuz have reached record levels since the war began. With peace talks stalled and tit-for-tat attacks continuing, how close is the region to a return to all-out war?",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886",
+      "date": "2026-12-01T03:44:58+00:00",
+      "age": 3.2721264880555556,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Tankers on fire, bombs falling amid fears of return to US-Iran war",
+          "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886",
+          "date": "2026-12-01T03:44:58+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 3.91
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
-    "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-11-30T16:55:29.486198+01:00"
+    "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
+    "Literary Hub: ParseError: not well-formed (invalid token): line 264, column 28"
+  ]
 }
