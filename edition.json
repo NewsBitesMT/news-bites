@@ -1,314 +1,32 @@
 {
-  "edition_date": "2026-12-01",
-  "generated_at": "2026-12-01T08:01:17.655347+01:00",
+  "edition_date": "2026-12-02",
+  "generated_at": "2026-12-02T07:57:09.057542+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Health & Wellness",
-      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-      "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
-      "date": "2026-11-30T12:34:53+00:00",
-      "age": 18.44018204361111,
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-          "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
-          "date": "2026-11-30T12:34:53+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 11.49,
-      "expanded": "New research shows low‑frequency sounds cause synchronized vibrations in distant parts of the inner ear, challenging the Nobel‑Prize‑winning theory that hearing relies on localized vibrations.",
-      "why": "If confirmed, this could reshape hearing science and improve cochlear implant design.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
-      "summary": "election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path toward progress.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-      "date": "2026-11-30T15:19:59+00:00",
-      "age": 15.688515376944446,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-          "date": "2026-11-30T15:19:59+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "Spain's Pedro Sánchez quits as Socialist leader after bruising election loss, party says",
-          "url": "https://www.euronews.com/2026/11/30/spains-pedro-sanchez-quits-as-socialist-leader-after-brusing-election-loss-party-says",
-          "date": "2026-11-30T10:59:25+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 11.06,
-      "expanded": "Pedro Sánchez announced his resignation as leader of Spain’s Socialist Workers’ Party after the party lost its majority in a snap election, ending his eight‑year tenure. He said he would remain active for causes of equality and progress.",
-      "why": "The loss ends Sánchez’s era and signals a shift to right‑wing governance in Spain.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-      "date": "2026-12-01T06:21:51+00:00",
-      "age": 0.6574042658333333,
-      "sources": [
-        {
-          "name": "NPR",
-          "title": "Canadian government detects suspected AI-assisted cyberattack",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-          "date": "2026-12-01T06:21:51+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.98,
-      "expanded": "The Canadian government reported detecting unauthorized activity in its networks that appears to involve artificial intelligence tools, and warned that some public websites and services could go offline.",
-      "why": "It indicates a potential AI‑driven cyber threat targeting government infrastructure, raising concerns about service availability and national security.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
-      "summary": "The disclosures follow an AI-assisted attack on the European Commission, highlighting a growing threat to public institutions as attackers use the technology to find and exploit security weaknesses faster.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
-      "date": "2026-12-01T04:02:49+00:00",
-      "age": 2.9746264880555553,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
-          "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
-          "date": "2026-12-01T04:02:49+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.92
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
-      "summary": "ly news podcast Anthony Albanese has sought to hose down concerns over federal Labor’s performance by distancing himself from the party’s disastrous defeat in the Victorian election, saying the outcome was a “referendum” on the state government.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
-      "date": "2026-12-01T01:55:08+00:00",
-      "age": 5.102682043611111,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
-          "date": "2026-12-01T01:55:08+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.86,
-      "expanded": "Prime Minister Anthony Albanese said the Victorian election loss was a ‘referendum’ on the state government and that the 12‑year‑old Victorian Labor administration was ‘not a positive for us’ during the 2025 federal election. He used the result to distance federal Labor from the state party’s performance.",
-      "why": "It signals a strategic shift by the federal party to separate itself from the state government’s record, potentially affecting future electoral strategy and public perception of Labor’s national leadership.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
-      "summary": "Foreign minister says Canada's trade portal was temporarily suspended following a security breach.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
-      "date": "2026-12-01T04:01:01+00:00",
-      "age": 3.0046264880555555,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
-          "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
-          "date": "2026-12-01T04:01:01+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-          "date": "2026-12-01T03:19:08+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.42,
-      "expanded": "Canada’s government has detected AI‑enabled cyberattacks on its digital networks, including a temporary suspension of its trade portal. Officials warn that several public websites and services could be taken offline as security patches are applied.",
-      "why": "The attacks could disrupt access to government services and trade information, highlighting growing risks from AI‑driven hacking.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Art, Artists & History of Art",
-      "title": "Comment | A chance discovery in a museum’s storage room changed my life",
-      "summary": "How a misidentified portrait led to an art-historical revelation and a new life in Scotland",
-      "source": "The Art Newspaper",
-      "url": "https://www.theartnewspaper.com/2026/11/30/chance-discovery-museums-storage-room-changed-my-life",
-      "date": "2026-11-30T16:20:14+00:00",
-      "age": 14.684348710277778,
-      "sources": [
-        {
-          "name": "The Art Newspaper",
-          "title": "Comment | A chance discovery in a museum’s storage room changed my life",
-          "url": "https://www.theartnewspaper.com/2026/11/30/chance-discovery-museums-storage-room-changed-my-life",
-          "date": "2026-11-30T16:20:14+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.59
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "News Wrap: College Board investigating 'sophisticated AI' cyberattack",
-      "summary": "ck that exposed some user data, the Supreme Court heard arguments on whether school employees can sue their employers directly under Title IX and former Philippines President Duterte pleaded not guilty to three counts of crimes against humanity.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack",
-      "date": "2026-11-30T23:50:41+00:00",
-      "age": 7.176848710277778,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "News Wrap: College Board investigating 'sophisticated AI' cyberattack",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-college-board-investigating-sophisticated-ai-cyberattack",
-          "date": "2026-11-30T23:50:41+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.8
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
-      "summary": "The British leader wants a global pact on the technology when his country takes over the G20 presidency next year.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
-      "date": "2026-11-30T16:56:02+00:00",
-      "age": 14.087682043611112,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
-          "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
-          "date": "2026-11-30T16:56:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.61
-    },
-    {
-      "cat": "Major World Events",
-      "title": "North Korea's Kim Jong Un arrives in China",
-      "summary": "Kim's armored train pulled into Beijing Railway Station. The North Korean leader is expected to meet Chinese President Xi Jinping during the state visit.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-01T06:49:00+00:00",
-      "age": 0.20490426583333332,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "North Korea's Kim Jong Un arrives in China",
-          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-01T06:49:00+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "North Korea’s Kim Jong Un travels to China for first state visit",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
-          "date": "2026-12-01T05:15:15+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "North Korea's Kim Jong-un arrives in China for first state visit with Xi Jinping",
-          "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
-          "date": "2026-12-01T04:49:15+00:00"
-        },
-        {
-          "name": "NPR",
-          "title": "North Korea's Kim Jong Un heads to China for first state visit",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-          "date": "2026-12-01T01:47:24+00:00"
-        },
-        {
-          "name": "NPR",
-          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-          "date": "2026-11-30T08:40:34+00:00"
-        }
-      ],
-      "source_count": 4,
-      "malta_relevant": false,
-      "score": 3.99,
-      "expanded": "North Korean leader Kim Jong Un arrived in Beijing on a state visit, arriving by armored train at the railway station. He is scheduled to meet Chinese President Xi Jinping to discuss bilateral relations, regional issues and strategic trust.",
-      "why": "The visit marks a rare high‑level engagement between North Korea and China, potentially influencing regional security dynamics and diplomatic efforts involving the United States.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
       "cat": "Crime, War & Justice",
-      "title": "Brother of one of four friends killed in crash shares indescribable heartbreak",
-      "summary": "Jackson Zenke says his world will never be the same after his 18-year-old brother and three friends died in a car crash in the Lockyer Valley on Sunday.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-01/families-grieve-four-friends-killed-lockyer-valley-car-crash/107446512",
-      "date": "2026-12-01T04:18:45+00:00",
-      "age": 2.7090709325,
+      "title": "The hospital bombed in a ceasefire – podcast",
+      "summary": "General director Ahmed al-Fara and volunteer surgeon Goher Rahbour talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern Gaza It was the early hours of 12 November, and Goher Rahbour couldn’t sleep.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
+      "date": "2026-12-02T03:00:18+00:00",
+      "age": 3.947515986388889,
       "sources": [
         {
-          "name": "ABC News Australia",
-          "title": "Brother of one of four friends killed in crash shares indescribable heartbreak",
-          "url": "https://www.abc.net.au/news/2026-12-01/families-grieve-four-friends-killed-lockyer-valley-car-crash/107446512",
-          "date": "2026-12-01T04:18:45+00:00"
+          "name": "The Guardian",
+          "title": "The hospital bombed in a ceasefire – podcast",
+          "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
+          "date": "2026-12-02T03:00:18+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 3.92,
-      "expanded": "Jackson Zenke, 18, was killed in a car crash in Lockyer Valley on Sunday along with three friends. His brother says the loss will forever change his life.",
-      "why": "The incident highlights the tragic impact of road accidents on young lives.",
+      "score": 8.89,
+      "expanded": "A volunteer surgeon from the UK, Goher Rahbour, and the hospital’s general director Ahmed al‑Fara discuss the impact of an Israeli airstrike on Nasser Hospital in southern Gaza, which occurred in the early hours of 12 November during a ceasefire.",
+      "why": "The strike targeted a medical facility during a ceasefire, raising concerns about violations of international humanitarian law and the safety of medical personnel.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Tankers on fire, bombs falling amid fears of return to US-Iran war",
-      "summary": "Attacks on ships in the Strait of Hormuz have reached record levels since the war began. With peace talks stalled and tit-for-tat attacks continuing, how close is the region to a return to all-out war?",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886",
-      "date": "2026-12-01T03:44:58+00:00",
-      "age": 3.2721264880555556,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Tankers on fire, bombs falling amid fears of return to US-Iran war",
-          "url": "https://www.abc.net.au/news/2026-12-01/middle-east-strait-of-hormuz-shipping-attacks-record-levels/107441886",
-          "date": "2026-12-01T03:44:58+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 3.91
-    }
-  ],
-  "afternoon": [
     {
       "cat": "Health & Wellness",
       "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak",
@@ -316,7 +34,7 @@
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
       "date": "2026-12-01T12:53:01+00:00",
-      "age": 3.9204677205555556,
+      "age": 18.068904875277777,
       "sources": [
         {
           "name": "Euronews",
@@ -327,72 +45,244 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.89
+      "score": 7.5
     },
     {
-      "cat": "Art, Artists & History of Art",
-      "title": "Channel 4 board member resigns over Huw Edwards documentary",
-      "summary": "The resignation comes after criticism from sexual abuse survivors of the decision to air the programme.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T14:09:23+00:00",
-      "age": 2.647689942777778,
+      "cat": "Crime, War & Justice",
+      "title": "Swatar Explosion Was So Powerful It Registered As A Magnitude 1.3 Earthquake",
+      "summary": "The massive explosion that rocked Swatar early today was powerful enough to be picked up by earthquake-monitoring equipment across Malta.",
+      "source": "Lovin Malta",
+      "url": "https://lovinmalta.com/news/local/swatar-explosion-was-so-powerful-it-registered-as-a-magnitude-1-3-earthquake/",
+      "date": "2026-12-01T12:24:57+00:00",
+      "age": 18.536682653055557,
       "sources": [
         {
-          "name": "BBC News",
-          "title": "Channel 4 board member resigns over Huw Edwards documentary",
-          "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-01T14:09:23+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Channel 4 board member resigns over Huw Edwards documentary",
-          "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary",
-          "date": "2026-12-01T13:48:08+00:00"
+          "name": "Lovin Malta",
+          "title": "Swatar Explosion Was So Powerful It Registered As A Magnitude 1.3 Earthquake",
+          "url": "https://lovinmalta.com/news/local/swatar-explosion-was-so-powerful-it-registered-as-a-magnitude-1-3-earthquake/",
+          "date": "2026-12-01T12:24:57+00:00"
         }
       ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 7.43,
-      "expanded": "Channel 4 board member Alex Burford resigned after the broadcaster decided to air a documentary about former BBC presenter Huw Edwards, who was convicted of indecent images of children. The resignation followed criticism from sexual‑abuse survivors and mounting backlash over the programme.",
-      "why": "The move highlights growing scrutiny of media coverage of sexual‑abuse cases and the impact of such programming on survivors.",
+      "source_count": 1,
+      "malta_relevant": true,
+      "score": 6.99,
+      "expanded": "A large explosion in Swatar was detected by the University of Malta’s seismic monitoring network, registering ground movement equivalent to a magnitude 1.3 earthquake.",
+      "why": "It shows the blast’s intensity was significant enough to be recorded by scientific equipment.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "UN investigation says Israel committed war crimes of murder, forcible transfer in Lebanon",
-      "summary": "A UN investigation found on Tuesday that Israel committed war crimes in Lebanon this year, citing examples of the mass forcible transfer of people in the south and lethal drone strikes on civilians such as uniformed rescue workers.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/united-nations-investigation-lebanon-israel-war-crimes-9.7442964?cmp=rss",
-      "date": "2026-12-01T13:24:50+00:00",
-      "age": 3.390189942777778,
+      "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
+      "summary": "On Wednesday, the Supreme Court takes up a question it has avoided for years: Does the Second Amendment protect the AR-15, the most popular rifle style in the country, or can states and cities ban it?",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
+      "date": "2026-12-01T23:25:32+00:00",
+      "age": 7.526960430833334,
       "sources": [
         {
-          "name": "CBC News",
-          "title": "UN investigation says Israel committed war crimes of murder, forcible transfer in Lebanon",
-          "url": "https://www.cbc.ca/news/world/united-nations-investigation-lebanon-israel-war-crimes-9.7442964?cmp=rss",
-          "date": "2026-12-01T13:24:50+00:00"
+          "name": "PBS NewsHour",
+          "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
+          "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
+          "date": "2026-12-01T23:25:32+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.79,
+      "expanded": "The Supreme Court will consider whether the Second Amendment protects the AR‑15 rifle, the most popular rifle style in the U.S., and whether states or cities can ban it. The conservative majority has historically sided with gun owners, but a decision on this issue would be a major test of the Court’s stance on gun regulation.",
+      "why": "A ruling could determine the legality of AR‑15 bans nationwide, affecting gun owners, lawmakers, and public safety policies.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "New research improves understanding of earthquake hazard beneath Adelaide",
+      "summary": "New research has uncovered fresh insights into the Para Fault beneath metropolitan Adelaide, revealing evidence of a large prehistoric earthquake and a more complex network of fault strands beneath the city than previously known.",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
+      "date": "2026-12-01T23:20:07+00:00",
+      "age": 7.617238208611112,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "title": "New research improves understanding of earthquake hazard beneath Adelaide",
+          "url": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
+          "date": "2026-12-01T23:20:07+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.79,
+      "expanded": "Researchers found evidence of a large prehistoric earthquake on the Para Fault and identified a more complex network of fault strands beneath Adelaide.",
+      "why": "The findings refine seismic risk assessments for the city.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
+      "summary": "The first participants in the testing were vaccinated Monday in Bunia in Ituri Province, the epicenter of the outbreak.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
+      "date": "2026-12-01T23:02:07+00:00",
+      "age": 7.917238208611112,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
+          "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
+          "date": "2026-12-01T23:02:07+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.78
+    },
+    {
+      "cat": "Major World Events",
+      "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+      "summary": "US envoy Jared Kushner said on Tuesday that talks with European and Ukrainian officials had made “very, very positive progress” towards ending Russia’s war in Ukraine.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+      "date": "2026-12-02T02:54:40+00:00",
+      "age": 4.041404875277777,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
+          "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
+          "date": "2026-12-02T02:54:40+00:00"
         },
         {
-          "name": "Deutsche Welle",
-          "title": "Israel might have committed war crimes in Lebanon — UN",
-          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-01T11:58:00+00:00"
+          "name": "Euronews",
+          "title": "Russia welcomes Meloni's openness to Ukraine peace talks",
+          "url": "https://www.euronews.com/2026/12/01/russia-welcomes-melonis-openness-to-ukraine-peace-talks",
+          "date": "2026-12-01T19:57:35+00:00"
         }
       ],
       "source_count": 2,
       "malta_relevant": false,
-      "score": 7.41,
-      "expanded": "A UN human rights investigation concluded that Israel committed war crimes in Lebanon, citing mass forcible transfer of civilians in the south and lethal drone strikes that killed civilians, including uniformed rescue workers. The UN said it had reasonable grounds to believe these violations occurred.",
-      "why": "The findings could influence international accountability and diplomatic relations between Israel and Lebanon, and may affect future UN actions or sanctions.",
+      "score": 6.39
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "date": "2026-12-01T06:21:51+00:00",
+      "age": 24.588349319722223,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "date": "2026-12-01T06:21:51+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.32,
+      "expanded": "The Canadian government reported detecting unauthorized activity in its networks that appears to involve artificial intelligence tools, and warned that some public websites and services could go offline.",
+      "why": "It indicates a potential AI‑driven cyber threat targeting government infrastructure, raising concerns about service availability and national security.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty",
+      "summary": "Poland says it will not wait for a NATO-wide decision if any eastern-flank state is attacked. Minister Władysław Kosiniak-Kamysz pledged rapid aid, which Lithuania welcomed.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/01/defence-minister-says-poland-would-aid-nato-allies-under-attack-even-before-article-5-of-t",
+      "date": "2026-12-01T18:55:40+00:00",
+      "age": 12.02473820861111,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty",
+          "url": "https://www.euronews.com/2026/12/01/defence-minister-says-poland-would-aid-nato-allies-under-attack-even-before-article-5-of-t",
+          "date": "2026-12-01T18:55:40+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.67
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "What Spain's election means for Europe",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-30T19:23:04+00:00",
+      "age": 35.56807154194445,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "What Spain's election means for Europe",
+          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-11-30T19:23:04+00:00"
+        },
+        {
+          "name": "NPR",
+          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+          "date": "2026-11-30T12:20:11+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.51,
+      "expanded": "Spain’s general election resulted in a victory for the conservative party, with the incumbent prime minister conceding and congratulating the new leader, Alberto Núñez Feijóo. The Spanish Congress now faces a two‑week deadline to form a government before a potential shutdown.",
+      "why": "The outcome could influence political trends across Europe if other countries follow Spain’s shift toward right‑wing parties.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "Comment | A chance discovery in a museum’s storage room changed my life",
+      "summary": "How a misidentified portrait led to an art-historical revelation and a new life in Scotland",
+      "source": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/11/30/chance-discovery-museums-storage-room-changed-my-life",
+      "date": "2026-11-30T16:20:14+00:00",
+      "age": 38.615293764166665,
+      "sources": [
+        {
+          "name": "The Art Newspaper",
+          "title": "Comment | A chance discovery in a museum’s storage room changed my life",
+          "url": "https://www.theartnewspaper.com/2026/11/30/chance-discovery-museums-storage-room-changed-my-life",
+          "date": "2026-11-30T16:20:14+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.0
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+      "summary": "Officials have blamed 'malicious actors' using AI-enabled tools, but further details have yet to be released.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
+      "date": "2026-12-02T02:29:22+00:00",
+      "age": 4.463071541944444,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
+          "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
+          "date": "2026-12-02T02:29:22+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.88
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
-    "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
-    "Literary Hub: ParseError: not well-formed (invalid token): line 264, column 28"
-  ],
-  "afternoon_checked_at": "2026-12-01T17:48:14.683782+01:00"
+    "ScienceDaily: ParseError: junk after document element: line 440, column 46",
+    "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
+  ]
 }
