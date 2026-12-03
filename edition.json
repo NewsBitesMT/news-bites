@@ -292,8 +292,74 @@
       "score": 4.75
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Major World Events",
+      "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
+      "summary": "Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
+      "date": "2026-12-03T15:23:38+00:00",
+      "age": 1.5239039936111112,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
+          "date": "2026-12-03T15:23:38+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 11.96
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
+      "summary": "email , free app or daily news podcast The Australian government is continuing to stall on a global treaty to outlaw nuclear weapons despite Anthony Albanese promising eight years ago that Labor would sign and ratify the agreement once in power.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
+      "date": "2026-12-03T14:00:19+00:00",
+      "age": 2.9125151047222224,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
+          "date": "2026-12-03T14:00:19+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 10.92
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Norway's ruling party axes Nobel Peace Prize committee chief in historic first",
+      "summary": "Norway's ruling Labour Party has decided not to renew the mandate of Nobel Peace Prize committee president Jørgen Watne Frydnes, marking an unprecedented move in the award's 125-year history.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first",
+      "date": "2026-12-03T12:49:11+00:00",
+      "age": 4.098070660277778,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Norway's ruling party axes Nobel Peace Prize committee chief in historic first",
+          "url": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first",
+          "date": "2026-12-03T12:49:11+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 8.89,
+      "expanded": "Norway’s ruling Labour Party has chosen not to renew the mandate of Jørgen Watne Frydnes, the president of the Nobel Peace Prize committee, an unprecedented action in the award’s 125‑year history.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-03T17:55:04.054366+01:00"
 }
