@@ -1,288 +1,299 @@
 {
-  "edition_date": "2026-12-02",
-  "generated_at": "2026-12-02T07:57:09.057542+01:00",
+  "edition_date": "2026-12-03",
+  "generated_at": "2026-12-03T08:11:22.691953+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
       "cat": "Crime, War & Justice",
-      "title": "The hospital bombed in a ceasefire – podcast",
-      "summary": "General director Ahmed al-Fara and volunteer surgeon Goher Rahbour talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern Gaza It was the early hours of 12 November, and Goher Rahbour couldn’t sleep.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
-      "date": "2026-12-02T03:00:18+00:00",
-      "age": 3.947515986388889,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "The hospital bombed in a ceasefire – podcast",
-          "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
-          "date": "2026-12-02T03:00:18+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 8.89,
-      "expanded": "A volunteer surgeon from the UK, Goher Rahbour, and the hospital’s general director Ahmed al‑Fara discuss the impact of an Israeli airstrike on Nasser Hospital in southern Gaza, which occurred in the early hours of 12 November during a ceasefire.",
-      "why": "The strike targeted a medical facility during a ceasefire, raising concerns about violations of international humanitarian law and the safety of medical personnel.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Health & Wellness",
-      "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak",
-      "summary": "No vaccine or treatment is currently approved for the Bundibugyo strain of the virus that’s behind the current Ebola outbreak, which was declared just over six months ago and is the 17th recorded in the country.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
-      "date": "2026-12-01T12:53:01+00:00",
-      "age": 18.068904875277777,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Vaccine trials begin against Ebola strain behind DR Congo's worst outbreak",
-          "url": "https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak",
-          "date": "2026-12-01T12:53:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.5
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Swatar Explosion Was So Powerful It Registered As A Magnitude 1.3 Earthquake",
-      "summary": "The massive explosion that rocked Swatar early today was powerful enough to be picked up by earthquake-monitoring equipment across Malta.",
-      "source": "Lovin Malta",
-      "url": "https://lovinmalta.com/news/local/swatar-explosion-was-so-powerful-it-registered-as-a-magnitude-1-3-earthquake/",
-      "date": "2026-12-01T12:24:57+00:00",
-      "age": 18.536682653055557,
-      "sources": [
-        {
-          "name": "Lovin Malta",
-          "title": "Swatar Explosion Was So Powerful It Registered As A Magnitude 1.3 Earthquake",
-          "url": "https://lovinmalta.com/news/local/swatar-explosion-was-so-powerful-it-registered-as-a-magnitude-1-3-earthquake/",
-          "date": "2026-12-01T12:24:57+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": true,
-      "score": 6.99,
-      "expanded": "A large explosion in Swatar was detected by the University of Malta’s seismic monitoring network, registering ground movement equivalent to a magnitude 1.3 earthquake.",
-      "why": "It shows the blast’s intensity was significant enough to be recorded by scientific equipment.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
-      "summary": "On Wednesday, the Supreme Court takes up a question it has avoided for years: Does the Second Amendment protect the AR-15, the most popular rifle style in the country, or can states and cities ban it?",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
-      "date": "2026-12-01T23:25:32+00:00",
-      "age": 7.526960430833334,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "Supreme Court to weigh whether AR-15 bans violate Second Amendment",
-          "url": "https://www.pbs.org/newshour/show/supreme-court-to-weigh-whether-ar-15-bans-violate-second-amendment",
-          "date": "2026-12-01T23:25:32+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.79,
-      "expanded": "The Supreme Court will consider whether the Second Amendment protects the AR‑15 rifle, the most popular rifle style in the U.S., and whether states or cities can ban it. The conservative majority has historically sided with gun owners, but a decision on this issue would be a major test of the Court’s stance on gun regulation.",
-      "why": "A ruling could determine the legality of AR‑15 bans nationwide, affecting gun owners, lawmakers, and public safety policies.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "New research improves understanding of earthquake hazard beneath Adelaide",
-      "summary": "New research has uncovered fresh insights into the Para Fault beneath metropolitan Adelaide, revealing evidence of a large prehistoric earthquake and a more complex network of fault strands beneath the city than previously known.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
-      "date": "2026-12-01T23:20:07+00:00",
-      "age": 7.617238208611112,
-      "sources": [
-        {
-          "name": "Phys.org",
-          "title": "New research improves understanding of earthquake hazard beneath Adelaide",
-          "url": "https://phys.org/news/2026-12-earthquake-hazard-beneath-adelaide.html",
-          "date": "2026-12-01T23:20:07+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.79,
-      "expanded": "Researchers found evidence of a large prehistoric earthquake on the Para Fault and identified a more complex network of fault strands beneath Adelaide.",
-      "why": "The findings refine seismic risk assessments for the city.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
-      "summary": "The first participants in the testing were vaccinated Monday in Bunia in Ituri Province, the epicenter of the outbreak.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
-      "date": "2026-12-01T23:02:07+00:00",
-      "age": 7.917238208611112,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
-          "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
-          "date": "2026-12-01T23:02:07+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.78
-    },
-    {
-      "cat": "Major World Events",
-      "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-      "summary": "US envoy Jared Kushner said on Tuesday that talks with European and Ukrainian officials had made “very, very positive progress” towards ending Russia’s war in Ukraine.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
-      "date": "2026-12-02T02:54:40+00:00",
-      "age": 4.041404875277777,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "US envoy Jared Kushner reports ‘very positive progress’ in Ukraine peace talks",
-          "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks",
-          "date": "2026-12-02T02:54:40+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "Russia welcomes Meloni's openness to Ukraine peace talks",
-          "url": "https://www.euronews.com/2026/12/01/russia-welcomes-melonis-openness-to-ukraine-peace-talks",
-          "date": "2026-12-01T19:57:35+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.39
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-      "date": "2026-12-01T06:21:51+00:00",
-      "age": 24.588349319722223,
-      "sources": [
-        {
-          "name": "NPR",
-          "title": "Canadian government detects suspected AI-assisted cyberattack",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-          "date": "2026-12-01T06:21:51+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.32,
-      "expanded": "The Canadian government reported detecting unauthorized activity in its networks that appears to involve artificial intelligence tools, and warned that some public websites and services could go offline.",
-      "why": "It indicates a potential AI‑driven cyber threat targeting government infrastructure, raising concerns about service availability and national security.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty",
-      "summary": "Poland says it will not wait for a NATO-wide decision if any eastern-flank state is attacked. Minister Władysław Kosiniak-Kamysz pledged rapid aid, which Lithuania welcomed.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/01/defence-minister-says-poland-would-aid-nato-allies-under-attack-even-before-article-5-of-t",
-      "date": "2026-12-01T18:55:40+00:00",
-      "age": 12.02473820861111,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty",
-          "url": "https://www.euronews.com/2026/12/01/defence-minister-says-poland-would-aid-nato-allies-under-attack-even-before-article-5-of-t",
-          "date": "2026-12-01T18:55:40+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.67
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "What Spain's election means for Europe",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30T19:23:04+00:00",
-      "age": 35.56807154194445,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "What Spain's election means for Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-11-30T19:23:04+00:00"
-        },
-        {
-          "name": "NPR",
-          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-          "date": "2026-11-30T12:20:11+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 5.51,
-      "expanded": "Spain’s general election resulted in a victory for the conservative party, with the incumbent prime minister conceding and congratulating the new leader, Alberto Núñez Feijóo. The Spanish Congress now faces a two‑week deadline to form a government before a potential shutdown.",
-      "why": "The outcome could influence political trends across Europe if other countries follow Spain’s shift toward right‑wing parties.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Art, Artists & History of Art",
-      "title": "Comment | A chance discovery in a museum’s storage room changed my life",
-      "summary": "How a misidentified portrait led to an art-historical revelation and a new life in Scotland",
-      "source": "The Art Newspaper",
-      "url": "https://www.theartnewspaper.com/2026/11/30/chance-discovery-museums-storage-room-changed-my-life",
-      "date": "2026-11-30T16:20:14+00:00",
-      "age": 38.615293764166665,
-      "sources": [
-        {
-          "name": "The Art Newspaper",
-          "title": "Comment | A chance discovery in a museum’s storage room changed my life",
-          "url": "https://www.theartnewspaper.com/2026/11/30/chance-discovery-museums-storage-room-changed-my-life",
-          "date": "2026-11-30T16:20:14+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.0
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
-      "summary": "Officials have blamed 'malicious actors' using AI-enabled tools, but further details have yet to be released.",
+      "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+      "summary": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
-      "date": "2026-12-02T02:29:22+00:00",
-      "age": 4.463071541944444,
+      "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+      "date": "2026-12-03T02:18:48+00:00",
+      "age": 4.876303323055556,
       "sources": [
         {
           "name": "Al Jazeera English",
-          "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
-          "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
-          "date": "2026-12-02T02:29:22+00:00"
+          "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+          "date": "2026-12-03T02:18:48+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-02T23:01:50+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 8.36,
+      "expanded": "The U.S. Supreme Court is hearing arguments on whether state bans on AR‑15‑style rifles, used in several mass shootings, violate the Second Amendment. The case could set limits on how far states can restrict these firearms.",
+      "why": "It could shape future state gun‑control laws and affect millions of rifle owners.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Congress votes to release more Epstein files",
+      "summary": "US Congress has approved the release of more Epstein files in a rare bipartisan push for transparency.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
+      "date": "2026-12-03T04:31:51+00:00",
+      "age": 2.6588033230555554,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Congress votes to release more Epstein files",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
+          "date": "2026-12-03T04:31:51+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
+          "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
+          "date": "2026-12-03T04:12:37+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "US Congress seeks further 'Epstein files' release",
+          "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-02T19:43:00+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 7.93,
+      "expanded": "The U.S. Congress passed the Epstein Files Transparency Act II, a bipartisan measure that requires the release of additional documents related to Jeffrey Epstein. The Senate approved it by unanimous consent, and the House passed it 419‑4. The bill is now pending President Trump’s signature.",
+      "why": "It increases public access to documents that could shed light on Epstein’s activities and any possible connections to high‑profile individuals, including the president.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T04:17:36+00:00",
+      "age": 2.8963033230555553,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-03T04:17:36+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.88
+      "score": 6.92
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+      "summary": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic weapons.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+      "date": "2026-12-02T23:40:16+00:00",
+      "age": 7.518525545277778,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+          "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+          "date": "2026-12-02T23:40:16+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.79
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "US court clears way for Nidal Hasan's execution by firing squad",
+      "summary": "A federal appeals court overturned a ruling that had paused the execution of the former Army major convicted of killing 13 people at Fort Hood in 2009. Hasan has appealed the US Supreme Court for a temporary stay.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-03T05:42:00+00:00",
+      "age": 1.489636656388889,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "US court clears way for Nidal Hasan's execution by firing squad",
+          "url": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-03T05:42:00+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
+          "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
+          "date": "2026-12-03T02:15:18+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
+          "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
+          "date": "2026-12-02T23:03:11+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 5.96,
+      "expanded": "A U.S. federal appeals court overturned a judge’s order that had halted the execution of former Army Major Nidal Hasan, who was convicted of killing 13 people during a 2009 attack at Fort Hood. The court’s decision allows the execution by firing squad to proceed as scheduled, though Hasan’s lawyers plan to seek a stay from the Supreme Court.",
+      "why": "The ruling permits the first scheduled military execution in decades to move forward, affecting legal and military protocols for capital punishment.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "Tech company chair resigns after Grace Tame 'raped again' comment",
+      "summary": "Matt Handbury, who said child sexual abuse survivor Grace Tame was \"looking to be raped again\", has resigned as chair of Australian tech company Blueshyft.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-03/matt-handbury-blueshyft-grace-tame-rape-comment/107456276",
+      "date": "2026-12-03T03:14:18+00:00",
+      "age": 3.9513033230555554,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Tech company chair resigns after Grace Tame 'raped again' comment",
+          "url": "https://www.abc.net.au/news/2026-12-03/matt-handbury-blueshyft-grace-tame-rape-comment/107456276",
+          "date": "2026-12-03T03:14:18+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.89
+    },
+    {
+      "cat": "Major World Events",
+      "title": "'Scary' magnitude-5.3 earthquake hits 5km off the coast of Mackay",
+      "summary": "The location of the earthquake is close to the Lindeman Islands and the Smith Islands, near the Mackay coast.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
+      "date": "2026-12-03T02:57:36+00:00",
+      "age": 4.229636656388888,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "'Scary' magnitude-5.3 earthquake hits 5km off the coast of Mackay",
+          "url": "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
+          "date": "2026-12-03T02:57:36+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.88
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Europe Today: Marco Rubio warns war in Ukraine might spread beyond the country",
+      "summary": "US Secretary of State Marco Rubio warned that the Russia-Ukraine war threatens to spill over into a broader conflict that would pose \"almost ​unimaginable\" dangers.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/03/europe-today-marco-rubio-warns-war-in-ukraine-might-spread-beyond-the-country",
+      "date": "2026-12-03T07:02:19+00:00",
+      "age": 0.15102554527777778,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Europe Today: Marco Rubio warns war in Ukraine might spread beyond the country",
+          "url": "https://www.euronews.com/2026/12/03/europe-today-marco-rubio-warns-war-in-ukraine-might-spread-beyond-the-country",
+          "date": "2026-12-03T07:02:19+00:00"
+        },
+        {
+          "name": "Al Jazeera English",
+          "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+          "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+          "date": "2026-12-03T00:55:43+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.5,
+      "expanded": "US Secretary of State Marco Rubio warned that the Russia‑Ukraine war could spill over into a broader conflict, posing almost unimaginable dangers. Poland has called for missile interceptions over Ukraine, while Italy cautioned against escalation beyond NATO’s southern flank.",
+      "why": "A wider conflict could threaten regional stability and NATO’s security framework.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+      "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+      "date": "2026-12-03T06:55:46+00:00",
+      "age": 0.2601922119444444,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "date": "2026-12-03T06:55:46+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s",
+          "date": "2026-12-02T22:23:27+00:00"
+        },
+        {
+          "name": "Mongabay",
+          "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
+          "url": "https://news.mongabay.com/short-article/2026/12/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
+          "date": "2026-12-02T22:06:39+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 4.99,
+      "expanded": "Earth’s average temperature for November rose to a level that climate models did not anticipate until the 2030s, with the European climate service Copernicus reporting a global average over two degrees Celsius above pre‑industrial levels.",
+      "why": "It indicates a rapid acceleration of global warming, exceeding expectations of current climate projections.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu",
+      "summary": "Naftali Bennett has rejected a minority government that would rely on an Arab-led bloc for support. The move narrows former military chief Gadi Eisenkot's path to replacing incumbent Benjamin Netanyahu.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-03T00:11:00+00:00",
+      "age": 7.006303323055556,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu",
+          "url": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-03T00:11:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.81
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T22:00:36+00:00",
+      "age": 9.179636656388888,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-02T22:00:36+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.75
     }
   ],
   "afternoon": [],
   "feed_warnings": [
-    "ScienceDaily: ParseError: junk after document element: line 440, column 46",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
   ]
 }
