@@ -1,338 +1,8 @@
 {
-  "edition_date": "2026-12-03",
-  "generated_at": "2026-12-03T08:11:22.691953+01:00",
+  "edition_date": "2026-12-04",
+  "generated_at": "2026-12-04T06:48:37.200469+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
-    {
-      "cat": "Crime, War & Justice",
-      "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
-      "summary": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
-      "date": "2026-12-03T02:18:48+00:00",
-      "age": 4.876303323055556,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
-          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
-          "date": "2026-12-03T02:18:48+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-02T23:01:50+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 8.36,
-      "expanded": "The U.S. Supreme Court is hearing arguments on whether state bans on AR‑15‑style rifles, used in several mass shootings, violate the Second Amendment. The case could set limits on how far states can restrict these firearms.",
-      "why": "It could shape future state gun‑control laws and affect millions of rifle owners.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Congress votes to release more Epstein files",
-      "summary": "US Congress has approved the release of more Epstein files in a rare bipartisan push for transparency.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
-      "date": "2026-12-03T04:31:51+00:00",
-      "age": 2.6588033230555554,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Congress votes to release more Epstein files",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss",
-          "date": "2026-12-03T04:31:51+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
-          "url": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in",
-          "date": "2026-12-03T04:12:37+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "US Congress seeks further 'Epstein files' release",
-          "url": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-02T19:43:00+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 7.93,
-      "expanded": "The U.S. Congress passed the Epstein Files Transparency Act II, a bipartisan measure that requires the release of additional documents related to Jeffrey Epstein. The Senate approved it by unanimous consent, and the House passed it 419‑4. The bill is now pending President Trump’s signature.",
-      "why": "It increases public access to documents that could shed light on Epstein’s activities and any possible connections to high‑profile individuals, including the president.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Norway ousts Nobel Peace Prize chair in rare move",
-      "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T04:17:36+00:00",
-      "age": 2.8963033230555553,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Norway ousts Nobel Peace Prize chair in rare move",
-          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T04:17:36+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.92
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
-      "summary": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic weapons.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
-      "date": "2026-12-02T23:40:16+00:00",
-      "age": 7.518525545277778,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
-          "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
-          "date": "2026-12-02T23:40:16+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.79
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "US court clears way for Nidal Hasan's execution by firing squad",
-      "summary": "A federal appeals court overturned a ruling that had paused the execution of the former Army major convicted of killing 13 people at Fort Hood in 2009. Hasan has appealed the US Supreme Court for a temporary stay.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-03T05:42:00+00:00",
-      "age": 1.489636656388889,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "US court clears way for Nidal Hasan's execution by firing squad",
-          "url": "https://www.dw.com/en/us-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-03T05:42:00+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
-          "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
-          "date": "2026-12-03T02:15:18+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
-          "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules",
-          "date": "2026-12-02T23:03:11+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 5.96,
-      "expanded": "A U.S. federal appeals court overturned a judge’s order that had halted the execution of former Army Major Nidal Hasan, who was convicted of killing 13 people during a 2009 attack at Fort Hood. The court’s decision allows the execution by firing squad to proceed as scheduled, though Hasan’s lawyers plan to seek a stay from the Supreme Court.",
-      "why": "The ruling permits the first scheduled military execution in decades to move forward, affecting legal and military protocols for capital punishment.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Business & Marketing",
-      "title": "Tech company chair resigns after Grace Tame 'raped again' comment",
-      "summary": "Matt Handbury, who said child sexual abuse survivor Grace Tame was \"looking to be raped again\", has resigned as chair of Australian tech company Blueshyft.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-03/matt-handbury-blueshyft-grace-tame-rape-comment/107456276",
-      "date": "2026-12-03T03:14:18+00:00",
-      "age": 3.9513033230555554,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Tech company chair resigns after Grace Tame 'raped again' comment",
-          "url": "https://www.abc.net.au/news/2026-12-03/matt-handbury-blueshyft-grace-tame-rape-comment/107456276",
-          "date": "2026-12-03T03:14:18+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.89
-    },
-    {
-      "cat": "Major World Events",
-      "title": "'Scary' magnitude-5.3 earthquake hits 5km off the coast of Mackay",
-      "summary": "The location of the earthquake is close to the Lindeman Islands and the Smith Islands, near the Mackay coast.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
-      "date": "2026-12-03T02:57:36+00:00",
-      "age": 4.229636656388888,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "'Scary' magnitude-5.3 earthquake hits 5km off the coast of Mackay",
-          "url": "https://www.abc.net.au/news/2026-12-03/scary-earthquake-5-3-off-mckay-coast/107456856",
-          "date": "2026-12-03T02:57:36+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.88
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Europe Today: Marco Rubio warns war in Ukraine might spread beyond the country",
-      "summary": "US Secretary of State Marco Rubio warned that the Russia-Ukraine war threatens to spill over into a broader conflict that would pose \"almost ​unimaginable\" dangers.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/europe-today-marco-rubio-warns-war-in-ukraine-might-spread-beyond-the-country",
-      "date": "2026-12-03T07:02:19+00:00",
-      "age": 0.15102554527777778,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Europe Today: Marco Rubio warns war in Ukraine might spread beyond the country",
-          "url": "https://www.euronews.com/2026/12/03/europe-today-marco-rubio-warns-war-in-ukraine-might-spread-beyond-the-country",
-          "date": "2026-12-03T07:02:19+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-          "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
-          "date": "2026-12-03T00:55:43+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 5.5,
-      "expanded": "US Secretary of State Marco Rubio warned that the Russia‑Ukraine war could spill over into a broader conflict, posing almost unimaginable dangers. Poland has called for missile interceptions over Ukraine, while Italy cautioned against escalation beyond NATO’s southern flank.",
-      "why": "A wider conflict could threaten regional stability and NATO’s security framework.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-      "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-      "date": "2026-12-03T06:55:46+00:00",
-      "age": 0.2601922119444444,
-      "sources": [
-        {
-          "name": "NPR",
-          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-          "date": "2026-12-03T06:55:46+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
-          "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s",
-          "date": "2026-12-02T22:23:27+00:00"
-        },
-        {
-          "name": "Mongabay",
-          "title": "‘Crazy’ November record heat was so far above normal, it hit levels not expected until the 2030s",
-          "url": "https://news.mongabay.com/short-article/2026/12/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s/",
-          "date": "2026-12-02T22:06:39+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 4.99,
-      "expanded": "Earth’s average temperature for November rose to a level that climate models did not anticipate until the 2030s, with the European climate service Copernicus reporting a global average over two degrees Celsius above pre‑industrial levels.",
-      "why": "It indicates a rapid acceleration of global warming, exceeding expectations of current climate projections.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu",
-      "summary": "Naftali Bennett has rejected a minority government that would rely on an Arab-led bloc for support. The move narrows former military chief Gadi Eisenkot's path to replacing incumbent Benjamin Netanyahu.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-03T00:11:00+00:00",
-      "age": 7.006303323055556,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu",
-          "url": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-03T00:11:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.81
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Government confirm 'historic' £1.7bn rail fleet deal",
-      "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T22:00:36+00:00",
-      "age": 9.179636656388888,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Government confirm 'historic' £1.7bn rail fleet deal",
-          "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-02T22:00:36+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.75
-    }
-  ],
-  "afternoon": [
-    {
-      "cat": "Major World Events",
-      "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
-      "summary": "Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
-      "date": "2026-12-03T15:23:38+00:00",
-      "age": 1.5239039936111112,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
-          "date": "2026-12-03T15:23:38+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 11.96
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
-      "summary": "email , free app or daily news podcast The Australian government is continuing to stall on a global treaty to outlaw nuclear weapons despite Anthony Albanese promising eight years ago that Labor would sign and ratify the agreement once in power.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
-      "date": "2026-12-03T14:00:19+00:00",
-      "age": 2.9125151047222224,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
-          "date": "2026-12-03T14:00:19+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 10.92
-    },
     {
       "cat": "Major World Events",
       "title": "Norway's ruling party axes Nobel Peace Prize committee chief in historic first",
@@ -340,7 +10,7 @@
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first",
       "date": "2026-12-03T12:49:11+00:00",
-      "age": 4.098070660277778,
+      "age": 16.99061124638889,
       "sources": [
         {
           "name": "Euronews",
@@ -351,15 +21,285 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 8.89,
-      "expanded": "Norway’s ruling Labour Party has chosen not to renew the mandate of Jørgen Watne Frydnes, the president of the Nobel Peace Prize committee, an unprecedented action in the award’s 125‑year history.",
-      "why": "",
+      "score": 8.53
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Norway: Nobel Peace Prize chair set to be replaced",
+      "summary": "A rare shake-up on the Nobel Peace Prize committee has drawn scrutiny just days before the award ceremony in Oslo. Donald Trump, who says he deserves the award, said the move shows the prize is \"politically controlled.\"",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-04T01:18:00+00:00",
+      "age": 4.510333468611111,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Norway: Nobel Peace Prize chair set to be replaced",
+          "url": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-04T01:18:00+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-03T15:17:53+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 8.37,
+      "expanded": "The chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, has been removed in a rare change of leadership just days before the award ceremony in Oslo. The move has attracted criticism, with former U.S. President Donald Trump claiming the prize is politically controlled.",
+      "why": "The departure raises concerns about the independence and stability of the Nobel Peace Prize selection process.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+      "summary": "ff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinians.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+      "date": "2026-12-03T20:07:38+00:00",
+      "age": 9.68311124638889,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
+          "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
+          "date": "2026-12-03T20:07:38+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.73,
+      "expanded": "Isha Khan, former human rights lawyer and six‑year CEO of the Winnipeg‑based Canadian Museum for Human Rights, announced her resignation after the museum’s Nakba exhibition faced criticism from Jewish Canadian groups.",
+      "why": "The museum’s leadership change reflects tensions over how the institution presents the Palestinian narrative.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+      "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-03T17:49:22+00:00",
+      "age": 11.987555690833334,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+          "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-03T17:49:22+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.67
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "German court says federal government liable for COVID vaccine injury claims",
+      "summary": "Germany's highest court of civil and criminal jurisdiction has ruled, in the case of a man seeking compensation and a pension after suffering a stroke following the vaccination, who must be liable for possible vaccine injuries.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/03/bgh-federal-government-liable-for-covid-vaccine-injury-claims",
+      "date": "2026-12-03T15:16:06+00:00",
+      "age": 14.542000135277778,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "German court says federal government liable for COVID vaccine injury claims",
+          "url": "https://www.euronews.com/2026/12/03/bgh-federal-government-liable-for-covid-vaccine-injury-claims",
+          "date": "2026-12-03T15:16:06+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.6
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Can Victoria just abandon Treaty? Here's what legal experts say",
+      "summary": "Legal experts say Premier Jess Wilson's proposal to repeal a modern treaty is unusual and unprecedented, while the state's Aboriginal leaders argue the agreement will hold even if the government scraps the laws that underpin it.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-04/jess-wilson-victoria-treaty-repeal-plan-legal-experts/107460952",
+      "date": "2026-12-04T04:26:33+00:00",
+      "age": 1.367833468611111,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Can Victoria just abandon Treaty? Here's what legal experts say",
+          "url": "https://www.abc.net.au/news/2026-12-04/jess-wilson-victoria-treaty-repeal-plan-legal-experts/107460952",
+          "date": "2026-12-04T04:26:33+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.96
+    },
+    {
+      "cat": "Major World Events",
+      "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
+      "summary": "Brock Dahl resigns as legal adviser amid expected congressional probes into the Trump administration's foreign policy.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+      "date": "2026-12-04T02:21:36+00:00",
+      "age": 3.4503334686111113,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
+          "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
+          "date": "2026-12-04T02:21:36+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.9
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
+      "summary": "as said his government’s commitment to end native forest logging by 2030 is a “pragmatic” decision amid spiralling subsidies, after accusations Labor is trying to salvage progressive votes following the Greens’ success at the Victorian election.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+      "date": "2026-12-04T04:11:09+00:00",
+      "age": 1.6245001352777777,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
+          "date": "2026-12-04T04:11:09+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.95,
+      "expanded": "Chris Minns announced that the New South Wales government will phase out native forest logging by 2030, starting in 2027 as existing timber contracts end. He described the move as pragmatic, citing rising subsidies, and denied that it was aimed at countering the Greens after their Victorian election success.",
+      "why": "The decision marks a significant shift in NSW forestry policy, potentially affecting timber industry jobs and environmental conservation efforts.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Health & Wellness",
+      "title": "Medical data stolen in 'alarming' cyberattack on major fertility provider",
+      "summary": "Monash IVF says health and treatment information, dates of births, and bank account details have been compromised in the breach.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716",
+      "date": "2026-12-03T22:49:54+00:00",
+      "age": 6.978666801944444,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Medical data stolen in 'alarming' cyberattack on major fertility provider",
+          "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716",
+          "date": "2026-12-03T22:49:54+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.81
+    },
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+      "summary": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over the controversial exhibit.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
+      "date": "2026-12-04T05:07:15+00:00",
+      "age": 0.6895001352777778,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+          "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
+          "date": "2026-12-04T05:07:15+00:00"
+        },
+        {
+          "name": "CBC News",
+          "title": "Canadian Museum for Human Rights CEO Isha Khan resigns over polarizing Nakba exhibit",
+          "url": "https://www.cbc.ca/news/canada/manitoba/isha-khan-canadian-museum-for-human-rights-resigning-9.7446432?cmp=rss",
+          "date": "2026-12-03T16:34:02+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 4.48,
+      "expanded": "Isha Khan resigned as CEO of the Canadian Museum for Human Rights after criticism from Canadian‑Jewish groups over a Nakba exhibit that depicted the displacement of Palestinians. Khan cited a lack of respect and productivity in the board’s working environment in a letter to staff.",
+      "why": "The resignation highlights tensions over how museums present contentious historical events and the influence of stakeholder groups on institutional leadership.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
+      "summary": "The disgraced comedian was jailed last month for over 10 years after being found guilty of rape and sexual assault.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-04T04:54:00+00:00",
+      "age": 0.9103334686111111,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
+          "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-04T04:54:00+00:00"
+        },
+        {
+          "name": "ABC News Australia",
+          "title": "Russell Brand lodges appeal against rape and sexual assault convictions",
+          "url": "https://www.abc.net.au/news/2026-12-04/russell-brand-appeals-rape-sexual-assault-convictions/107460650",
+          "date": "2026-12-04T03:32:17+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russell Brand to appeal against conviction for rape and sexual assault",
+          "url": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault",
+          "date": "2026-12-03T23:00:11+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+          "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-03T22:10:56+00:00"
+        }
+      ],
+      "source_count": 4,
+      "malta_relevant": false,
+      "score": 3.97,
+      "expanded": "Russell Brand, 51, has filed an appeal against his conviction and 10‑and‑a‑half‑year prison sentence for rape and sexual assault. He was found guilty of raping a fan and assaulting three TV and radio workers.",
+      "why": "The appeal could alter a high‑profile criminal case involving a well‑known public figure.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+      "summary": "A missile fired by Iran-backed Houthi rebels in Yemen damaged an office building in the heart of Riyadh, Saudi Arabia.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
+      "date": "2026-12-03T23:35:17+00:00",
+      "age": 6.222277913055555,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+          "url": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
+          "date": "2026-12-03T23:35:17+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 3.83,
+      "expanded": "A missile fired by Iran‑backed Houthi rebels in Yemen struck an office building in Riyadh’s city center, marking the latest attack amid Yemen’s civil war, which has intensified alongside the U.S. and Israel’s conflict with Iran. Yemen’s ambassador to the U.S., Jamila Ali Rajaa, was interviewed about the widening war and the civilian crisis.",
+      "why": "The attack illustrates the spillover of Yemen’s conflict into Saudi Arabia, heightening regional instability and civilian risk.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-03T17:55:04.054366+01:00"
+  ]
 }
