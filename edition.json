@@ -298,8 +298,46 @@
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at a nuclear research and development facility.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T15:41:38+00:00",
+      "age": 0.23715485611111112,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-04T15:41:38+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Five killed in fire at Russian nuclear research centre",
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "date": "2026-12-04T13:27:38+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Munitions blast kills five at Russian nuclear research centre",
+          "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+          "date": "2026-12-04T09:16:00+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 9.99,
+      "expanded": "A fire and explosion at a nuclear research centre in the Nizhny Novgorod region killed five people. Emergency officials said the incident posed no threat to the public or environment. Investigators linked the blaze to a spontaneously detonated powder charge in a conventional ammunition manufacturing area.",
+      "why": "The incident occurred at a facility that develops warheads for strategic missiles, raising concerns about safety at key defence sites.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-04T16:55:51.757468+01:00"
 }
