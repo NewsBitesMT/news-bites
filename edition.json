@@ -1,79 +1,55 @@
 {
-  "edition_date": "2026-12-04",
-  "generated_at": "2026-12-04T06:48:37.200469+01:00",
+  "edition_date": "2026-12-05",
+  "generated_at": "2026-12-05T06:45:26.515793+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Major World Events",
-      "title": "Norway's ruling party axes Nobel Peace Prize committee chief in historic first",
-      "summary": "Norway's ruling Labour Party has decided not to renew the mandate of Nobel Peace Prize committee president Jørgen Watne Frydnes, marking an unprecedented move in the award's 125-year history.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first",
-      "date": "2026-12-03T12:49:11+00:00",
-      "age": 16.99061124638889,
+      "cat": "Crime, War & Justice",
+      "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+      "summary": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+      "date": "2026-12-04T18:52:56+00:00",
+      "age": 10.87514328,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "Norway's ruling party axes Nobel Peace Prize committee chief in historic first",
-          "url": "https://www.euronews.com/2026/12/03/norways-ruling-party-axes-nobel-peace-prize-committee-chief-in-historic-first",
-          "date": "2026-12-03T12:49:11+00:00"
+          "name": "PBS NewsHour",
+          "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+          "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+          "date": "2026-12-04T18:52:56+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 8.53
+      "score": 9.7
     },
     {
-      "cat": "Major World Events",
-      "title": "Norway: Nobel Peace Prize chair set to be replaced",
-      "summary": "A rare shake-up on the Nobel Peace Prize committee has drawn scrutiny just days before the award ceremony in Oslo. Donald Trump, who says he deserves the award, said the move shows the prize is \"politically controlled.\"",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-04T01:18:00+00:00",
-      "age": 4.510333468611111,
+      "cat": "Crime, War & Justice",
+      "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
+      "summary": "The court handed down the decision less than 24 hours before Hasan, who also wounded more than 30 people in an attack on fellow soldiers who were preparing to deploy, was set to die Saturday in the U.S. military's first execution since 1961.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
+      "date": "2026-12-04T19:57:56+00:00",
+      "age": 9.791809946666666,
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "title": "Norway: Nobel Peace Prize chair set to be replaced",
-          "url": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-04T01:18:00+00:00"
+          "name": "PBS NewsHour",
+          "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
+          "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
+          "date": "2026-12-04T19:57:56+00:00"
         },
         {
-          "name": "BBC News",
-          "title": "Norway ousts Nobel Peace Prize chair in rare move",
-          "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T15:17:53+00:00"
+          "name": "Deutsche Welle",
+          "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+          "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-04T19:54:00+00:00"
         }
       ],
       "source_count": 2,
       "malta_relevant": false,
-      "score": 8.37,
-      "expanded": "The chair of the Nobel Peace Prize committee, Jørgen Watne Frydnes, has been removed in a rare change of leadership just days before the award ceremony in Oslo. The move has attracted criticism, with former U.S. President Donald Trump claiming the prize is politically controlled.",
-      "why": "The departure raises concerns about the independence and stability of the Nobel Peace Prize selection process.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Art, Artists & History of Art",
-      "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-      "summary": "ff of her departure after Nakba exhibition drew heavy criticism from Jewish Canadian groups The head of Canada’s human rights museum has resigned amid mounting controversy over an exhibition exploring the historical displacement of Palestinians.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-      "date": "2026-12-03T20:07:38+00:00",
-      "age": 9.68311124638889,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-          "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-          "date": "2026-12-03T20:07:38+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.73,
-      "expanded": "Isha Khan, former human rights lawyer and six‑year CEO of the Winnipeg‑based Canadian Museum for Human Rights, announced her resignation after the museum’s Nakba exhibition faced criticism from Jewish Canadian groups.",
-      "why": "The museum’s leadership change reflects tensions over how the institution presents the Palestinian narrative.",
+      "score": 8.23,
+      "expanded": "The U.S. Supreme Court denied a stay, allowing the firing‑squad execution of former Army Major Nidal Hasan, who killed 13 soldiers at Fort Hood in 2009. The decision came less than 24 hours before the scheduled execution, the first U.S. military execution since 1961.",
+      "why": "It marks the first military execution in over six decades and confirms the court’s stance on the legality of firing‑squad executions.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
@@ -84,7 +60,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-03T17:49:22+00:00",
-      "age": 11.987555690833334,
+      "age": 35.93458772444444,
       "sources": [
         {
           "name": "BBC News",
@@ -95,230 +71,102 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.67
+      "score": 7.0
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "German court says federal government liable for COVID vaccine injury claims",
-      "summary": "Germany's highest court of civil and criminal jurisdiction has ruled, in the case of a man seeking compensation and a pension after suffering a stroke following the vaccination, who must be liable for possible vaccine injuries.",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T02:00:24+00:00",
+      "age": 3.7506988355555557,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-05T02:00:24+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.9
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "US Supreme Court refuses to halt execution of military base shooter",
+      "summary": "Nidal Hasan is scheduled to be executed on Saturday at Fort Hood in Texas, the same military base where he carried out the 2009 mass shooting.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/bgh-federal-government-liable-for-covid-vaccine-injury-claims",
-      "date": "2026-12-03T15:16:06+00:00",
-      "age": 14.542000135277778,
+      "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
+      "date": "2026-12-04T21:30:28+00:00",
+      "age": 8.249587724444444,
       "sources": [
         {
           "name": "Euronews",
-          "title": "German court says federal government liable for COVID vaccine injury claims",
-          "url": "https://www.euronews.com/2026/12/03/bgh-federal-government-liable-for-covid-vaccine-injury-claims",
-          "date": "2026-12-03T15:16:06+00:00"
+          "title": "US Supreme Court refuses to halt execution of military base shooter",
+          "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
+          "date": "2026-12-04T21:30:28+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.6
+      "score": 6.77
     },
     {
       "cat": "Major World Events",
-      "title": "Can Victoria just abandon Treaty? Here's what legal experts say",
-      "summary": "Legal experts say Premier Jess Wilson's proposal to repeal a modern treaty is unusual and unprecedented, while the state's Aboriginal leaders argue the agreement will hold even if the government scraps the laws that underpin it.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-04/jess-wilson-victoria-treaty-repeal-plan-legal-experts/107460952",
-      "date": "2026-12-04T04:26:33+00:00",
-      "age": 1.367833468611111,
+      "title": "'No reason to worry' over Nobel's peace prize independence, says expert",
+      "summary": "arch Institute Oslo, says US President Donald Trump has \"played a role\" in the \"misinterpretation\" of the decision of Norway's ruling Labour Party to not renew the mandate of Nobel Peace Prize committee president for the first time in 125 years.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/04/no-reason-to-worry-over-nobels-peace-prize-independence-says-expert",
+      "date": "2026-12-04T09:35:17+00:00",
+      "age": 20.169309946666665,
       "sources": [
         {
-          "name": "ABC News Australia",
-          "title": "Can Victoria just abandon Treaty? Here's what legal experts say",
-          "url": "https://www.abc.net.au/news/2026-12-04/jess-wilson-victoria-treaty-repeal-plan-legal-experts/107460952",
-          "date": "2026-12-04T04:26:33+00:00"
+          "name": "Euronews",
+          "title": "'No reason to worry' over Nobel's peace prize independence, says expert",
+          "url": "https://www.euronews.com/video/2026/12/04/no-reason-to-worry-over-nobels-peace-prize-independence-says-expert",
+          "date": "2026-12-04T09:35:17+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.96
+      "score": 6.44
     },
     {
       "cat": "Major World Events",
-      "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
-      "summary": "Brock Dahl resigns as legal adviser amid expected congressional probes into the Trump administration's foreign policy.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
-      "date": "2026-12-04T02:21:36+00:00",
-      "age": 3.4503334686111113,
+      "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+      "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+      "date": "2026-12-04T07:12:34+00:00",
+      "age": 22.547921057777778,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
-          "url": "https://www.aljazeera.com/news/2026/12/4/us-state-departments-top-lawyer-brock-dahl-resigns-amid-wave-of-exits?traffic_source=rss",
-          "date": "2026-12-04T02:21:36+00:00"
+          "name": "NPR",
+          "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+          "date": "2026-12-04T07:12:34+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.9
+      "score": 6.37
     },
     {
-      "cat": "Politics & Government",
-      "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-      "summary": "as said his government’s commitment to end native forest logging by 2030 is a “pragmatic” decision amid spiralling subsidies, after accusations Labor is trying to salvage progressive votes following the Greens’ success at the Victorian election.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-      "date": "2026-12-04T04:11:09+00:00",
-      "age": 1.6245001352777777,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Minns denies pledge to end logging a bid to head off Greens at election after Victorian success",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-          "date": "2026-12-04T04:11:09+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.95,
-      "expanded": "Chris Minns announced that the New South Wales government will phase out native forest logging by 2030, starting in 2027 as existing timber contracts end. He described the move as pragmatic, citing rising subsidies, and denied that it was aimed at countering the Greens after their Victorian election success.",
-      "why": "The decision marks a significant shift in NSW forestry policy, potentially affecting timber industry jobs and environmental conservation efforts.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Health & Wellness",
-      "title": "Medical data stolen in 'alarming' cyberattack on major fertility provider",
-      "summary": "Monash IVF says health and treatment information, dates of births, and bank account details have been compromised in the breach.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716",
-      "date": "2026-12-03T22:49:54+00:00",
-      "age": 6.978666801944444,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Medical data stolen in 'alarming' cyberattack on major fertility provider",
-          "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716",
-          "date": "2026-12-03T22:49:54+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.81
-    },
-    {
-      "cat": "Art, Artists & History of Art",
-      "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-      "summary": "Isha Khan's resignation follows criticism by Canadian-Jewish groups over the controversial exhibit.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
-      "date": "2026-12-04T05:07:15+00:00",
-      "age": 0.6895001352777778,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-          "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
-          "date": "2026-12-04T05:07:15+00:00"
-        },
-        {
-          "name": "CBC News",
-          "title": "Canadian Museum for Human Rights CEO Isha Khan resigns over polarizing Nakba exhibit",
-          "url": "https://www.cbc.ca/news/canada/manitoba/isha-khan-canadian-museum-for-human-rights-resigning-9.7446432?cmp=rss",
-          "date": "2026-12-03T16:34:02+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 4.48,
-      "expanded": "Isha Khan resigned as CEO of the Canadian Museum for Human Rights after criticism from Canadian‑Jewish groups over a Nakba exhibit that depicted the displacement of Palestinians. Khan cited a lack of respect and productivity in the board’s working environment in a letter to staff.",
-      "why": "The resignation highlights tensions over how museums present contentious historical events and the influence of stakeholder groups on institutional leadership.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
-      "summary": "The disgraced comedian was jailed last month for over 10 years after being found guilty of rape and sexual assault.",
+      "cat": "Science & Technology",
+      "title": "Russia: What really happened at the nuclear research center blast?",
+      "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-04T04:54:00+00:00",
-      "age": 0.9103334686111111,
+      "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-04T23:59:00+00:00",
+      "age": 5.774032168888889,
       "sources": [
         {
           "name": "Deutsche Welle",
-          "title": "UK: Russell Brand to appeal rape, sexual assault convictions",
-          "url": "https://www.dw.com/en/uk-russell-brand-to-appeal-rape-sexual-assault-convictions/a-80137557?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-04T04:54:00+00:00"
-        },
-        {
-          "name": "ABC News Australia",
-          "title": "Russell Brand lodges appeal against rape and sexual assault convictions",
-          "url": "https://www.abc.net.au/news/2026-12-04/russell-brand-appeals-rape-sexual-assault-convictions/107460650",
-          "date": "2026-12-04T03:32:17+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Russell Brand to appeal against conviction for rape and sexual assault",
-          "url": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault",
-          "date": "2026-12-03T23:00:11+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
-          "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T22:10:56+00:00"
-        }
-      ],
-      "source_count": 4,
-      "malta_relevant": false,
-      "score": 3.97,
-      "expanded": "Russell Brand, 51, has filed an appeal against his conviction and 10‑and‑a‑half‑year prison sentence for rape and sexual assault. He was found guilty of raping a fan and assaulting three TV and radio workers.",
-      "why": "The appeal could alter a high‑profile criminal case involving a well‑known public figure.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
-      "summary": "A missile fired by Iran-backed Houthi rebels in Yemen damaged an office building in the heart of Riyadh, Saudi Arabia.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
-      "date": "2026-12-03T23:35:17+00:00",
-      "age": 6.222277913055555,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
-          "url": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
-          "date": "2026-12-03T23:35:17+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 3.83,
-      "expanded": "A missile fired by Iran‑backed Houthi rebels in Yemen struck an office building in Riyadh’s city center, marking the latest attack amid Yemen’s civil war, which has intensified alongside the U.S. and Israel’s conflict with Iran. Yemen’s ambassador to the U.S., Jamila Ali Rajaa, was interviewed about the widening war and the civilian crisis.",
-      "why": "The attack illustrates the spillover of Yemen’s conflict into Saudi Arabia, heightening regional instability and civilian risk.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    }
-  ],
-  "afternoon": [
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at a nuclear research and development facility.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T15:41:38+00:00",
-      "age": 0.23715485611111112,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-04T15:41:38+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Five killed in fire at Russian nuclear research centre",
-          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-          "date": "2026-12-04T13:27:38+00:00"
+          "title": "Russia: What really happened at the nuclear research center blast?",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-04T23:59:00+00:00"
         },
         {
           "name": "Euronews",
@@ -327,17 +175,109 @@
           "date": "2026-12-04T09:16:00+00:00"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 9.99,
-      "expanded": "A fire and explosion at a nuclear research centre in the Nizhny Novgorod region killed five people. Emergency officials said the incident posed no threat to the public or environment. Investigators linked the blaze to a spontaneously detonated powder charge in a conventional ammunition manufacturing area.",
-      "why": "The incident occurred at a facility that develops warheads for strategic missiles, raising concerns about safety at key defence sites.",
+      "score": 6.34,
+      "expanded": "A fire and explosion at a Russian nuclear research facility in Sarov killed five people. Russian authorities declared the site safe, and experts say the incident is not comparable to Chernobyl, though questions remain.",
+      "why": "The incident involved a facility that develops warheads for strategic missiles, raising concerns about safety and potential wider danger.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Cyborg insects selected for earthquake rescue field trials",
+      "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+      "date": "2026-12-05T03:20:02+00:00",
+      "age": 2.4234766133333334,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "title": "Cyborg insects selected for earthquake rescue field trials",
+          "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
+          "date": "2026-12-05T03:20:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.93,
+      "expanded": "Remote‑controlled insects engineered at the University of Queensland will be tested in simulated search‑and‑rescue drills for earthquakes under a new partnership with Fire and Rescue NSW.",
+      "why": "The trials could demonstrate a novel, low‑cost method for locating survivors in rubble where human or robotic access is limited.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "The National | Ottawa threatens to fight back after cyberattack",
+      "summary": "Dec. 4, 2026 | The federal government weighs striking back after a serious cyberattack. U.S. President Donald Trump tempers his support for embattled Nvidia CEO Jensen Huang. And, ICE agents detain a Canadian streamer after a reckless stunt.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
+      "date": "2026-12-05T02:00:00+00:00",
+      "age": 3.757365502222222,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "The National | Ottawa threatens to fight back after cyberattack",
+          "url": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
+          "date": "2026-12-05T02:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.9,
+      "expanded": "The federal government in Ottawa is considering a retaliatory response following a serious cyberattack that targeted the country. The decision reflects concerns about national security and the potential need to counter further cyber threats.",
+      "why": "It signals a possible escalation in cyber conflict and highlights the growing importance of cyber defense in national security policy.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Sweden forms new government under Prime Minister Ulf Kristersson",
+      "summary": "Sweden's Ulf Kristersson has begun his second term as prime minister, leading a four-party minority government after months of negotiations. Supporting Ukraine and tackling gang crime remain key priorities.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-04T14:43:00+00:00",
+      "age": 15.040698835555554,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Sweden forms new government under Prime Minister Ulf Kristersson",
+          "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-04T14:43:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.58,
+      "expanded": "Sweden’s Ulf Kristersson has started a second term as prime minister, heading a four‑party minority coalition formed after months of talks. The new government will focus on supporting Ukraine and addressing gang crime.",
+      "why": "The coalition’s priorities signal Sweden’s continued commitment to international security and domestic law‑enforcement challenges.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
+      "summary": "The discussions follow an agreement among EU leaders on a new format for the bloc’s participation in the talks.",
+      "source": "Politico Europe",
+      "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "date": "2026-12-04T14:09:10+00:00",
+      "age": 15.604587724444443,
+      "sources": [
+        {
+          "name": "Politico Europe",
+          "title": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
+          "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-12-04T14:09:10+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.57
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-04T16:55:51.757468+01:00"
+  ]
 }
