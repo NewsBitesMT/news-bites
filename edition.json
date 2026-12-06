@@ -1,97 +1,43 @@
 {
-  "edition_date": "2026-12-05",
-  "generated_at": "2026-12-05T06:45:26.515793+01:00",
+  "edition_date": "2026-12-06",
+  "generated_at": "2026-12-06T06:44:43.233956+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
       "cat": "Crime, War & Justice",
-      "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
-      "summary": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
-      "date": "2026-12-04T18:52:56+00:00",
-      "age": 10.87514328,
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-06T03:21:21+00:00",
+      "age": 2.3895094369444445,
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
-          "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
-          "date": "2026-12-04T18:52:56+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 9.7
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
-      "summary": "The court handed down the decision less than 24 hours before Hasan, who also wounded more than 30 people in an attack on fellow soldiers who were preparing to deploy, was set to die Saturday in the U.S. military's first execution since 1961.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
-      "date": "2026-12-04T19:57:56+00:00",
-      "age": 9.791809946666666,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
-          "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter",
-          "date": "2026-12-04T19:57:56+00:00"
+          "name": "BBC News",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-06T03:21:21+00:00"
         },
         {
           "name": "Deutsche Welle",
-          "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
-          "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-04T19:54:00+00:00"
+          "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-05T20:01:00+00:00"
+        },
+        {
+          "name": "ABC News Australia",
+          "title": "Australian among eight hostages killed after militants attack Pakistan mine",
+          "url": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
+          "date": "2026-12-05T19:16:26+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "malta_relevant": false,
-      "score": 8.23,
-      "expanded": "The U.S. Supreme Court denied a stay, allowing the firing‑squad execution of former Army Major Nidal Hasan, who killed 13 soldiers at Fort Hood in 2009. The decision came less than 24 hours before the scheduled execution, the first U.S. military execution since 1961.",
-      "why": "It marks the first military execution in over six decades and confirms the court’s stance on the legality of firing‑squad executions.",
+      "score": 6.93,
+      "expanded": "A militant attack on the Reko Diq mining project in Balochistan, Pakistan, killed eight people, including five Pakistanis, an Australian, and two South Africans. A Pakistani soldier died in a firefight, and security forces killed all seven gunmen. Dozens more were held hostage.",
+      "why": "The incident highlights ongoing security threats to foreign investment and mining operations in Balochistan.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-      "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T17:49:22+00:00",
-      "age": 35.93458772444444,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-          "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-03T17:49:22+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.0
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T02:00:24+00:00",
-      "age": 3.7506988355555557,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-05T02:00:24+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.9
     },
     {
       "cat": "Crime, War & Justice",
@@ -100,7 +46,7 @@
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/04/us-supreme-court-refuses-to-halt-execution-of-military-base-shooter",
       "date": "2026-12-04T21:30:28+00:00",
-      "age": 8.249587724444444,
+      "age": 32.2375649925,
       "sources": [
         {
           "name": "Euronews",
@@ -111,27 +57,11 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.77
-    },
-    {
-      "cat": "Major World Events",
-      "title": "'No reason to worry' over Nobel's peace prize independence, says expert",
-      "summary": "arch Institute Oslo, says US President Donald Trump has \"played a role\" in the \"misinterpretation\" of the decision of Norway's ruling Labour Party to not renew the mandate of Nobel Peace Prize committee president for the first time in 125 years.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/04/no-reason-to-worry-over-nobels-peace-prize-independence-says-expert",
-      "date": "2026-12-04T09:35:17+00:00",
-      "age": 20.169309946666665,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "'No reason to worry' over Nobel's peace prize independence, says expert",
-          "url": "https://www.euronews.com/video/2026/12/04/no-reason-to-worry-over-nobels-peace-prize-independence-says-expert",
-          "date": "2026-12-04T09:35:17+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.44
+      "score": 6.1,
+      "expanded": "The U.S. Supreme Court declined to stop the execution of Nidal Hasan, who is scheduled to be executed on Saturday at Fort Hood, Texas, the site of his 2009 mass shooting.",
+      "why": "It confirms the finality of Hasan’s death penalty sentence.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Major World Events",
@@ -140,7 +70,7 @@
       "source": "NPR",
       "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
       "date": "2026-12-04T07:12:34+00:00",
-      "age": 22.547921057777778,
+      "age": 46.53589832583333,
       "sources": [
         {
           "name": "NPR",
@@ -151,37 +81,31 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.37
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Russia: What really happened at the nuclear research center blast?",
-      "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-04T23:59:00+00:00",
-      "age": 5.774032168888889,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Russia: What really happened at the nuclear research center blast?",
-          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-04T23:59:00+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "Munitions blast kills five at Russian nuclear research centre",
-          "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
-          "date": "2026-12-04T09:16:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.34,
-      "expanded": "A fire and explosion at a Russian nuclear research facility in Sarov killed five people. Russian authorities declared the site safe, and experts say the incident is not comparable to Chernobyl, though questions remain.",
-      "why": "The incident involved a facility that develops warheads for strategic missiles, raising concerns about safety and potential wider danger.",
+      "score": 6.0,
+      "expanded": "The chair of the Nobel Peace Prize committee has been denied a second term, a rare decision. The move comes after President Trump alleged the prize is political and linked to Norway, a claim he has long pursued.",
+      "why": "It signals a rare shift in Nobel governance amid political pressure, potentially affecting the prize’s independence and international reputation.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "summary": "Victoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement .",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "date": "2026-12-05T19:00:35+00:00",
+      "age": 10.735620548055556,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+          "date": "2026-12-05T19:00:35+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.7
     },
     {
       "cat": "Science & Technology",
@@ -190,7 +114,7 @@
       "source": "Phys.org",
       "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
       "date": "2026-12-05T03:20:02+00:00",
-      "age": 2.4234766133333334,
+      "age": 26.411453881388887,
       "sources": [
         {
           "name": "Phys.org",
@@ -201,79 +125,187 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.93,
-      "expanded": "Remote‑controlled insects engineered at the University of Queensland will be tested in simulated search‑and‑rescue drills for earthquakes under a new partnership with Fire and Rescue NSW.",
-      "why": "The trials could demonstrate a novel, low‑cost method for locating survivors in rubble where human or robotic access is limited.",
+      "score": 5.27,
+      "expanded": "Remote‑controlled cyborg insects created at the University of Queensland will be tested in simulated search‑and‑rescue scenarios under a new research agreement with Fire and Rescue NSW.",
+      "why": "The trials could demonstrate a novel, low‑cost method for locating survivors in earthquake‑damaged areas.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "EU says recent Russian attacks could be war crimes as strikes kill eight in Ukraine",
+      "summary": "Russia has stepped up its aerial attacks on Ukraine as winter sets in, repeatedly targeting the country's energy network, bridges and other infrastructure.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+      "date": "2026-12-05T13:09:26+00:00",
+      "age": 16.588120548055556,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "EU says recent Russian attacks could be war crimes as strikes kill eight in Ukraine",
+          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine",
+          "date": "2026-12-05T13:09:26+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+          "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-05T12:46:00+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.04,
+      "expanded": "The EU’s top diplomat said Russia’s recent aerial attacks on Ukraine, which have targeted energy infrastructure, bridges and other facilities, could constitute war crimes. The strikes have killed eight civilians.",
+      "why": "If confirmed, the attacks could trigger international legal action against Russia.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "summary": "in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "date": "2026-12-05T13:01:34+00:00",
+      "age": 16.719231659166667,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+          "date": "2026-12-05T13:01:34+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "China: Dozens killed as truck catches fire inside tunnel",
+          "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-05T07:46:00+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.04
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
+      "summary": "Europe is once again urging Russia to the negotiation table to end the war in Ukraine.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+      "date": "2026-12-05T12:58:22+00:00",
+      "age": 16.7725649925,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Europe pushes for Ukraine peace talks as Russia fuels new controversy",
+          "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+          "date": "2026-12-05T12:58:22+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.53,
+      "expanded": "Europe is urging Russia to return to negotiations to end the Ukraine war. A Japanese transcript surfaced claiming Britain and France leaders discussed continuing the conflict; both London and Paris have called the call a likely forgery.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Barrow seeking third term in Gambia's presidential election",
+      "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-05T10:56:00+00:00",
+      "age": 18.812009436944443,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Barrow seeking third term in Gambia's presidential election",
+          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-05T10:56:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.48,
+      "expanded": "Incumbent Gambian President Adama Barrow is running for a third term, with polls indicating he is likely to win again. Voters are increasingly worried about inflation and unreliable electricity supply.",
+      "why": "Barrow’s potential third term could extend his influence amid economic and infrastructure challenges.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Science & Technology",
-      "title": "The National | Ottawa threatens to fight back after cyberattack",
-      "summary": "Dec. 4, 2026 | The federal government weighs striking back after a serious cyberattack. U.S. President Donald Trump tempers his support for embattled Nvidia CEO Jensen Huang. And, ICE agents detain a Canadian streamer after a reckless stunt.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
-      "date": "2026-12-05T02:00:00+00:00",
-      "age": 3.757365502222222,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "The National | Ottawa threatens to fight back after cyberattack",
-          "url": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
-          "date": "2026-12-05T02:00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.9,
-      "expanded": "The federal government in Ottawa is considering a retaliatory response following a serious cyberattack that targeted the country. The decision reflects concerns about national security and the potential need to counter further cyber threats.",
-      "why": "It signals a possible escalation in cyber conflict and highlights the growing importance of cyber defense in national security policy.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Sweden forms new government under Prime Minister Ulf Kristersson",
-      "summary": "Sweden's Ulf Kristersson has begun his second term as prime minister, leading a four-party minority government after months of negotiations. Supporting Ukraine and tackling gang crime remain key priorities.",
+      "title": "Russia: What really happened at the nuclear research center blast?",
+      "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-04T14:43:00+00:00",
-      "age": 15.040698835555554,
+      "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-04T23:59:00+00:00",
+      "age": 29.762009436944442,
       "sources": [
         {
           "name": "Deutsche Welle",
-          "title": "Sweden forms new government under Prime Minister Ulf Kristersson",
-          "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-04T14:43:00+00:00"
+          "title": "Russia: What really happened at the nuclear research center blast?",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-04T23:59:00+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.58,
-      "expanded": "Sweden’s Ulf Kristersson has started a second term as prime minister, heading a four‑party minority coalition formed after months of talks. The new government will focus on supporting Ukraine and addressing gang crime.",
-      "why": "The coalition’s priorities signal Sweden’s continued commitment to international security and domestic law‑enforcement challenges.",
+      "score": 4.17,
+      "expanded": "Russian authorities declared the situation under control after a fire and explosion at a nuclear research facility killed five people. Experts stated the incident is not comparable to the Chernobyl disaster, though questions remain.",
+      "why": "The incident involved a nuclear research center, raising concerns about safety and potential environmental impact.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "Spanish election, Art Basel Miami Beach, Gian Lorenzo Bernini—podcast",
+      "summary": "In this week's episode, Ben Luke discusses the impact of the Spanish election on art and culture, editor-in-chief Ben Sutton and chief contributing editor Gareth Harris report from Miami Art Week and Ben Luke learns about a newly attributed…",
+      "source": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/12/04/spanish-election-art-basel-miami-beach-gian-lorenzo-berninipodcast",
+      "date": "2026-12-04T11:34:17+00:00",
+      "age": 42.17395388138889,
+      "sources": [
+        {
+          "name": "The Art Newspaper",
+          "title": "Spanish election, Art Basel Miami Beach, Gian Lorenzo Bernini—podcast",
+          "url": "https://www.theartnewspaper.com/2026/12/04/spanish-election-art-basel-miami-beach-gian-lorenzo-berninipodcast",
+          "date": "2026-12-04T11:34:17+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.0,
+      "expanded": "Ben Luke hosts a podcast episode covering three topics: the influence of the Spanish election on art and culture, live reports from Miami Art Week by editor‑in‑chief Ben Sutton and chief contributing editor Gareth Harris, and a newly attributed Bernini portrait currently displayed in Vienna.",
+      "why": "The episode links political events to cultural trends, offers real‑time coverage of a major art fair, and highlights a significant Bernini attribution.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Politics & Government",
-      "title": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-      "summary": "The discussions follow an agreement among EU leaders on a new format for the bloc’s participation in the talks.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-04T14:09:10+00:00",
-      "age": 15.604587724444443,
+      "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "date": "2026-12-04T06:32:22+00:00",
+      "age": 47.20589832583333,
       "sources": [
         {
-          "name": "Politico Europe",
-          "title": "EU to hold call with Witkoff and Kushner on Ukraine peace talks",
-          "url": "https://www.politico.eu/article/eu-us-hold-call-steve-witkoff-jared-kushner-ukraine-peace-talks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-04T14:09:10+00:00"
+          "name": "NPR",
+          "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+          "date": "2026-12-04T06:32:22+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.57
+      "score": 4.0,
+      "expanded": "Edmundo González, a retired Venezuelan ambassador who is widely recognized as the winner of the country’s last presidential election, returned from exile in Spain on Thursday after more than two years abroad to avoid arrest.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
   "afternoon": [],
