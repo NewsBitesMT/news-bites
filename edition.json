@@ -302,8 +302,54 @@
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "Outgoing CEO of Canadian Museum for Human Rights encourages support for national museum following resignation",
+      "summary": "Isha Khan, the outgoing chief executive officer of the Canadian Museum for Human Rights, is encouraging funders and patrons alike to continue offering their support.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/manitoba/outgoing-ceo-winnipeg-museum-support-resignation-9.7450467?cmp=rss",
+      "date": "2026-12-07T10:00:00+00:00",
+      "age": 5.958750158611111,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Outgoing CEO of Canadian Museum for Human Rights encourages support for national museum following resignation",
+          "url": "https://www.cbc.ca/news/canada/manitoba/outgoing-ceo-winnipeg-museum-support-resignation-9.7450467?cmp=rss",
+          "date": "2026-12-07T10:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.83
+    },
+    {
+      "cat": "Health & Wellness",
+      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
+      "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+      "date": "2026-12-07T09:20:21+00:00",
+      "age": 6.619583491944445,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
+          "date": "2026-12-07T09:20:21+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.82,
+      "expanded": "A new mRNA vaccine cut neuroblastoma tumor size by 70% and slowed growth in pre‑clinical studies.",
+      "why": "It suggests a potential for more effective, personalized treatments for hard‑to‑treat childhood cancers.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-07T16:57:31.500550+01:00"
 }
