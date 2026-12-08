@@ -1,327 +1,51 @@
 {
-  "edition_date": "2026-12-07",
-  "generated_at": "2026-12-07T06:55:59.050831+01:00",
+  "edition_date": "2026-12-08",
+  "generated_at": "2026-12-08T06:47:05.098495+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Politics & Government",
-      "title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
-      "summary": "European officials have outlined a framework for negotiations but say the process is stuck because Putin shows no interest in peace.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-06T13:15:05+00:00",
-      "age": 16.681680789999998,
+      "cat": "Business & Marketing",
+      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+      "summary": "pp or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, even as governor Michele Bullock warned that 2027 is “going to be a difficult year for many Australians” and flagged that a rate cut remained a distant prospect.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "date": "2026-12-08T03:42:16+00:00",
+      "age": 2.0803051411111113,
       "sources": [
-        {
-          "name": "Politico Europe",
-          "title": "Ukraine peace talks plan includes path to ease sanctions on Russia",
-          "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-06T13:15:05+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 8.54
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T18:02:44+00:00",
-      "age": 11.887514123333332,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-          "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-06T18:02:44+00:00"
-        },
         {
           "name": "The Guardian",
-          "title": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
-          "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
-          "date": "2026-12-06T15:34:04+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "WATCH: Senate Democratic leader Chuck Schumer says he won't seek reelection in 2028",
-          "url": "https://www.pbs.org/newshour/politics/senate-democratic-leader-chuck-schumer-wont-seek-reelection-in-2028",
-          "date": "2026-12-06T15:16:11+00:00"
-        },
-        {
-          "name": "CBC News",
-          "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
-          "url": "https://www.cbc.ca/news/world/chuck-schumer-retiring-2028-senate-democrats-9.7449986?cmp=rss",
-          "date": "2026-12-06T13:21:13+00:00"
+          "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+          "date": "2026-12-08T03:42:16+00:00"
         }
       ],
-      "source_count": 4,
+      "source_count": 1,
       "malta_relevant": false,
-      "score": 7.67,
-      "expanded": "New York Senator Chuck Schumer, who has served since 1974 and is the incoming Senate majority leader, announced he will not run for re‑election in 2028, saying he is ready to pass the baton to a new generation after the party’s midterm gains.",
-      "why": "His retirement will open a seat for a new leader and signal a generational shift in the Senate Democratic caucus.",
+      "score": 7.94,
+      "expanded": "The Reserve Bank of Australia kept its cash rate unchanged at 4.85% during its final meeting of 2026, preventing a sixth rate hike in the year. Governor Michele Bullock cautioned that 2027 could be challenging for Australians and that a rate cut is still far off, noting inflation remains high and restrictive financial conditions are necessary.",
+      "why": "The decision eases pressure on mortgage holders before Christmas but signals continued tight monetary policy amid persistent inflation.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
-    {
-      "cat": "Science & Technology",
-      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-      "date": "2026-12-05T21:29:51+00:00",
-      "age": 32.43556967888889,
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-          "date": "2026-12-05T21:29:51+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.1,
-      "expanded": "Scientists at EPFL have proposed a new theory that explains how plasma flows, magnetic fields, and particle interactions combine to trigger a dramatic reduction in turbulence when plasma is heated beyond a critical threshold, potentially stabilizing superheated plasma for efficient energy production.",
-      "why": "It could address a key obstacle in achieving practical nuclear fusion, bringing the Sun’s power closer to Earth-based use.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "summary": "The Dosimetry Law could reduce add-on sentences for crimes against Brazil's democracy, despite Lula's opposition.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-      "date": "2026-12-06T21:07:38+00:00",
-      "age": 8.805847456666667,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-          "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-          "date": "2026-12-06T21:07:38+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.76
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Gambian president wins third term in tight election",
-      "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T18:53:33+00:00",
-      "age": 11.040569678888888,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Gambian president wins third term in tight election",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-06T18:53:33+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "Gambia: President Adama Barrow wins re-election",
-          "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-06T18:11:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.19,
-      "expanded": "Adama Barrow, the Gambian president, won a third term in a close election, defeating former vice‑president Ousainu Darboe. The electoral commission confirmed Barrow’s victory.",
-      "why": "Barrow’s third term extends his decade‑long rule, affecting Gambia’s political stability and governance.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
-      "summary": "The current Ebola epidemic has already killed over 6,200 people in the DR Congo since it was declared in May.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
-      "date": "2026-12-06T16:20:22+00:00",
-      "age": 13.593625234444444,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "WHO: Escalating violence in the DR Congo threatens efforts to contain Ebola outbreak",
-          "url": "https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak",
-          "date": "2026-12-06T16:20:22+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-06T14:08:35+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.12,
-      "expanded": "The World Health Organization says that escalating armed conflict in the Democratic Republic of Congo is undermining efforts to control the current Ebola epidemic, which has already claimed more than 6,200 lives since it began in May.",
-      "why": "Violence hampers disease‑control measures, increasing risk of further spread and mortality.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Pakistani government 'profoundly sad' after Australian man killed in terror attack",
-      "summary": "Army veteran Shane Hudson was killed by militants in a terror attack over the weekend, with the Pakistani prime minister's office vowing a full investigation into the incident.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832",
-      "date": "2026-12-06T18:55:31+00:00",
-      "age": 11.00779190111111,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Pakistani government 'profoundly sad' after Australian man killed in terror attack",
-          "url": "https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832",
-          "date": "2026-12-06T18:55:31+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.69
-    },
-    {
-      "cat": "Major World Events",
-      "title": "What three key economic signs are telling us about recession",
-      "summary": "Between rate hikes, inflation and rising unemployment, it can be hard to avoid talk of a possible recession. But if it happens, how and when will we know? And as the cost of living bites, does it even matter?",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-07/is-australia-heading-for-recession-how-to-know/107424732",
-      "date": "2026-12-06T18:33:28+00:00",
-      "age": 11.37529190111111,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "What three key economic signs are telling us about recession",
-          "url": "https://www.abc.net.au/news/2026-12-07/is-australia-heading-for-recession-how-to-know/107424732",
-          "date": "2026-12-06T18:33:28+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.68
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Cyborg insects selected for earthquake rescue field trials",
-      "summary": "Remote-controlled \"cyborg\" insects developed at The University of Queensland will be put through simulated search and rescue scenarios as part of a new research agreement with Fire and Rescue NSW (FRNSW).",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
-      "date": "2026-12-05T03:20:02+00:00",
-      "age": 50.599180790000005,
-      "sources": [
-        {
-          "name": "Phys.org",
-          "title": "Cyborg insects selected for earthquake rescue field trials",
-          "url": "https://phys.org/news/2026-12-cyborg-insects-earthquake-field-trials.html",
-          "date": "2026-12-05T03:20:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.0,
-      "expanded": "Remote‑controlled insects engineered at the University of Queensland will be tested in simulated search‑and‑rescue drills under a new partnership with Fire and Rescue NSW.",
-      "why": "The trials could demonstrate a novel, low‑cost method for locating survivors in rubble after earthquakes.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
-      "summary": "The move comes only weeks after the UN's top court found Myanmar guilty of genocide.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-      "date": "2026-12-07T05:15:53+00:00",
-      "age": 0.6683474566666666,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
-          "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss",
-          "date": "2026-12-07T05:15:53+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.98
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
-      "summary": "Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
-      "date": "2026-12-07T02:05:38+00:00",
-      "age": 3.83918079,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
-          "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election",
-          "date": "2026-12-07T02:05:38+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.89,
-      "expanded": "In the parliamentary election held on Sunday in Northern Cyprus, the pro‑reunification Republican Turkish Party secured 25 of 50 seats, receiving 40.3% of the vote, just one seat shy of a majority. The result is seen as a boost for renewed talks with Greek Cypriots, following the election of pro‑unification President Tufan Erhurman a year earlier.",
-      "why": "The outcome may advance negotiations toward a unified Cyprus, reflecting a shift toward reunification policy in the north.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "AI can be new beginning for science, say Nobel medicine laureates",
-      "summary": "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said Sunday.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
-      "date": "2026-12-06T20:29:48+00:00",
-      "age": 9.436403012222222,
-      "sources": [
-        {
-          "name": "Phys.org",
-          "title": "AI can be new beginning for science, say Nobel medicine laureates",
-          "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html",
-          "date": "2026-12-06T20:29:48+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.74,
-      "expanded": "Two recipients of the 2026 Nobel Prize in medicine said artificial intelligence could usher in a new era for scientific discovery, but emphasized that AI should be used as a tool rather than a complete replacement for human researchers.",
-      "why": "Their endorsement highlights AI’s potential to accelerate medical breakthroughs while cautioning against overreliance on technology.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    }
-  ],
-  "afternoon": [
     {
       "cat": "Art, Artists & History of Art",
-      "title": "Outgoing CEO of Canadian Museum for Human Rights encourages support for national museum following resignation",
-      "summary": "Isha Khan, the outgoing chief executive officer of the Canadian Museum for Human Rights, is encouraging funders and patrons alike to continue offering their support.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/canada/manitoba/outgoing-ceo-winnipeg-museum-support-resignation-9.7450467?cmp=rss",
-      "date": "2026-12-07T10:00:00+00:00",
-      "age": 5.958750158611111,
+      "title": "Leader of Canadian Museum for Human Rights resigns amid scandal over Palestine exhibition",
+      "summary": "Isha Khan had been a vocal defender of a small show at the Winnipeg museum devoted to the Nakba and its legacy in the Canadian Muslim community",
+      "source": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/12/07/isha-khan-resigns-leader-canadian-museum-human-rights-palestine-exhibition-scandal",
+      "date": "2026-12-08T03:03:25+00:00",
+      "age": 2.727805141111111,
       "sources": [
         {
-          "name": "CBC News",
-          "title": "Outgoing CEO of Canadian Museum for Human Rights encourages support for national museum following resignation",
-          "url": "https://www.cbc.ca/news/canada/manitoba/outgoing-ceo-winnipeg-museum-support-resignation-9.7450467?cmp=rss",
-          "date": "2026-12-07T10:00:00+00:00"
+          "name": "The Art Newspaper",
+          "title": "Leader of Canadian Museum for Human Rights resigns amid scandal over Palestine exhibition",
+          "url": "https://www.theartnewspaper.com/2026/12/07/isha-khan-resigns-leader-canadian-museum-human-rights-palestine-exhibition-scandal",
+          "date": "2026-12-08T03:03:25+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.83
+      "score": 7.92
     },
     {
       "cat": "Health & Wellness",
@@ -330,7 +54,7 @@
       "source": "ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
       "date": "2026-12-07T09:20:21+00:00",
-      "age": 6.619583491944445,
+      "age": 20.44558291888889,
       "sources": [
         {
           "name": "ScienceDaily",
@@ -341,15 +65,233 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.82,
-      "expanded": "A new mRNA vaccine cut neuroblastoma tumor size by 70% and slowed growth in pre‑clinical studies.",
+      "score": 7.43,
+      "expanded": "A new mRNA vaccine cut neuroblastoma tumor size by 70% and slowed tumor growth in pre‑clinical studies.",
       "why": "It suggests a potential for more effective, personalized treatments for hard‑to‑treat childhood cancers.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "All signs point to Bank of Canada raising interest rates this week",
+      "summary": "All of Canada's major banks believe the Bank of Canada will raise interest rates this week. The central bank is worried about inflation, but others are worried a rate hike will further slow an already weak economy.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
+      "date": "2026-12-07T09:00:00+00:00",
+      "age": 20.784749585555556,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "All signs point to Bank of Canada raising interest rates this week",
+          "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
+          "date": "2026-12-07T09:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.42,
+      "expanded": "Major Canadian banks expect the Bank of Canada to raise interest rates this week, citing concerns over inflation. Some banks worry the hike could further slow an already weak economy.",
+      "why": "A rate increase would affect borrowing costs, consumer spending, and the broader Canadian economy.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "News Wrap: Supreme Court hears case on whether parents can challenge trans youth law",
+      "summary": "r runaways, Britain's prime minister says the UK will begin supplying Ukraine with long-range cruise missiles, NASA released the first images from its Nancy Grace Roman Space Telescope and Tesla and SpaceX called off talks on a corporate merger.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-hears-case-on-whether-parents-can-challenge-trans-youth-law",
+      "date": "2026-12-07T23:50:24+00:00",
+      "age": 5.944749585555555,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "News Wrap: Supreme Court hears case on whether parents can challenge trans youth law",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-hears-case-on-whether-parents-can-challenge-trans-youth-law",
+          "date": "2026-12-07T23:50:24+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.83,
+      "expanded": "The U.S. Supreme Court is hearing a case that could allow parents to challenge state policies related to transgender youth.",
+      "why": "It could affect how states regulate transgender youth rights and parental involvement.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+      "summary": "US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-08T04:53:00+00:00",
+      "age": 0.9014162522222222,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+          "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-08T04:53:00+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
+          "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+          "date": "2026-12-08T04:23:41+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+          "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
+          "date": "2026-12-07T20:39:01+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 5.97,
+      "expanded": "President Donald Trump warned that if Congress does not prevent a government shutdown, he would cut U.S. aid to Ukraine and withdraw troops from Asia and Europe. He made the remarks during a speech at the Reagan National Defense Forum and in statements to the press.",
+      "why": "The threat signals a potential reduction in U.S. military support for Ukraine and a shift in troop deployments, affecting international security dynamics.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+      "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+      "date": "2026-12-08T04:32:37+00:00",
+      "age": 1.2411384744444445,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+          "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+          "date": "2026-12-08T04:32:37+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.97
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
+      "summary": "Thomas Begay, one of the last surviving Navajo Code Talkers who used their language to communicate military secrets during World War II, has died",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died",
+      "date": "2026-12-07T20:03:13+00:00",
+      "age": 9.731138474444446,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
+          "url": "https://www.pbs.org/newshour/nation/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died",
+          "date": "2026-12-07T20:03:13+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "One of last WW2 Navajo Code Talkers dies",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-07T11:16:10+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.23,
+      "expanded": "Thomas Begay, a Navajo Code Talker who helped develop an unbreakable code for the U.S. military during World War II, has died. He was among the last surviving members of the group that used the Navajo language to transmit secret messages.",
+      "why": "His death marks the passing of one of the few remaining veterans who contributed to a critical wartime communication system.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "David Lisnard’s week of truth as he crashes the French election race",
+      "summary": "The Cannes mayor’s surge faces a test this week as he fields questions on his platform and holds his first major rally.",
+      "source": "Politico Europe",
+      "url": "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "date": "2026-12-08T03:00:00+00:00",
+      "age": 2.7847495855555553,
+      "sources": [
+        {
+          "name": "Politico Europe",
+          "title": "David Lisnard’s week of truth as he crashes the French election race",
+          "url": "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-12-08T03:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.92
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Ten days after Victoria's election, these seats remain in doubt",
+      "summary": "The contests in seven seats are either too close or different kinds of contests so there is still doubt as to the eventual winner and Victorians likely won't know until the end of the week.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-08/vic-election-seats-in-doubt-latest-results-broadmeadows-essendon/107473336",
+      "date": "2026-12-08T01:12:19+00:00",
+      "age": 4.579471807777778,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Ten days after Victoria's election, these seats remain in doubt",
+          "url": "https://www.abc.net.au/news/2026-12-08/vic-election-seats-in-doubt-latest-results-broadmeadows-essendon/107473336",
+          "date": "2026-12-08T01:12:19+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.87,
+      "expanded": "Seven Victorian seats are still undecided after the election, with contests either too close or of different types, leaving outcomes uncertain until the end of the week.",
+      "why": "The unresolved seats mean Victoria’s full parliamentary composition remains unclear, affecting governance and policy decisions.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+      "summary": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+      "date": "2026-12-07T21:54:10+00:00",
+      "age": 7.881971807777777,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+          "date": "2026-12-07T21:54:10+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.78
+    },
+    {
+      "cat": "Major World Events",
+      "title": "EU dangles security architecture to draw Russia into peace talks",
+      "summary": "With peace talks stuck, the EU has dropped its red line on security architecture, hoping Russia will engage \"meaningfully\" in diplomacy.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks",
+      "date": "2026-12-07T14:57:24+00:00",
+      "age": 14.82808291888889,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "EU dangles security architecture to draw Russia into peace talks",
+          "url": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks",
+          "date": "2026-12-07T14:57:24+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.59
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-07T16:57:31.500550+01:00"
+  ]
 }
