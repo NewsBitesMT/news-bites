@@ -290,8 +290,60 @@
       "score": 4.59
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Crime, War & Justice",
+      "title": "AfD to lead Germany's first far-right state government since World War II",
+      "summary": "The Alternative for Germany (AfD) party will form the country's first far-right state government since World War II, marking another setback for Chancellor Friedrich Merz and prompting protests.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448",
+      "date": "2026-12-08T13:26:58+00:00",
+      "age": 2.4869151438888886,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "AfD to lead Germany's first far-right state government since World War II",
+          "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448",
+          "date": "2026-12-08T13:26:58+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+          "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-08T12:07:00+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 7.43,
+      "expanded": "The Alternative for Germany (AfD) party has formed a state government, making it the first far‑right party to lead a German state since the end of World War II. Ulrich Siegmund was elected premier in the second round of voting.",
+      "why": "It marks a historic shift in German politics, indicating the rise of far‑right influence at the state level.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
+      "summary": "The French government will face no-confidence motions after triggering a constitutional backdoor to pass the 2027 budget without a parliamentary vote.",
+      "source": "Politico Europe",
+      "url": "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "date": "2026-12-08T15:54:47+00:00",
+      "age": 0.02330403277777778,
+      "sources": [
+        {
+          "name": "Politico Europe",
+          "title": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
+          "url": "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-12-08T15:54:47+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.0
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-08T16:56:10.894505+01:00"
 }
