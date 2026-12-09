@@ -296,8 +296,34 @@
       "score": 4.62
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Major World Events",
+      "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+      "summary": "President Donald Trump emailed members of the Federal Reserve's board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
+      "date": "2026-12-09T13:57:09+00:00",
+      "age": 2.657311051111111,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
+          "url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
+          "date": "2026-12-09T13:57:09+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.93,
+      "expanded": "President Donald Trump sent emails to members of the Federal Reserve’s board of governors over the weekend, claiming that U.S. interest rates are too high and should be lowered.",
+      "why": "The emails suggest a former president is attempting to influence the Fed’s policy decisions.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-09T17:36:35.319765+01:00"
 }
