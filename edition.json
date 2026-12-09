@@ -1,40 +1,66 @@
 {
-  "edition_date": "2026-12-08",
-  "generated_at": "2026-12-08T06:47:05.098495+01:00",
+  "edition_date": "2026-12-09",
+  "generated_at": "2026-12-09T07:25:54.537410+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Business & Marketing",
-      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-      "summary": "pp or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, even as governor Michele Bullock warned that 2027 is “going to be a difficult year for many Australians” and flagged that a rate cut remained a distant prospect.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-      "date": "2026-12-08T03:42:16+00:00",
-      "age": 2.0803051411111113,
+      "cat": "Science & Technology",
+      "title": "Science Nobel Prize laureates tend to come from a handful of countries—how the nomination process may help explain why",
+      "summary": "The 2026 Nobel Prizes will be presented on Dec. 10, marking the 125th anniversary of the first Nobel awards ceremony.",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-science-nobel-prize-laureates-tend.html",
+      "date": "2026-12-09T00:00:01+00:00",
+      "age": 6.4315381725,
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-          "date": "2026-12-08T03:42:16+00:00"
+          "name": "Phys.org",
+          "title": "Science Nobel Prize laureates tend to come from a handful of countries—how the nomination process may help explain why",
+          "url": "https://phys.org/news/2026-12-science-nobel-prize-laureates-tend.html",
+          "date": "2026-12-09T00:00:01+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.94,
-      "expanded": "The Reserve Bank of Australia kept its cash rate unchanged at 4.85% during its final meeting of 2026, preventing a sixth rate hike in the year. Governor Michele Bullock cautioned that 2027 could be challenging for Australians and that a rate cut is still far off, noting inflation remains high and restrictive financial conditions are necessary.",
-      "why": "The decision eases pressure on mortgage holders before Christmas but signals continued tight monetary policy amid persistent inflation.",
+      "score": 11.82
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+      "summary": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+      "date": "2026-12-09T02:08:01+00:00",
+      "age": 4.298204839166667,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+          "date": "2026-12-09T02:08:01+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
+          "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges",
+          "date": "2026-12-08T20:04:59+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 8.38,
+      "expanded": "The U.S. Supreme Court is reviewing Arizona’s law that mandates proof of citizenship for voter registration and allows the removal of non‑citizen names from voter rolls. Republicans largely support the measure, while advocacy groups warn it could disenfranchise eligible voters.",
+      "why": "The decision could shape voter‑registration rules nationwide and affect turnout in upcoming elections.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Art, Artists & History of Art",
       "title": "Leader of Canadian Museum for Human Rights resigns amid scandal over Palestine exhibition",
-      "summary": "Isha Khan had been a vocal defender of a small show at the Winnipeg museum devoted to the Nakba and its legacy in the Canadian Muslim community",
+      "summary": "Isha Khan had been a vocal defender of a small show at the Winnipeg museum devoted to the Nakba",
       "source": "The Art Newspaper",
       "url": "https://www.theartnewspaper.com/2026/12/07/isha-khan-resigns-leader-canadian-museum-human-rights-palestine-exhibition-scandal",
       "date": "2026-12-08T03:03:25+00:00",
-      "age": 2.727805141111111,
+      "age": 27.374871505833333,
       "sources": [
         {
           "name": "The Art Newspaper",
@@ -45,7 +71,7 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.92
+      "score": 7.24
     },
     {
       "cat": "Health & Wellness",
@@ -54,7 +80,7 @@
       "source": "ScienceDaily",
       "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
       "date": "2026-12-07T09:20:21+00:00",
-      "age": 20.44558291888889,
+      "age": 45.09264928361111,
       "sources": [
         {
           "name": "ScienceDaily",
@@ -65,285 +91,213 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.43,
+      "score": 7.0,
       "expanded": "A new mRNA vaccine cut neuroblastoma tumor size by 70% and slowed tumor growth in pre‑clinical studies.",
       "why": "It suggests a potential for more effective, personalized treatments for hard‑to‑treat childhood cancers.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Business & Marketing",
-      "title": "All signs point to Bank of Canada raising interest rates this week",
-      "summary": "All of Canada's major banks believe the Bank of Canada will raise interest rates this week. The central bank is worried about inflation, but others are worried a rate hike will further slow an already weak economy.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
-      "date": "2026-12-07T09:00:00+00:00",
-      "age": 20.784749585555556,
+      "cat": "Crime, War & Justice",
+      "title": "How a Supreme Court case could make it harder to register to vote",
+      "summary": "The Supreme Court heard arguments in a case that could allow states to add new restrictions to voter registration.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+      "date": "2026-12-08T23:40:29+00:00",
+      "age": 6.757093728055556,
       "sources": [
         {
-          "name": "CBC News",
-          "title": "All signs point to Bank of Canada raising interest rates this week",
-          "url": "https://www.cbc.ca/news/business/bank-of-canada-raising-interest-rates-9.6932058?cmp=rss",
-          "date": "2026-12-07T09:00:00+00:00"
+          "name": "PBS NewsHour",
+          "title": "How a Supreme Court case could make it harder to register to vote",
+          "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
+          "date": "2026-12-08T23:40:29+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.42,
-      "expanded": "Major Canadian banks expect the Bank of Canada to raise interest rates this week, citing concerns over inflation. Some banks worry the hike could further slow an already weak economy.",
-      "why": "A rate increase would affect borrowing costs, consumer spending, and the broader Canadian economy.",
+      "score": 6.81,
+      "expanded": "The Supreme Court heard arguments on a case that could let states impose additional voter‑registration restrictions. The case centers on Arizona’s election law, enacted by a GOP‑led legislature after President Trump’s false claims of 2020 election fraud.",
+      "why": "If the Court rules in favor, states may add new barriers to voter registration, potentially affecting voter access.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "News Wrap: Supreme Court hears case on whether parents can challenge trans youth law",
-      "summary": "r runaways, Britain's prime minister says the UK will begin supplying Ukraine with long-range cruise missiles, NASA released the first images from its Nancy Grace Roman Space Telescope and Tesla and SpaceX called off talks on a corporate merger.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-hears-case-on-whether-parents-can-challenge-trans-youth-law",
-      "date": "2026-12-07T23:50:24+00:00",
-      "age": 5.944749585555555,
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-08T16:56:50+00:00",
+      "age": 13.484593728055556,
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "title": "News Wrap: Supreme Court hears case on whether parents can challenge trans youth law",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-hears-case-on-whether-parents-can-challenge-trans-youth-law",
-          "date": "2026-12-07T23:50:24+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.83,
-      "expanded": "The U.S. Supreme Court is hearing a case that could allow parents to challenge state policies related to transgender youth.",
-      "why": "It could affect how states regulate transgender youth rights and parental involvement.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Trump threatens Ukraine aid cuts if US government shuts down",
-      "summary": "US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan, with a Friday deadline looming.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-08T04:53:00+00:00",
-      "age": 0.9014162522222222,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Trump threatens Ukraine aid cuts if US government shuts down",
-          "url": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-08T04:53:00+00:00"
+          "name": "BBC News",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-08T16:56:50+00:00"
         },
         {
           "name": "France 24",
-          "title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
-          "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-          "date": "2026-12-08T04:23:41+00:00"
+          "title": "Far-right AfD takes power in German state: Europe shifting to the far right?",
+          "url": "https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right",
+          "date": "2026-12-08T16:46:39+00:00"
         },
         {
-          "name": "Euronews",
-          "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
-          "url": "https://www.euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
-          "date": "2026-12-07T20:39:01+00:00"
+          "name": "The Guardian",
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+          "date": "2026-12-08T16:27:37+00:00"
         }
       ],
       "source_count": 3,
       "malta_relevant": false,
-      "score": 5.97,
-      "expanded": "President Donald Trump warned that if Congress does not prevent a government shutdown, he would cut U.S. aid to Ukraine and withdraw troops from Asia and Europe. He made the remarks during a speech at the Reagan National Defense Forum and in statements to the press.",
-      "why": "The threat signals a potential reduction in U.S. military support for Ukraine and a shift in troop deployments, affecting international security dynamics.",
+      "score": 6.63,
+      "expanded": "In Saxony-Anhalt, Ulrich Siegmund of the Alternative for Germany (AfD) was elected governor, marking the first time a far‑right party has taken state leadership in Germany since World War II. The election followed a vote by regional lawmakers and was accompanied by protests outside the parliament in Magdeburg, where a Die Linke member used a loudspeaker that was confiscated.",
+      "why": "It signals a significant shift in German politics, indicating the AfD’s growing influence and raising concerns about the future of liberal democracy in the country.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Business & Marketing",
-      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
-      "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+      "cat": "Crime, War & Justice",
+      "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
+      "summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-      "date": "2026-12-08T04:32:37+00:00",
-      "age": 1.2411384744444445,
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+      "date": "2026-12-09T00:00:00+00:00",
+      "age": 6.431815950277778,
       "sources": [
         {
           "name": "Al Jazeera English",
-          "title": "Australia’s business conditions plummet amid recession fears, survey finds",
-          "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-          "date": "2026-12-08T04:32:37+00:00"
+          "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+          "date": "2026-12-09T00:00:00+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.97
+      "score": 6.32
     },
     {
-      "cat": "Crime, War & Justice",
-      "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-      "summary": "Thomas Begay, one of the last surviving Navajo Code Talkers who used their language to communicate military secrets during World War II, has died",
+      "cat": "Politics & Government",
+      "title": "Serbia: Muted presidential race after a political earthquake",
+      "summary": "Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-08T14:36:00+00:00",
+      "age": 15.831815950277779,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Serbia: Muted presidential race after a political earthquake",
+          "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-08T14:36:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.56,
+      "expanded": "Serbia is preparing for a presidential election following the Student List’s recent parliamentary victory, but the atmosphere is subdued compared to the excitement of the October poll.",
+      "why": "The change signals a shift in Serbia’s political dynamics, but the lack of enthusiasm may affect public engagement and the election’s outcome.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+      "summary": "would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it would match any Iranian bomb.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+      "date": "2026-12-09T00:07:34+00:00",
+      "age": 6.305704839166667,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
+          "date": "2026-12-09T00:07:34+00:00"
+        },
+        {
+          "name": "Al Jazeera English",
+          "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
+          "date": "2026-12-08T23:49:34+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.32,
+      "expanded": "The U.S. Senate rejected a joint resolution that would have blocked President Trump’s 30‑year nuclear technology agreement with Saudi Arabia. The motion failed to reach a simple majority, with Republican senators Susan Collins, John Kennedy and Rand Paul joining Democrats in support. The resolution was a joint resolution of disapproval, and Democratic Senator Chris Murphy did not vote.",
+      "why": "The failure removes a legislative check on the U.S. nuclear deal with Saudi Arabia, raising concerns about nuclear proliferation and the kingdom’s stated willingness to match an Iranian bomb.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Tusk targets Poland’s ‘veto machine’ president ahead of 2027 election",
+      "summary": "The pro-EU prime minister is seeking build campaign momentum by attacking the nationalist president’s prolific use of vetoes.",
+      "source": "Politico Europe",
+      "url": "https://www.politico.eu/article/tusk-targets-poland-veto-machine-president-nawrocki-ahead-2027-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "date": "2026-12-09T03:00:00+00:00",
+      "age": 3.431815950277778,
+      "sources": [
+        {
+          "name": "Politico Europe",
+          "title": "Tusk targets Poland’s ‘veto machine’ president ahead of 2027 election",
+          "url": "https://www.politico.eu/article/tusk-targets-poland-veto-machine-president-nawrocki-ahead-2027-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-12-09T03:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.9
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
+      "summary": "California election officials point to one thing that allowed nearly all counties to significantly speed up how fast they counted ballots after the November election: state funding.",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died",
-      "date": "2026-12-07T20:03:13+00:00",
-      "age": 9.731138474444446,
+      "url": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
+      "date": "2026-12-09T00:18:36+00:00",
+      "age": 6.121815950277778,
       "sources": [
         {
           "name": "PBS NewsHour",
-          "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
-          "url": "https://www.pbs.org/newshour/nation/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-world-war-ii-has-died",
-          "date": "2026-12-07T20:03:13+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "One of last WW2 Navajo Code Talkers dies",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-07T11:16:10+00:00"
+          "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
+          "url": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
+          "date": "2026-12-09T00:18:36+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "malta_relevant": false,
-      "score": 5.23,
-      "expanded": "Thomas Begay, a Navajo Code Talker who helped develop an unbreakable code for the U.S. military during World War II, has died. He was among the last surviving members of the group that used the Navajo language to transmit secret messages.",
-      "why": "His death marks the passing of one of the few remaining veterans who contributed to a critical wartime communication system.",
+      "score": 4.83,
+      "expanded": "California election officials say that state funding enabled almost all counties to significantly accelerate ballot counting after the November election.",
+      "why": "",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "David Lisnard’s week of truth as he crashes the French election race",
-      "summary": "The Cannes mayor’s surge faces a test this week as he fields questions on his platform and holds his first major rally.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-08T03:00:00+00:00",
-      "age": 2.7847495855555553,
-      "sources": [
-        {
-          "name": "Politico Europe",
-          "title": "David Lisnard’s week of truth as he crashes the French election race",
-          "url": "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-08T03:00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.92
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Ten days after Victoria's election, these seats remain in doubt",
-      "summary": "The contests in seven seats are either too close or different kinds of contests so there is still doubt as to the eventual winner and Victorians likely won't know until the end of the week.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-08/vic-election-seats-in-doubt-latest-results-broadmeadows-essendon/107473336",
-      "date": "2026-12-08T01:12:19+00:00",
-      "age": 4.579471807777778,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Ten days after Victoria's election, these seats remain in doubt",
-          "url": "https://www.abc.net.au/news/2026-12-08/vic-election-seats-in-doubt-latest-results-broadmeadows-essendon/107473336",
-          "date": "2026-12-08T01:12:19+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.87,
-      "expanded": "Seven Victorian seats are still undecided after the election, with contests either too close or of different types, leaving outcomes uncertain until the end of the week.",
-      "why": "The unresolved seats mean Victoria’s full parliamentary composition remains unclear, affecting governance and policy decisions.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-      "summary": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-      "date": "2026-12-07T21:54:10+00:00",
-      "age": 7.881971807777777,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-          "date": "2026-12-07T21:54:10+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.78
     },
     {
       "cat": "Major World Events",
-      "title": "EU dangles security architecture to draw Russia into peace talks",
-      "summary": "With peace talks stuck, the EU has dropped its red line on security architecture, hoping Russia will engage \"meaningfully\" in diplomacy.",
+      "title": "Europe Tonight: Germany’s far right secures breakthrough as Le Pen slips in French polls",
+      "summary": "The far-right AfD takes power in a German state for the first time since WWII, threatening Berlin’s political firewall.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks",
-      "date": "2026-12-07T14:57:24+00:00",
-      "age": 14.82808291888889,
+      "url": "https://www.euronews.com/2026/12/08/europe-tonight-germanys-far-right-secures-breakthrough-as-le-pen-slips-in-french-polls",
+      "date": "2026-12-08T16:52:54+00:00",
+      "age": 13.55014928361111,
       "sources": [
         {
           "name": "Euronews",
-          "title": "EU dangles security architecture to draw Russia into peace talks",
-          "url": "https://www.euronews.com/2026/12/07/eu-dangles-security-architecture-to-draw-russia-into-peace-talks",
-          "date": "2026-12-07T14:57:24+00:00"
+          "title": "Europe Tonight: Germany’s far right secures breakthrough as Le Pen slips in French polls",
+          "url": "https://www.euronews.com/2026/12/08/europe-tonight-germanys-far-right-secures-breakthrough-as-le-pen-slips-in-french-polls",
+          "date": "2026-12-08T16:52:54+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.59
+      "score": 4.62
     }
   ],
-  "afternoon": [
-    {
-      "cat": "Crime, War & Justice",
-      "title": "AfD to lead Germany's first far-right state government since World War II",
-      "summary": "The Alternative for Germany (AfD) party will form the country's first far-right state government since World War II, marking another setback for Chancellor Friedrich Merz and prompting protests.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448",
-      "date": "2026-12-08T13:26:58+00:00",
-      "age": 2.4869151438888886,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "AfD to lead Germany's first far-right state government since World War II",
-          "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448",
-          "date": "2026-12-08T13:26:58+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
-          "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-08T12:07:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 7.43,
-      "expanded": "The Alternative for Germany (AfD) party has formed a state government, making it the first far‑right party to lead a German state since the end of World War II. Ulrich Siegmund was elected premier in the second round of voting.",
-      "why": "It marks a historic shift in German politics, indicating the rise of far‑right influence at the state level.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
-      "summary": "The French government will face no-confidence motions after triggering a constitutional backdoor to pass the 2027 budget without a parliamentary vote.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-08T15:54:47+00:00",
-      "age": 0.02330403277777778,
-      "sources": [
-        {
-          "name": "Politico Europe",
-          "title": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
-          "url": "https://www.politico.eu/article/france-eyes-marine-le-pen-government-budget-ultimatum-parliament/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-08T15:54:47+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.0
-    }
-  ],
+  "afternoon": [],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-08T16:56:10.894505+01:00"
+  ]
 }
