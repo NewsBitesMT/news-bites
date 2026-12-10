@@ -1,55 +1,73 @@
 {
-  "edition_date": "2026-12-09",
-  "generated_at": "2026-12-09T07:25:54.537410+01:00",
+  "edition_date": "2026-12-10",
+  "generated_at": "2026-12-10T07:35:03.726081+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Science & Technology",
-      "title": "Science Nobel Prize laureates tend to come from a handful of countries—how the nomination process may help explain why",
-      "summary": "The 2026 Nobel Prizes will be presented on Dec. 10, marking the 125th anniversary of the first Nobel awards ceremony.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-science-nobel-prize-laureates-tend.html",
-      "date": "2026-12-09T00:00:01+00:00",
-      "age": 6.4315381725,
+      "cat": "Major World Events",
+      "title": "Why the Fed raised interest rates despite White House pressure",
+      "summary": "The Federal Reserve voted unanimously to raise its benchmark rate by a quarter of a point, the second interest rate hike this year.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+      "date": "2026-12-09T23:55:22+00:00",
+      "age": 6.661590581111112,
       "sources": [
         {
-          "name": "Phys.org",
-          "title": "Science Nobel Prize laureates tend to come from a handful of countries—how the nomination process may help explain why",
-          "url": "https://phys.org/news/2026-12-science-nobel-prize-laureates-tend.html",
-          "date": "2026-12-09T00:00:01+00:00"
+          "name": "PBS NewsHour",
+          "title": "Why the Fed raised interest rates despite White House pressure",
+          "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+          "date": "2026-12-09T23:55:22+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 11.82
+      "score": 7.81,
+      "expanded": "The Federal Reserve voted unanimously to raise its benchmark interest rate by a quarter‑point, the second increase this year, bringing the rate above 4%. The move came despite strong pressure from the White House to lower rates, and Fed Chair Kevin Warsh indicated that further hikes could occur next year.",
+      "why": "It signals the Fed’s commitment to tightening policy to curb inflation, even under political pressure, affecting borrowing costs for consumers and businesses.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Crime, War & Justice",
-      "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
-      "summary": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-      "date": "2026-12-09T02:08:01+00:00",
-      "age": 4.298204839166667,
+      "cat": "Business & Marketing",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T21:05:59+00:00",
+      "age": 9.484646136666665,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-          "date": "2026-12-09T02:08:01+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "LISTEN: Supreme Court hears RNC appeal over Arizona citizenship proof and voter-roll purges",
-          "url": "https://www.pbs.org/newshour/politics/listen-supreme-court-hears-rnc-appeal-over-arizona-citizenship-proof-and-voter-roll-purges",
-          "date": "2026-12-08T20:04:59+00:00"
+          "name": "BBC News",
+          "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-09T21:05:59+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "malta_relevant": false,
-      "score": 8.38,
-      "expanded": "The U.S. Supreme Court is reviewing Arizona’s law that mandates proof of citizenship for voter registration and allows the removal of non‑citizen names from voter rolls. Republicans largely support the measure, while advocacy groups warn it could disenfranchise eligible voters.",
-      "why": "The decision could shape voter‑registration rules nationwide and affect turnout in upcoming elections.",
+      "score": 7.74
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T19:12:42+00:00",
+      "age": 11.372701692222222,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+          "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-09T19:12:42+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.68,
+      "expanded": "President Trump criticized the Federal Reserve, demanding a large interest‑rate cut and claiming rates are too high, while the Fed has instead raised rates.",
+      "why": "It highlights a public disagreement between the president and the central bank over monetary policy.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
@@ -60,7 +78,7 @@
       "source": "The Art Newspaper",
       "url": "https://www.theartnewspaper.com/2026/12/07/isha-khan-resigns-leader-canadian-museum-human-rights-palestine-exhibition-scandal",
       "date": "2026-12-08T03:03:25+00:00",
-      "age": 27.374871505833333,
+      "age": 51.52742391444444,
       "sources": [
         {
           "name": "The Art Newspaper",
@@ -71,259 +89,203 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.24
+      "score": 7.0
     },
     {
-      "cat": "Health & Wellness",
-      "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-      "summary": "A pioneering mRNA vaccine reduced the size of neuroblastoma tumors by 70% and delayed their development in preclinical experiments.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-      "date": "2026-12-07T09:20:21+00:00",
-      "age": 45.09264928361111,
+      "cat": "Crime, War & Justice",
+      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "summary": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+      "date": "2026-12-10T02:00:56+00:00",
+      "age": 4.5688128033333335,
       "sources": [
         {
-          "name": "ScienceDaily",
-          "title": "Breakthrough mRNA vaccine shrinks deadly childhood cancer tumors by 70%",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm",
-          "date": "2026-12-07T09:20:21+00:00"
+          "name": "Al Jazeera English",
+          "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+          "date": "2026-12-10T02:00:56+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.0,
-      "expanded": "A new mRNA vaccine cut neuroblastoma tumor size by 70% and slowed tumor growth in pre‑clinical studies.",
-      "why": "It suggests a potential for more effective, personalized treatments for hard‑to‑treat childhood cancers.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 6.87
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "How a Supreme Court case could make it harder to register to vote",
-      "summary": "The Supreme Court heard arguments in a case that could allow states to add new restrictions to voter registration.",
+      "title": "Supreme Court weighs Trump's third-country deportations",
+      "summary": "The Supreme Court heard arguments over one of the Trump administration's most controversial immigration policies.",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
-      "date": "2026-12-08T23:40:29+00:00",
-      "age": 6.757093728055556,
+      "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
+      "date": "2026-12-09T23:35:11+00:00",
+      "age": 6.997979470000001,
       "sources": [
         {
           "name": "PBS NewsHour",
-          "title": "How a Supreme Court case could make it harder to register to vote",
-          "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote",
-          "date": "2026-12-08T23:40:29+00:00"
+          "title": "Supreme Court weighs Trump's third-country deportations",
+          "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
+          "date": "2026-12-09T23:35:11+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
       "score": 6.81,
-      "expanded": "The Supreme Court heard arguments on a case that could let states impose additional voter‑registration restrictions. The case centers on Arizona’s election law, enacted by a GOP‑led legislature after President Trump’s false claims of 2020 election fraud.",
-      "why": "If the Court rules in favor, states may add new barriers to voter registration, potentially affecting voter access.",
+      "expanded": "The Supreme Court heard arguments on whether to continue the Trump administration’s policy of deporting nearly 30,000 migrants to third countries where they have never lived. The Court had previously allowed the practice to proceed temporarily, but is now reviewing its merits.",
+      "why": "The decision could affect the treatment of migrants and the U.S.’s compliance with international law.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Crime, War & Justice",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T16:56:50+00:00",
-      "age": 13.484593728055556,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-08T16:56:50+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Far-right AfD takes power in German state: Europe shifting to the far right?",
-          "url": "https://www.france24.com/en/video/20261208-far-right-afd-takes-power-in-german-state-europe-shifting-to-the-far-right",
-          "date": "2026-12-08T16:46:39+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
-          "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-          "date": "2026-12-08T16:27:37+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 6.63,
-      "expanded": "In Saxony-Anhalt, Ulrich Siegmund of the Alternative for Germany (AfD) was elected governor, marking the first time a far‑right party has taken state leadership in Germany since World War II. The election followed a vote by regional lawmakers and was accompanied by protests outside the parliament in Magdeburg, where a Die Linke member used a loudspeaker that was confiscated.",
-      "why": "It signals a significant shift in German politics, indicating the AfD’s growing influence and raising concerns about the future of liberal democracy in the country.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
-      "summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-      "date": "2026-12-09T00:00:00+00:00",
-      "age": 6.431815950277778,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-          "date": "2026-12-09T00:00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.32
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Serbia: Muted presidential race after a political earthquake",
-      "summary": "Just weeks after the sweeping change brought by the Student List's victory in the parliamentary election, Serbia is preparing to choose a new president — with none of the euphoria that accompanied the October poll.",
+      "cat": "Major World Events",
+      "title": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
+      "summary": "South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point.",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-08T14:36:00+00:00",
-      "age": 15.831815950277779,
+      "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-09T18:50:00+00:00",
+      "age": 11.751035025555554,
       "sources": [
         {
           "name": "Deutsche Welle",
-          "title": "Serbia: Muted presidential race after a political earthquake",
-          "url": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-08T14:36:00+00:00"
+          "title": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
+          "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-09T18:50:00+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.56,
-      "expanded": "Serbia is preparing for a presidential election following the Student List’s recent parliamentary victory, but the atmosphere is subdued compared to the excitement of the October poll.",
-      "why": "The change signals a shift in Serbia’s political dynamics, but the lack of enthusiasm may affect public engagement and the election’s outcome.",
+      "score": 6.67,
+      "expanded": "South African jurist Navi Pillay will receive the Nobel Peace Prize in Oslo for her advocacy of global justice. She noted that her compatriots view the award as a victory over U.S. President Trump, though she said that is not the point.",
+      "why": "The award highlights Pillay’s contributions to international justice and reflects global recognition of her work.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Politics & Government",
-      "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-      "summary": "would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump to share nuclear technology with Saudi Arabia, brushing aside warnings about a kingdom whose de facto ruler has said it would match any Iranian bomb.",
+      "cat": "Crime, War & Justice",
+      "title": "Ukraine is pushing for full ceasefire with Russia, Lubinets tells Euronews",
+      "summary": "to Euronews at the Doha Forum, Ukraine’s human rights commissioner called on international partners — including Qatar, a key mediator in humanitarian negotiations between Kyiv and Moscow — to help secure a ceasefire along the entire front line.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/09/ukraine-is-pushing-for-full-ceasefire-with-russia-lubinets-tells-euronews",
+      "date": "2026-12-09T15:20:03+00:00",
+      "age": 15.250201692222221,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Ukraine is pushing for full ceasefire with Russia, Lubinets tells Euronews",
+          "url": "https://www.euronews.com/2026/12/09/ukraine-is-pushing-for-full-ceasefire-with-russia-lubinets-tells-euronews",
+          "date": "2026-12-09T15:20:03+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.58,
+      "expanded": "Ukraine’s human rights commissioner urged international partners, including Qatar, to help secure a full ceasefire along the entire front line during a Euronews interview at the Doha Forum.",
+      "why": "A comprehensive ceasefire could halt ongoing hostilities and facilitate humanitarian aid.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Spanish Supreme Court confirms Dani Alves acquittal over sexual assault charge",
+      "summary": "The high court rejects appeals from the public prosecutor and the complainant, clarifying that insufficient evidence to convict the ex-Barcelona player does not mean the complainant lied.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/09/spanish-supreme-court-confirms-dani-alves-acquittal-over-sexual-assault-charge",
+      "date": "2026-12-09T14:22:02+00:00",
+      "age": 16.217146136666667,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Spanish Supreme Court confirms Dani Alves acquittal over sexual assault charge",
+          "url": "https://www.euronews.com/2026/12/09/spanish-supreme-court-confirms-dani-alves-acquittal-over-sexual-assault-charge",
+          "date": "2026-12-09T14:22:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.55
+    },
+    {
+      "cat": "Books & Authors",
+      "title": "Lena Dunham announced as 2027 Booker prize judge",
+      "summary": "ry writer Lorrie Moore, as the search begins for next year’s standout work of fiction Lena Dunham, creator of the HBO series Girls, will judge the 2027 Booker prize on a panel chaired by the American short story writer and novelist Lorrie Moore.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-      "date": "2026-12-09T00:07:34+00:00",
-      "age": 6.305704839166667,
+      "url": "https://www.theguardian.com/books/2026/dec/09/lena-dunham-announced-as-2027-booker-prize-judge",
+      "date": "2026-12-09T09:00:03+00:00",
+      "age": 21.583535025555555,
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-          "date": "2026-12-09T00:07:34+00:00"
-        },
+          "title": "Lena Dunham announced as 2027 Booker prize judge",
+          "url": "https://www.theguardian.com/books/2026/dec/09/lena-dunham-announced-as-2027-booker-prize-judge",
+          "date": "2026-12-09T09:00:03+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.4,
+      "expanded": "Lena Dunham, creator of the HBO series *Girls*, has been named a judge for the 2027 Booker Prize. She will sit on a panel chaired by American writer Lorrie Moore, alongside poet Kayo Chingonyi, novelist‑screenwriter Courttia Newland and Times literary critic Johanna Thomas‑Corr.",
+      "why": "The Booker Prize is a major literary award; Dunham’s inclusion brings a high‑profile, media‑savvy voice to the judging panel.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Ukraine, US and Europe weigh peace talks with Russia",
+      "summary": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face 'significant challenges'.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+      "date": "2026-12-10T02:05:53+00:00",
+      "age": 4.486312803333334,
+      "sources": [
         {
           "name": "Al Jazeera English",
-          "title": "What happens next as Senate fails to block Trump’s US-Saudi nuclear deal?",
-          "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-          "date": "2026-12-08T23:49:34+00:00"
+          "title": "Ukraine, US and Europe weigh peace talks with Russia",
+          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+          "date": "2026-12-10T02:05:53+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Russia vows to seize all of Zaporizhzhia as US pushes for peace talks",
+          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks",
+          "date": "2026-12-09T14:39:07+00:00"
         }
       ],
       "source_count": 2,
       "malta_relevant": false,
-      "score": 5.32,
-      "expanded": "The U.S. Senate rejected a joint resolution that would have blocked President Trump’s 30‑year nuclear technology agreement with Saudi Arabia. The motion failed to reach a simple majority, with Republican senators Susan Collins, John Kennedy and Rand Paul joining Democrats in support. The resolution was a joint resolution of disapproval, and Democratic Senator Chris Murphy did not vote.",
-      "why": "The failure removes a legislative check on the U.S. nuclear deal with Saudi Arabia, raising concerns about nuclear proliferation and the kingdom’s stated willingness to match an Iranian bomb.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 6.38
     },
     {
       "cat": "Politics & Government",
-      "title": "Tusk targets Poland’s ‘veto machine’ president ahead of 2027 election",
-      "summary": "The pro-EU prime minister is seeking build campaign momentum by attacking the nationalist president’s prolific use of vetoes.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/tusk-targets-poland-veto-machine-president-nawrocki-ahead-2027-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-09T03:00:00+00:00",
-      "age": 3.431815950277778,
+      "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+      "summary": "Israel will get a new prime minister on Thursday if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premier.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+      "date": "2026-12-10T01:31:28+00:00",
+      "age": 5.059923914444445,
       "sources": [
         {
-          "name": "Politico Europe",
-          "title": "Tusk targets Poland’s ‘veto machine’ president ahead of 2027 election",
-          "url": "https://www.politico.eu/article/tusk-targets-poland-veto-machine-president-nawrocki-ahead-2027-election/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-09T03:00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.9
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
-      "summary": "California election officials point to one thing that allowed nearly all counties to significantly speed up how fast they counted ballots after the November election: state funding.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
-      "date": "2026-12-09T00:18:36+00:00",
-      "age": 6.121815950277778,
-      "sources": [
+          "name": "France 24",
+          "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+          "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
+          "date": "2026-12-10T01:31:28+00:00"
+        },
         {
-          "name": "PBS NewsHour",
-          "title": "Shamed for slow election results, California sped up vote counting this year. Here's how",
-          "url": "https://www.pbs.org/newshour/politics/shamed-for-slow-election-results-california-sped-up-vote-counting-this-year-heres-how",
-          "date": "2026-12-09T00:18:36+00:00"
+          "name": "The Guardian",
+          "title": "Knesset to vote on installing new Israeli government on Thursday",
+          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+          "date": "2026-12-09T17:28:04+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 4.83,
-      "expanded": "California election officials say that state funding enabled almost all counties to significantly accelerate ballot counting after the November election.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Europe Tonight: Germany’s far right secures breakthrough as Le Pen slips in French polls",
-      "summary": "The far-right AfD takes power in a German state for the first time since WWII, threatening Berlin’s political firewall.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/08/europe-tonight-germanys-far-right-secures-breakthrough-as-le-pen-slips-in-french-polls",
-      "date": "2026-12-08T16:52:54+00:00",
-      "age": 13.55014928361111,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Europe Tonight: Germany’s far right secures breakthrough as Le Pen slips in French polls",
-          "url": "https://www.euronews.com/2026/12/08/europe-tonight-germanys-far-right-secures-breakthrough-as-le-pen-slips-in-french-polls",
-          "date": "2026-12-08T16:52:54+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.62
-    }
-  ],
-  "afternoon": [
-    {
-      "cat": "Major World Events",
-      "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
-      "summary": "President Donald Trump emailed members of the Federal Reserve's board of governors over the weekend, arguing that U.S. interest rates are too high and should be lowered.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
-      "date": "2026-12-09T13:57:09+00:00",
-      "age": 2.657311051111111,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting",
-          "url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting",
-          "date": "2026-12-09T13:57:09+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.93,
-      "expanded": "President Donald Trump sent emails to members of the Federal Reserve’s board of governors over the weekend, claiming that U.S. interest rates are too high and should be lowered.",
-      "why": "The emails suggest a former president is attempting to influence the Fed’s policy decisions.",
+      "score": 6.36,
+      "expanded": "Israel’s Knesset will vote Thursday to install a new minority government led by opposition leader Gadi Eisenkot, former army chief, potentially replacing long‑time prime minister Benjamin Netanyahu. Eisenkot’s coalition includes an ultra‑Orthodox party that has ended its alliance with Netanyahu, and the vote is expected to be close.",
+      "why": "A change in leadership could alter Israel’s domestic policy direction and its approach to judicial reforms.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-09T17:36:35.319765+01:00"
+  ]
 }
