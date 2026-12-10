@@ -284,8 +284,50 @@
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Crime, War & Justice",
+      "title": "South Korea parliament votes to impeach Supreme Court chief justice",
+      "summary": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea's history.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+      "date": "2026-12-10T12:31:02+00:00",
+      "age": 4.028599534722222,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "South Korea parliament votes to impeach Supreme Court chief justice",
+          "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
+          "date": "2026-12-10T12:31:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 12.89
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "Why is the US Fed raising interest rates and will it curb inflation?",
+      "summary": "Analysts say the move should help tame rising prices, but possibly at the expense of higher unemployment.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
+      "date": "2026-12-10T12:19:49+00:00",
+      "age": 4.215543979166666,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Why is the US Fed raising interest rates and will it curb inflation?",
+          "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
+          "date": "2026-12-10T12:19:49+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 10.88
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-10T17:32:44.958310+01:00"
 }
