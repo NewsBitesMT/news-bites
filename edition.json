@@ -1,31 +1,47 @@
 {
-  "edition_date": "2026-12-10",
-  "generated_at": "2026-12-10T07:35:03.726081+01:00",
+  "edition_date": "2026-12-11",
+  "generated_at": "2026-12-11T07:24:55.117593+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Major World Events",
-      "title": "Why the Fed raised interest rates despite White House pressure",
-      "summary": "The Federal Reserve voted unanimously to raise its benchmark rate by a quarter of a point, the second interest rate hike this year.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
-      "date": "2026-12-09T23:55:22+00:00",
-      "age": 6.661590581111112,
+      "cat": "Crime, War & Justice",
+      "title": "US House votes again to end war on Iran, with support of four Republicans",
+      "summary": "Four Republicans join Democrats in backing the measure as lawmakers also push to cut funding for the war.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+      "date": "2026-12-11T04:16:11+00:00",
+      "age": 2.145588222777778,
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "title": "Why the Fed raised interest rates despite White House pressure",
-          "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
-          "date": "2026-12-09T23:55:22+00:00"
+          "name": "Al Jazeera English",
+          "title": "US House votes again to end war on Iran, with support of four Republicans",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+          "date": "2026-12-11T04:16:11+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.81,
-      "expanded": "The Federal Reserve voted unanimously to raise its benchmark interest rate by a quarter‑point, the second increase this year, bringing the rate above 4%. The move came despite strong pressure from the White House to lower rates, and Fed Chair Kevin Warsh indicated that further hikes could occur next year.",
-      "why": "It signals the Fed’s commitment to tightening policy to curb inflation, even under political pressure, affecting borrowing costs for consumers and businesses.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 7.94
+    },
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "After chief executive’s resignation, Canadian Museum for Human Rights vows to keep Palestine exhibition on view until late 2028",
+      "summary": "Even so, scholars, curators, former employees and community organisations called for greater accountability from the museum’s leaders and Marc Miller, the Minister of Canadian Identity and Culture",
+      "source": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/12/10/canadian-museum-human-rights-isha-khan-resignation-palestine-uprooted-exhibition-continues",
+      "date": "2026-12-10T21:31:02+00:00",
+      "age": 8.898088222777778,
+      "sources": [
+        {
+          "name": "The Art Newspaper",
+          "title": "After chief executive’s resignation, Canadian Museum for Human Rights vows to keep Palestine exhibition on view until late 2028",
+          "url": "https://www.theartnewspaper.com/2026/12/10/canadian-museum-human-rights-isha-khan-resignation-palestine-uprooted-exhibition-continues",
+          "date": "2026-12-10T21:31:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.75
     },
     {
       "cat": "Business & Marketing",
@@ -34,7 +50,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-09T21:05:59+00:00",
-      "age": 9.484646136666665,
+      "age": 33.31558822277778,
       "sources": [
         {
           "name": "BBC News",
@@ -45,7 +61,7 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.74
+      "score": 7.07
     },
     {
       "cat": "Business & Marketing",
@@ -54,7 +70,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-09T19:12:42+00:00",
-      "age": 11.372701692222222,
+      "age": 35.20364377833333,
       "sources": [
         {
           "name": "BBC News",
@@ -65,143 +81,115 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.68,
-      "expanded": "President Trump criticized the Federal Reserve, demanding a large interest‑rate cut and claiming rates are too high, while the Fed has instead raised rates.",
-      "why": "It highlights a public disagreement between the president and the central bank over monetary policy.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Art, Artists & History of Art",
-      "title": "Leader of Canadian Museum for Human Rights resigns amid scandal over Palestine exhibition",
-      "summary": "Isha Khan had been a vocal defender of a small show at the Winnipeg museum devoted to the Nakba",
-      "source": "The Art Newspaper",
-      "url": "https://www.theartnewspaper.com/2026/12/07/isha-khan-resigns-leader-canadian-museum-human-rights-palestine-exhibition-scandal",
-      "date": "2026-12-08T03:03:25+00:00",
-      "age": 51.52742391444444,
-      "sources": [
-        {
-          "name": "The Art Newspaper",
-          "title": "Leader of Canadian Museum for Human Rights resigns amid scandal over Palestine exhibition",
-          "url": "https://www.theartnewspaper.com/2026/12/07/isha-khan-resigns-leader-canadian-museum-human-rights-palestine-exhibition-scandal",
-          "date": "2026-12-08T03:03:25+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.0
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-      "summary": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-      "date": "2026-12-10T02:00:56+00:00",
-      "age": 4.5688128033333335,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-          "date": "2026-12-10T02:00:56+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.87
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Supreme Court weighs Trump's third-country deportations",
-      "summary": "The Supreme Court heard arguments over one of the Trump administration's most controversial immigration policies.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
-      "date": "2026-12-09T23:35:11+00:00",
-      "age": 6.997979470000001,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "Supreme Court weighs Trump's third-country deportations",
-          "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
-          "date": "2026-12-09T23:35:11+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.81,
-      "expanded": "The Supreme Court heard arguments on whether to continue the Trump administration’s policy of deporting nearly 30,000 migrants to third countries where they have never lived. The Court had previously allowed the practice to proceed temporarily, but is now reviewing its merits.",
-      "why": "The decision could affect the treatment of migrants and the U.S.’s compliance with international law.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 7.02
     },
     {
       "cat": "Major World Events",
-      "title": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
-      "summary": "South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-09T18:50:00+00:00",
-      "age": 11.751035025555554,
+      "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
+      "summary": "Nobel Peace Prize winner Navi Pillay used her acceptance speech on Thursday to condemn attacks on the International Criminal Court from the world's biggest powers and ask global citizens to rally in defense of justice and human rights.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/nobel-peace-prize-winner-navi-pillay-condemns-u-s-and-russian-attacks-on-the-icc",
+      "date": "2026-12-10T23:55:39+00:00",
+      "age": 6.487810444999999,
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "title": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
-          "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-09T18:50:00+00:00"
+          "name": "PBS NewsHour",
+          "title": "Nobel Peace Prize winner Navi Pillay condemns U.S. and Russian attacks on the ICC",
+          "url": "https://www.pbs.org/newshour/world/nobel-peace-prize-winner-navi-pillay-condemns-u-s-and-russian-attacks-on-the-icc",
+          "date": "2026-12-10T23:55:39+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.67,
-      "expanded": "South African jurist Navi Pillay will receive the Nobel Peace Prize in Oslo for her advocacy of global justice. She noted that her compatriots view the award as a victory over U.S. President Trump, though she said that is not the point.",
-      "why": "The award highlights Pillay’s contributions to international justice and reflects global recognition of her work.",
+      "score": 6.82,
+      "expanded": "Nobel Peace Prize laureate Navi Pillay, speaking during her acceptance speech, criticized the United States and Russia for attacking the International Criminal Court and urged people worldwide to support justice and human rights.",
+      "why": "Her remarks highlight growing pressure on the ICC from major powers, underscoring challenges to international justice.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Crime, War & Justice",
-      "title": "Ukraine is pushing for full ceasefire with Russia, Lubinets tells Euronews",
-      "summary": "to Euronews at the Doha Forum, Ukraine’s human rights commissioner called on international partners — including Qatar, a key mediator in humanitarian negotiations between Kyiv and Moscow — to help secure a ceasefire along the entire front line.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/09/ukraine-is-pushing-for-full-ceasefire-with-russia-lubinets-tells-euronews",
-      "date": "2026-12-09T15:20:03+00:00",
-      "age": 15.250201692222221,
+      "cat": "Politics & Government",
+      "title": "Cyberattacks hit unemployment claims and government payroll systems in multiple states",
+      "summary": "Officials say the attacks on unemployment insurance portals began on Friday, with different issues in different states.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states",
+      "date": "2026-12-10T23:18:00+00:00",
+      "age": 7.1153104449999995,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "Ukraine is pushing for full ceasefire with Russia, Lubinets tells Euronews",
-          "url": "https://www.euronews.com/2026/12/09/ukraine-is-pushing-for-full-ceasefire-with-russia-lubinets-tells-euronews",
-          "date": "2026-12-09T15:20:03+00:00"
+          "name": "PBS NewsHour",
+          "title": "Cyberattacks hit unemployment claims and government payroll systems in multiple states",
+          "url": "https://www.pbs.org/newshour/nation/cyberattacks-hit-unemployment-claims-and-government-payroll-systems-in-multiple-states",
+          "date": "2026-12-10T23:18:00+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.58,
-      "expanded": "Ukraine’s human rights commissioner urged international partners, including Qatar, to help secure a full ceasefire along the entire front line during a Euronews interview at the Doha Forum.",
-      "why": "A comprehensive ceasefire could halt ongoing hostilities and facilitate humanitarian aid.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 6.8
     },
     {
-      "cat": "Crime, War & Justice",
-      "title": "Spanish Supreme Court confirms Dani Alves acquittal over sexual assault charge",
-      "summary": "The high court rejects appeals from the public prosecutor and the complainant, clarifying that insufficient evidence to convict the ex-Barcelona player does not mean the complainant lied.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/09/spanish-supreme-court-confirms-dani-alves-acquittal-over-sexual-assault-charge",
-      "date": "2026-12-09T14:22:02+00:00",
-      "age": 16.217146136666667,
+      "cat": "Major World Events",
+      "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+      "summary": "Pillay extolled UN genocide report criticised by US, Israel during Nobel Peace Prize ceremony in Oslo.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+      "date": "2026-12-10T22:04:32+00:00",
+      "age": 8.339754889444444,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "Spanish Supreme Court confirms Dani Alves acquittal over sexual assault charge",
-          "url": "https://www.euronews.com/2026/12/09/spanish-supreme-court-confirms-dani-alves-acquittal-over-sexual-assault-charge",
-          "date": "2026-12-09T14:22:02+00:00"
+          "name": "Al Jazeera English",
+          "title": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+          "date": "2026-12-10T22:04:32+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.55
+      "score": 6.77
+    },
+    {
+      "cat": "Major World Events",
+      "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+      "summary": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at Oslo City Hall. The former UN human rights chief was honoured for her efforts to promote peace and international law.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+      "date": "2026-12-10T17:36:26+00:00",
+      "age": 12.808088222777778,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+          "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+          "date": "2026-12-10T17:36:26+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.64
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+      "summary": "Nobel Peace Prize laureate Navi Pillay said on Thursday that ​seeing the defeat of apartheid and South Africa's transition to democracy had taught her change was possible, offering hope as the world again faces dark times.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+      "date": "2026-12-10T16:05:48+00:00",
+      "age": 14.318643778333334,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+          "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+          "date": "2026-12-10T16:05:48+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.6,
+      "expanded": "Nobel Peace Prize winner Navi Pillay, 85, said that witnessing the end of apartheid and South Africa’s transition to democracy showed that change is possible, giving hope amid current global challenges. She served as a legal adviser to Nelson Mandela and other ANC prisoners at Robben Island, later becoming a judge on international courts including the ICC and the International Court of Justice.",
+      "why": "Her remarks highlight that historic social change can inspire hope during contemporary crises.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Books & Authors",
@@ -210,7 +198,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/books/2026/dec/09/lena-dunham-announced-as-2027-booker-prize-judge",
       "date": "2026-12-09T09:00:03+00:00",
-      "age": 21.583535025555555,
+      "age": 45.41447711166667,
       "sources": [
         {
           "name": "The Guardian",
@@ -221,113 +209,78 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.4,
+      "score": 6.0,
       "expanded": "Lena Dunham, creator of the HBO series *Girls*, has been named a judge for the 2027 Booker Prize. She will sit on a panel chaired by American writer Lorrie Moore, alongside poet Kayo Chingonyi, novelist‑screenwriter Courttia Newland and Times literary critic Johanna Thomas‑Corr.",
-      "why": "The Booker Prize is a major literary award; Dunham’s inclusion brings a high‑profile, media‑savvy voice to the judging panel.",
+      "why": "The Booker Prize is a major literary award; adding a high‑profile media figure like Dunham may broaden its public profile and influence the selection of the 2027 fiction winner.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Ukraine, US and Europe weigh peace talks with Russia",
-      "summary": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face 'significant challenges'.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-      "date": "2026-12-10T02:05:53+00:00",
-      "age": 4.486312803333334,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Ukraine, US and Europe weigh peace talks with Russia",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-          "date": "2026-12-10T02:05:53+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "Russia vows to seize all of Zaporizhzhia as US pushes for peace talks",
-          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks",
-          "date": "2026-12-09T14:39:07+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.38
     },
     {
       "cat": "Politics & Government",
-      "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
-      "summary": "Israel will get a new prime minister on Thursday if parliament votes to approve opposition leader Gadi Eisenkot’s government and unseat Benjamin Netanyahu, the country’s longest-serving premier.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
-      "date": "2026-12-10T01:31:28+00:00",
-      "age": 5.059923914444445,
+      "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-10T23:28:00+00:00",
+      "age": 6.948643778333333,
       "sources": [
         {
-          "name": "France 24",
-          "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
-          "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot",
-          "date": "2026-12-10T01:31:28+00:00"
+          "name": "Deutsche Welle",
+          "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+          "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-10T23:28:00+00:00"
         },
         {
-          "name": "The Guardian",
-          "title": "Knesset to vote on installing new Israeli government on Thursday",
-          "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-          "date": "2026-12-09T17:28:04+00:00"
+          "name": "France 24",
+          "title": "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
+          "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu",
+          "date": "2026-12-10T20:54:44+00:00"
+        },
+        {
+          "name": "CBC News",
+          "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
+          "url": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683?cmp=rss",
+          "date": "2026-12-10T20:25:45+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+          "date": "2026-12-10T17:00:59+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 4,
       "malta_relevant": false,
-      "score": 6.36,
-      "expanded": "Israel’s Knesset will vote Thursday to install a new minority government led by opposition leader Gadi Eisenkot, former army chief, potentially replacing long‑time prime minister Benjamin Netanyahu. Eisenkot’s coalition includes an ultra‑Orthodox party that has ended its alliance with Netanyahu, and the vote is expected to be close.",
-      "why": "A change in leadership could alter Israel’s domestic policy direction and its approach to judicial reforms.",
+      "score": 5.81
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Europe Tonight: EU budget talks delayed, transatlantic war of words over Ukraine, and a pivotal vote in Israel",
+      "summary": "Political paralysis in Brussels, deepening friction between Washington and Kyiv, and a potential changing of the guard in Israel dominate tonight’s agenda as domestic transitions collide with shifting geopolitical realities.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot",
+      "date": "2026-12-10T17:07:00+00:00",
+      "age": 13.298643778333332,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Europe Tonight: EU budget talks delayed, transatlantic war of words over Ukraine, and a pivotal vote in Israel",
+          "url": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot",
+          "date": "2026-12-10T17:07:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.63,
+      "expanded": "EU budget negotiations have been postponed, tensions between the United States and Ukraine are escalating, and Israel faces a significant vote that could signal a leadership change.",
+      "why": "These events illustrate how internal political shifts are intersecting with broader geopolitical tensions.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [
-    {
-      "cat": "Crime, War & Justice",
-      "title": "South Korea parliament votes to impeach Supreme Court chief justice",
-      "summary": "Chaos unfolds in parliament, as top judge Jo Hee-de impeached over martial law cases, a first in South Korea's history.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
-      "date": "2026-12-10T12:31:02+00:00",
-      "age": 4.028599534722222,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "South Korea parliament votes to impeach Supreme Court chief justice",
-          "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice?traffic_source=rss",
-          "date": "2026-12-10T12:31:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 12.89
-    },
-    {
-      "cat": "Business & Marketing",
-      "title": "Why is the US Fed raising interest rates and will it curb inflation?",
-      "summary": "Analysts say the move should help tame rising prices, but possibly at the expense of higher unemployment.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-      "date": "2026-12-10T12:19:49+00:00",
-      "age": 4.215543979166666,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Why is the US Fed raising interest rates and will it curb inflation?",
-          "url": "https://www.aljazeera.com/news/2026/12/10/why-is-the-us-fed-raising-interest-rates-and-will-it-curb-inflation?traffic_source=rss",
-          "date": "2026-12-10T12:19:49+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 10.88
-    }
-  ],
+  "afternoon": [],
   "feed_warnings": [
+    "ScienceDaily: ParseError: junk after document element: line 440, column 46",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-10T17:32:44.958310+01:00"
+  ]
 }
