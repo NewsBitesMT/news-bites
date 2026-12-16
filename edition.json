@@ -1,169 +1,55 @@
 {
-  "edition_date": "2026-12-14",
-  "generated_at": "2026-12-14T22:44:58.642936+01:00",
+  "edition_date": "2026-12-16",
+  "generated_at": "2026-12-16T01:48:21.854613+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Crime, War & Justice",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-14T19:35:45+00:00",
-      "age": 2.1537897094444443,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-14T19:35:45+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 9.94
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Putin denies Ukraine war an invasion as Albanese among G20 leaders condemning conflict",
-      "summary": "World leaders including Prime Minister Anthony Albanese are forced to sit silently as Russian President Vladimir Putin defends his invasion of Ukraine in a speech delivered via video link.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870",
-      "date": "2026-12-14T19:26:33+00:00",
-      "age": 2.307123042777778,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Putin denies Ukraine war an invasion as Albanese among G20 leaders condemning conflict",
-          "url": "https://www.abc.net.au/news/2026-12-15/vladimir-putin-defends-ukraine-war-at-g20-summit-via-video/107499870",
-          "date": "2026-12-14T19:26:33+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 9.94,
-      "expanded": "Russian President Vladimir Putin, speaking via video link, denied that the war in Ukraine was an invasion, while Prime Minister Anthony Albanese and other G20 leaders remained silent during the address.",
-      "why": "The silence of G20 leaders highlights the diplomatic pressure and limited public opposition to Putin’s claims at the summit.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
       "cat": "Major World Events",
-      "title": "Earthquake in northwestern China kills scores",
-      "summary": "An earthquake in China’s northwestern Gansu province on Monday killed at least 61 people.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
-      "date": "2026-12-14T16:15:30+00:00",
-      "age": 5.491289709444445,
+      "title": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
+      "summary": "Twelve people face criminal charges connected to a scheme involving fraudulant claims to a pendemic-era wage subsidy program totalling more than $9 million, according to the Canada Revenue Agency (CRA).",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208?cmp=rss",
+      "date": "2026-12-15T23:50:00+00:00",
+      "age": 0.9727373963888889,
       "sources": [
         {
-          "name": "France 24",
-          "title": "Earthquake in northwestern China kills scores",
-          "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores",
-          "date": "2026-12-14T16:15:30+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "China earthquake kills at least 62 as hundreds of rescuers search rubble in freezing conditions",
-          "url": "https://www.euronews.com/video/2026/12/14/china-earthquake-kills-at-least-62-as-hundreds-of-rescuers-search-rubble-in-freezing-condi",
-          "date": "2026-12-14T15:30:22+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-14T15:03:43+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
-          "url": "https://www.pbs.org/newshour/world/strong-earthquake-in-northwest-china-kills-at-least-62-as-rescuers-search-in-freezing-temperatures",
-          "date": "2026-12-14T12:40:15+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "date": "2026-12-14T12:09:25+00:00"
-        },
-        {
-          "name": "NPR",
-          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-          "date": "2026-12-14T06:46:24+00:00"
-        }
-      ],
-      "source_count": 6,
-      "malta_relevant": false,
-      "score": 8.85,
-      "expanded": "A 5.8‑magnitude earthquake struck northwestern China’s Gansu province, killing at least 61 people and injuring 121. Over 900 rescuers are searching collapsed buildings amid heavy snow and freezing temperatures.",
-      "why": "The disaster caused significant loss of life and widespread damage, prompting a large-scale rescue operation in harsh weather conditions.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Scores killed as earthquake strikes mountainous Chinese region",
-      "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-14T09:19:52+00:00",
-      "age": 12.418511931666668,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Scores killed as earthquake strikes mountainous Chinese region",
-          "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-14T09:19:52+00:00"
+          "name": "CBC News",
+          "title": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
+          "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208?cmp=rss",
+          "date": "2026-12-15T23:50:00+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 8.66
+      "score": 8.97,
+      "expanded": "The Royal Canadian Mounted Police have charged 12 individuals for fraud and money‑laundering related to a scheme that falsely claimed over $9 million in pandemic‑era wage subsidy payments, as reported by the Canada Revenue Agency.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Science & Technology",
-      "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-      "summary": "A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-14T08:50:00+00:00",
-      "age": 12.916289709444445,
+      "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
+      "summary": "The 1960 Chile earthquake is the largest earthquake ever recorded by instruments.",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
+      "date": "2026-12-16T00:20:04+00:00",
+      "age": 0.4716262852777778,
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-          "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-14T08:50:00+00:00"
+          "name": "Phys.org",
+          "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
+          "url": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
+          "date": "2026-12-16T00:20:04+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 8.64,
-      "expanded": "UK officials attribute a cyberattack on Britain’s energy sector to a Russian unit also linked to a Polish power grid attack. The UK has imposed sanctions on the unit ahead of the G20 summit where President Putin is expected to attend.",
-      "why": "The sanctions signal heightened cyber‑security tensions between the UK and Russia amid upcoming international diplomatic meetings.",
+      "score": 7.99,
+      "expanded": "The 1960 Chile earthquake, the largest recorded, had a magnitude 9.5 megathrust that caused meter‑scale deformation of the Earth's crust, raising some offshore islands by up to about 6 m (20 ft).",
+      "why": "It demonstrates the long‑term geological impact of the event on coastal geography.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "How a cap on credit card interest rates could impact borrowers and rewards programs",
-      "summary": "Those with low credit scores might lose access to credit cards altogether if a cap is implemented.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/economy/how-a-cap-on-credit-card-interest-rates-could-impact-borrowers-and-rewards-programs",
-      "date": "2026-12-14T18:00:47+00:00",
-      "age": 3.7365674872222225,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "How a cap on credit card interest rates could impact borrowers and rewards programs",
-          "url": "https://www.pbs.org/newshour/economy/how-a-cap-on-credit-card-interest-rates-could-impact-borrowers-and-rewards-programs",
-          "date": "2026-12-14T18:00:47+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.9
     },
     {
       "cat": "Crime, War & Justice",
@@ -172,7 +58,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
       "date": "2026-12-14T09:57:54+00:00",
-      "age": 11.78462304277778,
+      "age": 38.84107072972222,
       "sources": [
         {
           "name": "The Guardian",
@@ -183,119 +69,249 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.67,
-      "expanded": "Somalia’s national airline, Somali Airlines, resumed operations after 35 years of inactivity. A ceremony at Aden Abdulle International Airport in Mogadishu marked the relaunch, followed by an inaugural passenger flight carrying 164 passengers to Nairobi, Kenya.",
-      "why": "It signals a step toward restoring national infrastructure and connectivity after decades of civil conflict.",
+      "score": 7.0,
+      "expanded": "Somali Airlines resumed operations after 35 years, with a ceremony at Aden Abdulle International Airport and an inaugural passenger flight carrying 164 passengers to Nairobi, Kenya.",
+      "why": "It marks the revival of Somalia’s national carrier after decades of civil war, signaling progress in the country’s aviation sector.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Major World Events",
-      "title": "Labour And PN Clash Over Budget And Justice Reforms Following Parliamentary Votes",
-      "summary": "The Labour Party and Nationalist Party have traded accusations following a series of parliamentary votes this morning, with both parties accusing one another of failing to prioritise the national interest.",
-      "source": "Lovin Malta",
-      "url": "https://lovinmalta.com/news/local/labour-and-pn-clash-over-budget-and-justice-reforms-following-parliamentary-votes/",
-      "date": "2026-12-14T13:53:31+00:00",
-      "age": 7.857678598333333,
+      "cat": "Crime, War & Justice",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side",
+      "summary": "The swap is due to be completed Wednesday and is expected to be the biggest prisoner exchange of the nearly 5-year-old war.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side",
+      "date": "2026-12-15T21:13:50+00:00",
+      "age": 3.5755151741666666,
       "sources": [
         {
-          "name": "Lovin Malta",
-          "title": "Labour And PN Clash Over Budget And Justice Reforms Following Parliamentary Votes",
-          "url": "https://lovinmalta.com/news/local/labour-and-pn-clash-over-budget-and-justice-reforms-following-parliamentary-votes/",
-          "date": "2026-12-14T13:53:31+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.78,
-      "expanded": "The Labour Party approved an €11 billion budget for 2027 and rejected a package of laws proposed by the Nationalist Party. In response, both parties exchanged accusations that the other was not prioritising the national interest.",
-      "why": "The budget and legal package decisions shape fiscal policy and judicial reforms for Malta.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "French PM Sébastien Lecornu survives new no-confidence votes in budget marathon",
-      "summary": "Lecornu is under huge strain to pass his spending plan before the Christmas holidays starting at the end of the week, ahead of a high-stakes presidential election next year to replace centre-right President Emmanuel Macron.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/14/french-pm-sebastien-lecornu-survives-new-no-confidence-votes-in-budget-marathon",
-      "date": "2026-12-14T11:55:40+00:00",
-      "age": 9.821845265,
-      "sources": [
+          "name": "PBS NewsHour",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side",
+          "date": "2026-12-15T21:13:50+00:00"
+        },
         {
-          "name": "Euronews",
-          "title": "French PM Sébastien Lecornu survives new no-confidence votes in budget marathon",
-          "url": "https://www.euronews.com/2026/12/14/french-pm-sebastien-lecornu-survives-new-no-confidence-votes-in-budget-marathon",
-          "date": "2026-12-14T11:55:40+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.73
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Attaques hybrides : l’UE et le Royaume-Uni imposent des sanctions à la Russie",
-      "summary": "Bruxelles a ciblé des responsables du Kremlin, des réseaux de propagande et un développeur de jeux vidéo, tandis que Londres a sanctionné une unité des services de renseignement russes pour une attaque contre le secteur énergétique britannique.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-14T16:57:19+00:00",
-      "age": 4.794345265,
-      "sources": [
+          "name": "Al Jazeera English",
+          "title": "Russia and Ukraine free 1,000 prisoners of war",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+          "date": "2026-12-15T19:58:29+00:00"
+        },
         {
-          "name": "Politico Europe",
-          "title": "Attaques hybrides : l’UE et le Royaume-Uni imposent des sanctions à la Russie",
-          "url": "https://www.politico.eu/article/attaques-hybrides-lue-et-le-royaume-uni-imposent-des-sanctions-a-la-russie/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-14T16:57:19+00:00"
+          "name": "France 24",
+          "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+          "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+          "date": "2026-12-15T14:38:06+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "malta_relevant": false,
-      "score": 4.87,
-      "expanded": "The EU and the UK have imposed sanctions on Russia. Brussels targeted Kremlin officials, propaganda networks, and a video‑game developer. London sanctioned a Russian intelligence unit for an attack on the UK energy sector.",
-      "why": "These sanctions aim to counter Russian hybrid attacks and protect critical infrastructure.",
+      "score": 6.9,
+      "expanded": "Russia and Ukraine confirmed a prisoner‑of‑war swap, each side releasing 500 detainees, the largest exchange in the nearly five‑year conflict. The deal is expected to be completed Wednesday and is part of a broader swap that could involve up to 1,702 prisoners per side.",
+      "why": "It marks the biggest prisoner exchange in the war, potentially easing tensions and freeing many soldiers.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Politics & Government",
-      "title": "Israel’s new prime minister announces October 7 investigation",
-      "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+      "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
+      "summary": "The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735?cmp=rss",
+      "date": "2026-12-15T20:06:24+00:00",
+      "age": 4.699404063055556,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
+          "url": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735?cmp=rss",
+          "date": "2026-12-15T20:06:24+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.87
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+      "summary": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
-      "date": "2026-12-14T16:02:31+00:00",
-      "age": 5.707678598333333,
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+      "date": "2026-12-15T21:45:45+00:00",
+      "age": 3.0435707297222225,
       "sources": [
         {
           "name": "Al Jazeera English",
-          "title": "Israel’s new prime minister announces October 7 investigation",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
-          "date": "2026-12-14T16:02:31+00:00"
+          "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+          "date": "2026-12-15T21:45:45+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+          "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+          "date": "2026-12-15T18:57:08+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 6.42,
+      "expanded": "German Chancellor Friedrich Merz criticised Russian President Vladimir Putin at the G20 summit in Miami, while former U.S. President Donald Trump suggested that Ukrainian President Volodymyr Zelenskyy and Putin should meet to discuss ending the Ukraine war.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
+      "summary": "The European Parliament awarded the ICC the 2026 Sakharov Prize for Freedom of Thought in a show of support, lauding it as a \"crucial actor in the global fight to end impunity.\"",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
+      "date": "2026-12-15T15:00:23+00:00",
+      "age": 9.799681840833333,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
+          "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
+          "date": "2026-12-15T15:00:23+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
+          "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
+          "date": "2026-12-15T12:49:28+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 6.23,
+      "expanded": "The International Criminal Court (ICC) has urged the European Union to act immediately to safeguard its operations against upcoming U.S. sanctions set to take effect in April. Washington announced in October its intention to dismantle the court \"brick by brick.\" The European Parliament has shown support by awarding the ICC the 2026 Sakharov Prize for Freedom of Thought, calling it a crucial actor in the global fight to end impunity.",
+      "why": "U.S. sanctions threaten the ICC’s ability to function, potentially undermining international justice and accountability for war crimes.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Entire Oklahoma police force resigns after bodycam shows officer tasering 70-year-old woman",
+      "summary": "The police chief and all officers in the small Oklahoma town of Howe have resigned following public outrage over an officer's use of a taser on a 70-year-old woman during a traffic stop.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/15/entire-oklahoma-police-force-resigns-after-bodycam-shows-officer-tasering-70-year-old-woma",
+      "date": "2026-12-15T12:45:25+00:00",
+      "age": 12.049126285277778,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Entire Oklahoma police force resigns after bodycam shows officer tasering 70-year-old woman",
+          "url": "https://www.euronews.com/video/2026/12/15/entire-oklahoma-police-force-resigns-after-bodycam-shows-officer-tasering-70-year-old-woma",
+          "date": "2026-12-15T12:45:25+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.84
+      "score": 5.67,
+      "expanded": "In Howe, Oklahoma, the police chief and all officers resigned after body‑camera footage showed an officer repeatedly tasering 70‑year‑old Linda Mattox during a traffic stop, threatening her in the process.",
+      "why": "The incident sparked public outrage and led to the complete resignation of the town’s police force.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Politics & Government",
-      "title": "EU drops Russian tourist ban from sanctions package to Denmark’s dismay",
-      "summary": "Copenhagen failed to get a ban on Russian tourists into the bloc's 22nd round of sanctions against Moscow.",
+      "cat": "Crime, War & Justice",
+      "title": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
+      "summary": "European leaders signed up to a statement that Vladimir Putin could accept, which referred to the war only indirectly through its impact on Black Sea trade.",
       "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-14T14:10:59+00:00",
-      "age": 7.566567487222222,
+      "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "date": "2026-12-16T00:37:55+00:00",
+      "age": 0.1741262852777778,
       "sources": [
         {
           "name": "Politico Europe",
-          "title": "EU drops Russian tourist ban from sanctions package to Denmark’s dismay",
-          "url": "https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-14T14:10:59+00:00"
+          "title": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
+          "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-12-16T00:37:55+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
+          "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-15T17:16:00+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.5,
+      "expanded": "European leaders signed a G20 declaration that omitted any direct reference to Ukraine, marking the first time since the war began that the country is not mentioned. The statement instead refers to the war only indirectly through its impact on Black Sea trade and includes a focus on artificial intelligence, described as \"Super Intelligence.\"",
+      "why": "The omission signals a shift in diplomatic language and may reflect changing priorities or sensitivities among G20 members regarding the conflict.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+      "summary": "ped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+      "date": "2026-12-14T12:09:25+00:00",
+      "age": 36.649126285277774,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "date": "2026-12-14T12:09:25+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.79
+      "score": 5.0,
+      "expanded": "A 5.4‑magnitude earthquake struck a rural area of Gansu province in north‑west China early Monday, toppling houses and killing at least 62 people. Dozens more were trapped under rubble. Rescue workers were seen searching collapsed buildings in snowy, mountainous terrain, with temperatures below freezing.",
+      "why": "The disaster caused significant loss of life and left many trapped in harsh, sub‑zero conditions, highlighting the vulnerability of rural communities to seismic events.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-15T16:49:01+00:00",
+      "age": 7.989126285277778,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-15T16:49:01+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.78
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "date": "2026-12-15T09:30:15+00:00",
+      "age": 15.301904063055556,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+          "date": "2026-12-15T09:30:15+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.57,
+      "expanded": "A cyberattack on Woolworths exposed customer data and disrupted logistics, causing some stores to have empty shelves and forcing the company to stop online shopping. The breach also disrupted food distribution to supermarkets and cost the company tens of millions of dollars.",
+      "why": "The attack disrupted essential grocery supply chains and exposed sensitive customer information, impacting consumers and the retailer’s financial stability.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
   "afternoon": [],
