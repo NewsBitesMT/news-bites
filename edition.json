@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-16",
-  "generated_at": "2026-12-16T01:48:21.854613+01:00",
+  "generated_at": "2026-12-16T16:41:08.004191+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
@@ -10,7 +10,7 @@
       "source": "CBC News",
       "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208?cmp=rss",
       "date": "2026-12-15T23:50:00+00:00",
-      "age": 0.9727373963888889,
+      "age": 15.852223389444443,
       "sources": [
         {
           "name": "CBC News",
@@ -21,35 +21,7 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 8.97,
-      "expanded": "The Royal Canadian Mounted Police have charged 12 individuals for fraud and money‑laundering related to a scheme that falsely claimed over $9 million in pandemic‑era wage subsidy payments, as reported by the Canada Revenue Agency.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
-      "summary": "The 1960 Chile earthquake is the largest earthquake ever recorded by instruments.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
-      "date": "2026-12-16T00:20:04+00:00",
-      "age": 0.4716262852777778,
-      "sources": [
-        {
-          "name": "Phys.org",
-          "title": "Signs of a huge historic earthquake are disappearing on islands off the Chilean coast",
-          "url": "https://phys.org/news/2026-12-huge-historic-earthquake-islands-chilean.html",
-          "date": "2026-12-16T00:20:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.99,
-      "expanded": "The 1960 Chile earthquake, the largest recorded, had a magnitude 9.5 megathrust that caused meter‑scale deformation of the Earth's crust, raising some offshore islands by up to about 6 m (20 ft).",
-      "why": "It demonstrates the long‑term geological impact of the event on coastal geography.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 8.56
     },
     {
       "cat": "Crime, War & Justice",
@@ -58,7 +30,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
       "date": "2026-12-14T09:57:54+00:00",
-      "age": 38.84107072972222,
+      "age": 53.72055672277778,
       "sources": [
         {
           "name": "The Guardian",
@@ -70,234 +42,72 @@
       "source_count": 1,
       "malta_relevant": false,
       "score": 7.0,
-      "expanded": "Somali Airlines resumed operations after 35 years, with a ceremony at Aden Abdulle International Airport and an inaugural passenger flight carrying 164 passengers to Nairobi, Kenya.",
-      "why": "It marks the revival of Somalia’s national carrier after decades of civil war, signaling progress in the country’s aviation sector.",
+      "expanded": "Somali Airlines resumed operations after 35 years, with a ceremony at Aden Abdulle International Airport in Mogadishu and an inaugural passenger flight carrying 164 passengers to Nairobi, Kenya.",
+      "why": "It marks the re‑establishment of Somalia’s national carrier after decades of civil war, signaling a step toward normalizing transport and economic activity.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side",
-      "summary": "The swap is due to be completed Wednesday and is expected to be the biggest prisoner exchange of the nearly 5-year-old war.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side",
-      "date": "2026-12-15T21:13:50+00:00",
-      "age": 3.5755151741666666,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "Russia and Ukraine say they've exchanged 500 prisoners of war from each side",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side",
-          "date": "2026-12-15T21:13:50+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "Russia and Ukraine free 1,000 prisoners of war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-          "date": "2026-12-15T19:58:29+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
-          "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
-          "date": "2026-12-15T14:38:06+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 6.9,
-      "expanded": "Russia and Ukraine confirmed a prisoner‑of‑war swap, each side releasing 500 detainees, the largest exchange in the nearly five‑year conflict. The deal is expected to be completed Wednesday and is part of a broader swap that could involve up to 1,702 prisoners per side.",
-      "why": "It marks the biggest prisoner exchange in the war, potentially easing tensions and freeing many soldiers.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
-      "summary": "The federal government says while Canadians may not be able to prevent a digital disruption, they can prepare for one.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735?cmp=rss",
-      "date": "2026-12-15T20:06:24+00:00",
-      "age": 4.699404063055556,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government",
-          "url": "https://www.cbc.ca/news/politics/cyberattack-checklist-canada-9.7462735?cmp=rss",
-          "date": "2026-12-15T20:06:24+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.87
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-      "summary": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-      "date": "2026-12-15T21:45:45+00:00",
-      "age": 3.0435707297222225,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-          "date": "2026-12-15T21:45:45+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
-          "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
-          "date": "2026-12-15T18:57:08+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.42,
-      "expanded": "German Chancellor Friedrich Merz criticised Russian President Vladimir Putin at the G20 summit in Miami, while former U.S. President Donald Trump suggested that Ukrainian President Volodymyr Zelenskyy and Putin should meet to discuss ending the Ukraine war.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
-      "summary": "The European Parliament awarded the ICC the 2026 Sakharov Prize for Freedom of Thought in a show of support, lauding it as a \"crucial actor in the global fight to end impunity.\"",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
-      "date": "2026-12-15T15:00:23+00:00",
-      "age": 9.799681840833333,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "'Time to act is now': ICC urges EU to take action to protect it against US sanctions",
-          "url": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
-          "date": "2026-12-15T15:00:23+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
-          "url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
-          "date": "2026-12-15T12:49:28+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.23,
-      "expanded": "The International Criminal Court (ICC) has urged the European Union to act immediately to safeguard its operations against upcoming U.S. sanctions set to take effect in April. Washington announced in October its intention to dismantle the court \"brick by brick.\" The European Parliament has shown support by awarding the ICC the 2026 Sakharov Prize for Freedom of Thought, calling it a crucial actor in the global fight to end impunity.",
-      "why": "U.S. sanctions threaten the ICC’s ability to function, potentially undermining international justice and accountability for war crimes.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Entire Oklahoma police force resigns after bodycam shows officer tasering 70-year-old woman",
-      "summary": "The police chief and all officers in the small Oklahoma town of Howe have resigned following public outrage over an officer's use of a taser on a 70-year-old woman during a traffic stop.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/15/entire-oklahoma-police-force-resigns-after-bodycam-shows-officer-tasering-70-year-old-woma",
-      "date": "2026-12-15T12:45:25+00:00",
-      "age": 12.049126285277778,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Entire Oklahoma police force resigns after bodycam shows officer tasering 70-year-old woman",
-          "url": "https://www.euronews.com/video/2026/12/15/entire-oklahoma-police-force-resigns-after-bodycam-shows-officer-tasering-70-year-old-woma",
-          "date": "2026-12-15T12:45:25+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.67,
-      "expanded": "In Howe, Oklahoma, the police chief and all officers resigned after body‑camera footage showed an officer repeatedly tasering 70‑year‑old Linda Mattox during a traffic stop, threatening her in the process.",
-      "why": "The incident sparked public outrage and led to the complete resignation of the town’s police force.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-      "summary": "European leaders signed up to a statement that Vladimir Putin could accept, which referred to the war only indirectly through its impact on Black Sea trade.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-16T00:37:55+00:00",
-      "age": 0.1741262852777778,
-      "sources": [
-        {
-          "name": "Politico Europe",
-          "title": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-          "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-16T00:37:55+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
-          "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-15T17:16:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 5.5,
-      "expanded": "European leaders signed a G20 declaration that omitted any direct reference to Ukraine, marking the first time since the war began that the country is not mentioned. The statement instead refers to the war only indirectly through its impact on Black Sea trade and includes a focus on artificial intelligence, described as \"Super Intelligence.\"",
-      "why": "The omission signals a shift in diplomatic language and may reflect changing priorities or sensitivities among G20 members regarding the conflict.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "summary": "ped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures.",
+      "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+      "summary": "hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "date": "2026-12-14T12:09:25+00:00",
-      "age": 36.649126285277774,
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+      "date": "2026-12-16T15:25:20+00:00",
+      "age": 0.2633345005555556,
       "sources": [
         {
           "name": "The Guardian",
-          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-          "date": "2026-12-14T12:09:25+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.0,
-      "expanded": "A 5.4‑magnitude earthquake struck a rural area of Gansu province in north‑west China early Monday, toppling houses and killing at least 62 people. Dozens more were trapped under rubble. Rescue workers were seen searching collapsed buildings in snowy, mountainous terrain, with temperatures below freezing.",
-      "why": "The disaster caused significant loss of life and left many trapped in harsh, sub‑zero conditions, highlighting the vulnerability of rural communities to seismic events.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-15T16:49:01+00:00",
-      "age": 7.989126285277778,
-      "sources": [
+          "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+          "date": "2026-12-16T15:25:20+00:00"
+        },
         {
           "name": "BBC News",
-          "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-15T16:49:01+00:00"
+          "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-16T15:24:44+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 6.99
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+      "summary": "The justices denied an emergency appeal from a high school wrestler challenging rules allowing transgender athletes to compete on girls' teams, over a dissent from Justices Samuel Alito and Clarence Thomas.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
+      "date": "2026-12-16T00:58:57+00:00",
+      "age": 14.703056722777777,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
+          "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
+          "date": "2026-12-16T00:58:57+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.78
+      "score": 6.59
     },
     {
       "cat": "Science & Technology",
-      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-      "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-      "date": "2026-12-15T09:30:15+00:00",
-      "age": 15.301904063055556,
+      "title": "Empty shelves at Australia's Woolworths after cyberattack",
+      "summary": "Australian supermarket giant Woolworths is facing supply disruptions after a cyberattack forced it to shut down its online shopping service.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
+      "date": "2026-12-16T13:11:56+00:00",
+      "age": 2.486667833888889,
       "sources": [
+        {
+          "name": "Euronews",
+          "title": "Empty shelves at Australia's Woolworths after cyberattack",
+          "url": "https://www.euronews.com/video/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
+          "date": "2026-12-16T13:11:56+00:00"
+        },
         {
           "name": "NPR",
           "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
@@ -305,13 +115,167 @@
           "date": "2026-12-15T09:30:15+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 4.57,
-      "expanded": "A cyberattack on Woolworths exposed customer data and disrupted logistics, causing some stores to have empty shelves and forcing the company to stop online shopping. The breach also disrupted food distribution to supermarkets and cost the company tens of millions of dollars.",
-      "why": "The attack disrupted essential grocery supply chains and exposed sensitive customer information, impacting consumers and the retailer’s financial stability.",
+      "score": 6.43,
+      "expanded": "A cyberattack on Woolworths shut down its online shopping platform and disrupted its logistics, forcing the company to revert to manual processes. As a result, some stores have empty shelves and fresh produce deliveries are delayed.",
+      "why": "The breach has caused significant supply chain disruptions and financial losses for Australia’s largest supermarket chain.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+      "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+      "date": "2026-12-16T14:04:07+00:00",
+      "age": 1.6169456116666667,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+          "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+          "date": "2026-12-16T14:04:07+00:00"
+        },
+        {
+          "name": "Politico Europe",
+          "title": "Zelenskyy says he will step down if Putin ends the war",
+          "url": "https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-12-16T07:59:52+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.46
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
+      "summary": "France's highest court will on Wednesday decide whether to refer Marine Le Pen's appeal against her embezzlement conviction to the Constitutional Council and potentially delay any examination until after next year's presidential election.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
+      "date": "2026-12-16T14:19:24+00:00",
+      "age": 1.3622233894444444,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
+          "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
+          "date": "2026-12-16T14:19:24+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.96,
+      "expanded": "France’s highest court will decide on Wednesday whether to refer Marine Le Pen’s appeal of her embezzlement conviction to the Constitutional Council, which could postpone any legal proceedings until after next year’s presidential election. If the appeal is accepted, legal action would be suspended until the end of her term if she wins.",
+      "why": "The decision could delay or suspend legal proceedings against Le Pen, affecting the fairness and timing of the upcoming presidential election.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns",
+      "summary": "Europe's digital ecosystem is extra vulnerable to rising AI risks over the holidays when staffing is short.",
+      "source": "Politico Europe",
+      "url": "https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "date": "2026-12-16T13:45:21+00:00",
+      "age": 1.9297233894444445,
+      "sources": [
+        {
+          "name": "Politico Europe",
+          "title": "EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns",
+          "url": "https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-12-16T13:45:21+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.95
+    },
+    {
+      "cat": "Major World Events",
+      "title": "OpenAI claims another breakthrough in million-dollar maths challenge",
+      "summary": "The company says one of its AI models has proved Beal's conjecture, but the result has yet to be independently verified, amid growing questions about what AI's mathematical advances could mean for online security.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge",
+      "date": "2026-12-16T12:03:38+00:00",
+      "age": 3.6250011672222224,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "OpenAI claims another breakthrough in million-dollar maths challenge",
+          "url": "https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge",
+          "date": "2026-12-16T12:03:38+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.9,
+      "expanded": "OpenAI announced that one of its AI models has reportedly proved Beal's conjecture, a long‑standing mathematical problem. The claim has not yet been independently verified and raises questions about the implications of AI‑generated mathematical results for online security.",
+      "why": "The verification status and potential security implications of AI‑derived proofs are uncertain.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office",
+      "summary": "The post Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office appeared first on ProPublica .",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws",
+      "date": "2026-12-16T10:30:00+00:00",
+      "age": 5.185556722777778,
+      "sources": [
+        {
+          "name": "ProPublica",
+          "title": "Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office",
+          "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws",
+          "date": "2026-12-16T10:30:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.86
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+      "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+      "date": "2026-12-16T09:48:44+00:00",
+      "age": 5.873334500555556,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
+          "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+          "date": "2026-12-16T09:48:44+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.84
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T07:38:40+00:00",
+      "age": 8.041112278333333,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-16T07:38:40+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.78
     }
   ],
   "afternoon": [],
