@@ -1,192 +1,146 @@
 {
-  "edition_date": "2026-12-16",
-  "generated_at": "2026-12-16T16:41:08.004191+01:00",
+  "edition_date": "2026-12-17",
+  "generated_at": "2026-12-17T12:18:08.307341+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Major World Events",
-      "title": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
-      "summary": "Twelve people face criminal charges connected to a scheme involving fraudulant claims to a pendemic-era wage subsidy program totalling more than $9 million, according to the Canada Revenue Agency (CRA).",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208?cmp=rss",
-      "date": "2026-12-15T23:50:00+00:00",
-      "age": 15.852223389444443,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "RCMP charge 12 people with fraud and money laundering connected to pandemic-era subsidy program",
-          "url": "https://www.cbc.ca/news/canada/cra-covid-subsidy-wage-program-fraud-12-charged-9.7463208?cmp=rss",
-          "date": "2026-12-15T23:50:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 8.56
-    },
-    {
       "cat": "Crime, War & Justice",
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "summary": "ony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "date": "2026-12-14T09:57:54+00:00",
-      "age": 53.72055672277778,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-          "date": "2026-12-14T09:57:54+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.0,
-      "expanded": "Somali Airlines resumed operations after 35 years, with a ceremony at Aden Abdulle International Airport in Mogadishu and an inaugural passenger flight carrying 164 passengers to Nairobi, Kenya.",
-      "why": "It marks the re‑establishment of Somalia’s national carrier after decades of civil war, signaling a step toward normalizing transport and economic activity.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
-      "summary": "hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "date": "2026-12-16T15:25:20+00:00",
-      "age": 0.2633345005555556,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-          "date": "2026-12-16T15:25:20+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-16T15:24:44+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.99
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
-      "summary": "The justices denied an emergency appeal from a high school wrestler challenging rules allowing transgender athletes to compete on girls' teams, over a dissent from Justices Samuel Alito and Clarence Thomas.",
+      "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+      "summary": "Wednesday on the News Hour, the Supreme Court will hear President Trump's appeal against an $83 million defamation judgment he owes writer E.",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
-      "date": "2026-12-16T00:58:57+00:00",
-      "age": 14.703056722777777,
+      "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+      "date": "2026-12-16T23:50:12+00:00",
+      "age": 11.465640932222222,
       "sources": [
         {
           "name": "PBS NewsHour",
-          "title": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules",
-          "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules",
-          "date": "2026-12-16T00:58:57+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.59
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Empty shelves at Australia's Woolworths after cyberattack",
-      "summary": "Australian supermarket giant Woolworths is facing supply disruptions after a cyberattack forced it to shut down its online shopping service.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
-      "date": "2026-12-16T13:11:56+00:00",
-      "age": 2.486667833888889,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Empty shelves at Australia's Woolworths after cyberattack",
-          "url": "https://www.euronews.com/video/2026/12/16/empty-shelves-at-australias-woolworths-after-cyberattack",
-          "date": "2026-12-16T13:11:56+00:00"
+          "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+          "date": "2026-12-16T23:50:12+00:00"
         },
         {
-          "name": "NPR",
-          "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-          "date": "2026-12-15T09:30:15+00:00"
+          "name": "Deutsche Welle",
+          "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-16T19:34:00+00:00"
         }
       ],
       "source_count": 2,
       "malta_relevant": false,
-      "score": 6.43,
-      "expanded": "A cyberattack on Woolworths shut down its online shopping platform and disrupted its logistics, forcing the company to revert to manual processes. As a result, some stores have empty shelves and fresh produce deliveries are delayed.",
-      "why": "The breach has caused significant supply chain disruptions and financial losses for Australia’s largest supermarket chain.",
+      "score": 8.18,
+      "expanded": "The U.S. Supreme Court will hear former President Donald Trump’s appeal of an $83 million defamation judgment against him, which was awarded to writer E. Jean Carroll after Trump denied her claim of sexual assault.",
+      "why": "The case involves a high‑profile defamation claim and a substantial financial penalty, reflecting ongoing legal scrutiny of Trump’s conduct.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-      "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-      "date": "2026-12-16T14:04:07+00:00",
-      "age": 1.6169456116666667,
+      "title": "Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify",
+      "summary": "Ukrainian President Volodymyr Zelenskyy is in Brussels seeking renewed European support as tensions with Washington complicate diplomatic efforts to end Russia’s war.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/17/europe-today-zelenskyy-seeks-eu-support-as-ceasefire-talks-intensify",
+      "date": "2026-12-17T07:01:48+00:00",
+      "age": 4.272307598888888,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-          "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-          "date": "2026-12-16T14:04:07+00:00"
-        },
-        {
-          "name": "Politico Europe",
-          "title": "Zelenskyy says he will step down if Putin ends the war",
-          "url": "https://www.politico.eu/article/volodymyr-zelenskyy-step-down-vladimir-putin-ends-ukraine-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-16T07:59:52+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 5.46
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
-      "summary": "France's highest court will on Wednesday decide whether to refer Marine Le Pen's appeal against her embezzlement conviction to the Constitutional Council and potentially delay any examination until after next year's presidential election.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
-      "date": "2026-12-16T14:19:24+00:00",
-      "age": 1.3622233894444444,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
-          "url": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
-          "date": "2026-12-16T14:19:24+00:00"
+          "name": "Euronews",
+          "title": "Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify",
+          "url": "https://www.euronews.com/2026/12/17/europe-today-zelenskyy-seeks-eu-support-as-ceasefire-talks-intensify",
+          "date": "2026-12-17T07:01:48+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.96,
-      "expanded": "France’s highest court will decide on Wednesday whether to refer Marine Le Pen’s appeal of her embezzlement conviction to the Constitutional Council, which could postpone any legal proceedings until after next year’s presidential election. If the appeal is accepted, legal action would be suspended until the end of her term if she wins.",
-      "why": "The decision could delay or suspend legal proceedings against Le Pen, affecting the fairness and timing of the upcoming presidential election.",
+      "score": 6.88
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T21:50:42+00:00",
+      "age": 13.457307598888889,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-16T21:50:42+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.63
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Shakespeare's early financial troubles revealed in newly discovered court records",
+      "summary": "Previously unknown court records from the 16th century show that Shakespeare was taken to court over debts in the early stages of his career.",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-shakespeare-early-financial-revealed-newly.html",
+      "date": "2026-12-16T22:30:01+00:00",
+      "age": 12.80202982111111,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "title": "Shakespeare's early financial troubles revealed in newly discovered court records",
+          "url": "https://phys.org/news/2026-12-shakespeare-early-financial-revealed-newly.html",
+          "date": "2026-12-16T22:30:01+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.64,
+      "expanded": "Newly found 16th‑century court documents show William Shakespeare was sued for debts early in his career.",
+      "why": "It offers insight into the economic pressures faced by the playwright before his later success.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Science & Technology",
-      "title": "EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns",
-      "summary": "Europe's digital ecosystem is extra vulnerable to rising AI risks over the holidays when staffing is short.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-16T13:45:21+00:00",
-      "age": 1.9297233894444445,
+      "title": "Why Moscow's alleged cyberattack on the U.K. adds a rung on the 'escalation ladder'",
+      "summary": "What is the secretive cyber unit accused of being behind attacks on Poland and the U.K.? CBC News looks at FSB Centre 16, its operations, its targets and why its recent activities could prove worrisome.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/russia-cyber-attack-fsb-16-center-9.7463983?cmp=rss",
+      "date": "2026-12-17T11:00:00+00:00",
+      "age": 0.3023075988888889,
       "sources": [
         {
-          "name": "Politico Europe",
-          "title": "EU institutions may get slammed by AI cyberattacks over holidays, cyber unit warns",
-          "url": "https://www.politico.eu/article/eu-institutions-may-get-slammed-by-ai-cyberattacks-over-holidays-cyber-unit-warns/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-16T13:45:21+00:00"
+          "name": "CBC News",
+          "title": "Why Moscow's alleged cyberattack on the U.K. adds a rung on the 'escalation ladder'",
+          "url": "https://www.cbc.ca/news/world/russia-cyber-attack-fsb-16-center-9.7463983?cmp=rss",
+          "date": "2026-12-17T11:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.99,
+      "expanded": "CBC News reports that the Russian FSB Centre 16, a secretive cyber unit, is accused of carrying out attacks on Poland and the United Kingdom. The article examines the unit’s operations, its targets, and notes that its recent activities could be worrisome.",
+      "why": "The alleged attacks are said to add a rung on the ‘escalation ladder’ between Russia and the UK.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Philippines votes to impeach Vice President Sara Duterte",
+      "summary": "The Philippine Senate voted to impeach Vice President Sara Duterte, with 14 of the 20 senators present backing the move.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+      "date": "2026-12-17T09:35:43+00:00",
+      "age": 1.7070298211111112,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Philippines votes to impeach Vice President Sara Duterte",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+          "date": "2026-12-17T09:35:43+00:00"
+        },
+        {
+          "name": "Al Jazeera English",
+          "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+          "date": "2026-12-17T09:04:16+00:00"
         }
       ],
       "source_count": 1,
@@ -194,28 +148,24 @@
       "score": 4.95
     },
     {
-      "cat": "Major World Events",
-      "title": "OpenAI claims another breakthrough in million-dollar maths challenge",
-      "summary": "The company says one of its AI models has proved Beal's conjecture, but the result has yet to be independently verified, amid growing questions about what AI's mathematical advances could mean for online security.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge",
-      "date": "2026-12-16T12:03:38+00:00",
-      "age": 3.6250011672222224,
+      "cat": "Business & Marketing",
+      "title": "Two arrested in fraud investigation at Evri",
+      "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T16:53:13+00:00",
+      "age": 18.415363154444446,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "OpenAI claims another breakthrough in million-dollar maths challenge",
-          "url": "https://www.euronews.com/2026/12/16/openai-claims-another-breakthrough-in-million-dollar-maths-challenge",
-          "date": "2026-12-16T12:03:38+00:00"
+          "name": "BBC News",
+          "title": "Two arrested in fraud investigation at Evri",
+          "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-16T16:53:13+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.9,
-      "expanded": "OpenAI announced that one of its AI models has reportedly proved Beal's conjecture, a long‑standing mathematical problem. The claim has not yet been independently verified and raises questions about the implications of AI‑generated mathematical results for online security.",
-      "why": "The verification status and potential security implications of AI‑derived proofs are uncertain.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 4.49
     },
     {
       "cat": "Politics & Government",
@@ -224,7 +174,7 @@
       "source": "ProPublica",
       "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws",
       "date": "2026-12-16T10:30:00+00:00",
-      "age": 5.185556722777778,
+      "age": 24.80230759888889,
       "sources": [
         {
           "name": "ProPublica",
@@ -235,51 +185,108 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.86
+      "score": 4.31
     },
     {
       "cat": "Science & Technology",
-      "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-      "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-      "date": "2026-12-16T09:48:44+00:00",
-      "age": 5.873334500555556,
+      "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+      "summary": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+      "date": "2026-12-16T01:53:22+00:00",
+      "age": 33.412863154444445,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-          "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-          "date": "2026-12-16T09:48:44+00:00"
+          "name": "ScienceDaily",
+          "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+          "date": "2026-12-16T01:53:22+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.84
+      "score": 4.07,
+      "expanded": "Researchers have created a transistor that can operate at 600 °C (1,112 °F), surpassing previous limits for electronics in high‑temperature settings.",
+      "why": "This advancement could enable new electronic devices to function in environments too hot for standard silicon chips.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Politics & Government",
-      "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-      "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T07:38:40+00:00",
-      "age": 8.041112278333333,
+      "cat": "Science & Technology",
+      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+      "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+      "date": "2026-12-16T00:19:24+00:00",
+      "age": 34.97897426555556,
       "sources": [
         {
-          "name": "BBC News",
-          "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-16T07:38:40+00:00"
+          "name": "ScienceDaily",
+          "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+          "date": "2026-12-16T00:19:24+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.78
+      "score": 4.03,
+      "expanded": "NASA’s Roman Space Telescope has blocked over 99.9999% of a star’s light, a technological advance that could enable imaging of distant planets and aid future searches for alien life.",
+      "why": "This breakthrough could allow future missions to capture images of Earth‑like worlds and detect signs of life.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
+      "summary": "PRESS REVIEW – Thursday, December 17: British papers are reacting to the BBC’s funding shakeup and the universal levy of £150 on all households.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
+      "date": "2026-12-17T11:08:53+00:00",
+      "age": 0.15425204333333334,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
+          "url": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
+          "date": "2026-12-17T11:08:53+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.0,
+      "expanded": "A pollster run by the Kremlin has surveyed Russians about the possibility of using nuclear weapons in the Ukraine conflict.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "EU sanctions bar Russia's flag and anthem at sports events",
+      "summary": "EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-15T10:52:00+00:00",
+      "age": 48.43564093222222,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "EU sanctions bar Russia's flag and anthem at sports events",
+          "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-15T10:52:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.0,
+      "expanded": "EU sanctions prohibit Russia from displaying its flag or playing its anthem at sports events, which could prevent the country from participating in the upcoming Men’s Ice Hockey Championship in Germany and raise concerns about the effect on Munich’s Olympic bid.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
   "afternoon": [],
   "feed_warnings": [
-    "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
+    "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
+    "Newsbook: URLError: <urlopen error timed out>"
   ]
 }
