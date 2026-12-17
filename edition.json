@@ -284,9 +284,81 @@
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Crime, War & Justice",
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-17T14:54:00+00:00",
+      "age": 4.626437713611112,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "ECB raises interest rates again amid Iran war energy inflation",
+          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-17T14:54:00+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
+          "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
+          "date": "2026-12-17T13:30:49+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 15.37,
+      "expanded": "The European Central Bank raised its benchmark deposit rate to 2.75%, marking the third rate hike in 2026. The decision was driven by an energy shock that began in March, linked to the conflict between Iran and the United States, which has kept inflation elevated. The move comes as the euro weakened and the ECB’s leadership transitions to Pablo Hernández de Cos in February.",
+      "why": "Higher rates aim to curb inflation driven by energy price spikes, affecting borrowing costs and economic growth across the eurozone.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T15:34:08+00:00",
+      "age": 3.957548824722222,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17T15:34:08+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.89
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T13:43:08+00:00",
+      "age": 5.807548824722223,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+          "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17T13:43:08+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.84
+    }
+  ],
   "feed_warnings": [
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
     "Newsbook: URLError: <urlopen error timed out>"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-17T20:31:35.175756+01:00"
 }
