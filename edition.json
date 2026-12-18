@@ -1,290 +1,8 @@
 {
-  "edition_date": "2026-12-17",
-  "generated_at": "2026-12-17T12:18:08.307341+01:00",
+  "edition_date": "2026-12-18",
+  "generated_at": "2026-12-18T11:50:50.254812+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
-    {
-      "cat": "Crime, War & Justice",
-      "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
-      "summary": "Wednesday on the News Hour, the Supreme Court will hear President Trump's appeal against an $83 million defamation judgment he owes writer E.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
-      "date": "2026-12-16T23:50:12+00:00",
-      "age": 11.465640932222222,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
-          "date": "2026-12-16T23:50:12+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
-          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-16T19:34:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 8.18,
-      "expanded": "The U.S. Supreme Court will hear former President Donald Trump’s appeal of an $83 million defamation judgment against him, which was awarded to writer E. Jean Carroll after Trump denied her claim of sexual assault.",
-      "why": "The case involves a high‑profile defamation claim and a substantial financial penalty, reflecting ongoing legal scrutiny of Trump’s conduct.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify",
-      "summary": "Ukrainian President Volodymyr Zelenskyy is in Brussels seeking renewed European support as tensions with Washington complicate diplomatic efforts to end Russia’s war.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/17/europe-today-zelenskyy-seeks-eu-support-as-ceasefire-talks-intensify",
-      "date": "2026-12-17T07:01:48+00:00",
-      "age": 4.272307598888888,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify",
-          "url": "https://www.euronews.com/2026/12/17/europe-today-zelenskyy-seeks-eu-support-as-ceasefire-talks-intensify",
-          "date": "2026-12-17T07:01:48+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.88
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T21:50:42+00:00",
-      "age": 13.457307598888889,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-16T21:50:42+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.63
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Shakespeare's early financial troubles revealed in newly discovered court records",
-      "summary": "Previously unknown court records from the 16th century show that Shakespeare was taken to court over debts in the early stages of his career.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-shakespeare-early-financial-revealed-newly.html",
-      "date": "2026-12-16T22:30:01+00:00",
-      "age": 12.80202982111111,
-      "sources": [
-        {
-          "name": "Phys.org",
-          "title": "Shakespeare's early financial troubles revealed in newly discovered court records",
-          "url": "https://phys.org/news/2026-12-shakespeare-early-financial-revealed-newly.html",
-          "date": "2026-12-16T22:30:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.64,
-      "expanded": "Newly found 16th‑century court documents show William Shakespeare was sued for debts early in his career.",
-      "why": "It offers insight into the economic pressures faced by the playwright before his later success.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Why Moscow's alleged cyberattack on the U.K. adds a rung on the 'escalation ladder'",
-      "summary": "What is the secretive cyber unit accused of being behind attacks on Poland and the U.K.? CBC News looks at FSB Centre 16, its operations, its targets and why its recent activities could prove worrisome.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/russia-cyber-attack-fsb-16-center-9.7463983?cmp=rss",
-      "date": "2026-12-17T11:00:00+00:00",
-      "age": 0.3023075988888889,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "Why Moscow's alleged cyberattack on the U.K. adds a rung on the 'escalation ladder'",
-          "url": "https://www.cbc.ca/news/world/russia-cyber-attack-fsb-16-center-9.7463983?cmp=rss",
-          "date": "2026-12-17T11:00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.99,
-      "expanded": "CBC News reports that the Russian FSB Centre 16, a secretive cyber unit, is accused of carrying out attacks on Poland and the United Kingdom. The article examines the unit’s operations, its targets, and notes that its recent activities could be worrisome.",
-      "why": "The alleged attacks are said to add a rung on the ‘escalation ladder’ between Russia and the UK.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Philippines votes to impeach Vice President Sara Duterte",
-      "summary": "The Philippine Senate voted to impeach Vice President Sara Duterte, with 14 of the 20 senators present backing the move.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-      "date": "2026-12-17T09:35:43+00:00",
-      "age": 1.7070298211111112,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Philippines votes to impeach Vice President Sara Duterte",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-          "date": "2026-12-17T09:35:43+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "Philippine Senate votes to impeach VP Sarah Duterte",
-          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
-          "date": "2026-12-17T09:04:16+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.95
-    },
-    {
-      "cat": "Business & Marketing",
-      "title": "Two arrested in fraud investigation at Evri",
-      "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T16:53:13+00:00",
-      "age": 18.415363154444446,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Two arrested in fraud investigation at Evri",
-          "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-16T16:53:13+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.49
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office",
-      "summary": "The post Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office appeared first on ProPublica .",
-      "source": "ProPublica",
-      "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws",
-      "date": "2026-12-16T10:30:00+00:00",
-      "age": 24.80230759888889,
-      "sources": [
-        {
-          "name": "ProPublica",
-          "title": "Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office",
-          "url": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws",
-          "date": "2026-12-16T10:30:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.31
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
-      "summary": "Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
-      "date": "2026-12-16T01:53:22+00:00",
-      "age": 33.412863154444445,
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "title": "A breakthrough transistor that keeps working at a blistering 1,112°F",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
-          "date": "2026-12-16T01:53:22+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.07,
-      "expanded": "Researchers have created a transistor that can operate at 600 °C (1,112 °F), surpassing previous limits for electronics in high‑temperature settings.",
-      "why": "This advancement could enable new electronic devices to function in environments too hot for standard silicon chips.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-      "summary": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-      "date": "2026-12-16T00:19:24+00:00",
-      "age": 34.97897426555556,
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
-          "date": "2026-12-16T00:19:24+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.03,
-      "expanded": "NASA’s Roman Space Telescope has blocked over 99.9999% of a star’s light, a technological advance that could enable imaging of distant planets and aid future searches for alien life.",
-      "why": "This breakthrough could allow future missions to capture images of Earth‑like worlds and detect signs of life.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
-      "summary": "PRESS REVIEW – Thursday, December 17: British papers are reacting to the BBC’s funding shakeup and the universal levy of £150 on all households.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
-      "date": "2026-12-17T11:08:53+00:00",
-      "age": 0.15425204333333334,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
-          "url": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
-          "date": "2026-12-17T11:08:53+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.0,
-      "expanded": "A pollster run by the Kremlin has surveyed Russians about the possibility of using nuclear weapons in the Ukraine conflict.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "EU sanctions bar Russia's flag and anthem at sports events",
-      "summary": "EU sanctions appear to rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. There are fears of their impact on Munich's Olympic bid.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-15T10:52:00+00:00",
-      "age": 48.43564093222222,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "EU sanctions bar Russia's flag and anthem at sports events",
-          "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-15T10:52:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.0,
-      "expanded": "EU sanctions prohibit Russia from displaying its flag or playing its anthem at sports events, which could prevent the country from participating in the upcoming Men’s Ice Hockey Championship in Germany and raise concerns about the effect on Munich’s Olympic bid.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    }
-  ],
-  "afternoon": [
     {
       "cat": "Crime, War & Justice",
       "title": "ECB raises interest rates again amid Iran war energy inflation",
@@ -292,28 +10,42 @@
       "source": "Deutsche Welle",
       "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
       "date": "2026-12-17T14:54:00+00:00",
-      "age": 4.626437713611112,
+      "age": 19.9472930075,
       "sources": [
         {
           "name": "Deutsche Welle",
           "title": "ECB raises interest rates again amid Iran war energy inflation",
           "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
           "date": "2026-12-17T14:54:00+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "ECB raises interest rates for third time in 2026 as energy shock keeps inflation high",
-          "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high",
-          "date": "2026-12-17T13:30:49+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "malta_relevant": false,
-      "score": 15.37,
-      "expanded": "The European Central Bank raised its benchmark deposit rate to 2.75%, marking the third rate hike in 2026. The decision was driven by an energy shock that began in March, linked to the conflict between Iran and the United States, which has kept inflation elevated. The move comes as the euro weakened and the ECB’s leadership transitions to Pablo Hernández de Cos in February.",
-      "why": "Higher rates aim to curb inflation driven by energy price spikes, affecting borrowing costs and economic growth across the eurozone.",
+      "score": 13.45,
+      "expanded": "The European Central Bank raised its benchmark interest rate for the eurozone for the third time in 2026, citing an energy shock that began in March linked to the conflict between Iran and the United States.",
+      "why": "The rate hike reflects the ECB’s effort to curb inflationary pressures stemming from the energy shock.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Japan hikes interest rates to highest level since 1995",
+      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+      "date": "2026-12-18T08:44:43+00:00",
+      "age": 2.1020152297222223,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Japan hikes interest rates to highest level since 1995",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+          "date": "2026-12-18T08:44:43+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.94
     },
     {
       "cat": "Politics & Government",
@@ -322,7 +54,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T15:34:08+00:00",
-      "age": 3.957548824722222,
+      "age": 19.27840411861111,
       "sources": [
         {
           "name": "BBC News",
@@ -333,7 +65,7 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.89
+      "score": 7.46
     },
     {
       "cat": "Business & Marketing",
@@ -342,7 +74,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T13:43:08+00:00",
-      "age": 5.807548824722223,
+      "age": 21.128404118611112,
       "sources": [
         {
           "name": "BBC News",
@@ -353,12 +85,189 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.84
+      "score": 7.41
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Supreme Court to rule today on random police stops in landmark Quebec case",
+      "summary": "The Supreme Court of Canada will decide Friday morning whether to uphold a Quebec court ruling that invalidated random police stops — a case that could reshape policing across the country.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
+      "date": "2026-12-18T09:00:00+00:00",
+      "age": 1.8472930075,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Supreme Court to rule today on random police stops in landmark Quebec case",
+          "url": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
+          "date": "2026-12-18T09:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.95
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+      "summary": "es to protect and restore peatlands in their South Sumatra concessions — a landmark ruling that holds them strictly liable for environmental damage caused by fires and recognizes their contribution to losses from smoke haze in surrounding areas.",
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+      "date": "2026-12-18T04:03:28+00:00",
+      "age": 6.789515229722222,
+      "sources": [
+        {
+          "name": "Mongabay",
+          "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+          "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+          "date": "2026-12-18T04:03:28+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.81
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal",
+      "summary": "The chief justice of the Arkansas Supreme Court was suspended Thursday, the latest fallout from a scandal involving the tampering with dozens of exams taken by aspiring lawyers.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal",
+      "date": "2026-12-17T22:58:07+00:00",
+      "age": 11.878681896388889,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Arkansas Supreme Court suspends chief justice amid fallout from bar exam scandal",
+          "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-suspends-chief-justice-amid-fallout-from-bar-exam-scandal",
+          "date": "2026-12-17T22:58:07+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.67,
+      "expanded": "The Arkansas Supreme Court suspended its chief justice on Thursday following a scandal in which dozens of bar exam papers were tampered with.",
+      "why": "The suspension reflects serious concerns about the integrity of the state’s legal examination process.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high",
+      "summary": "The Japanese yen has been in decline for months due to ongoing domestic economic pressures and external factors, chief among them, the war in Iran and its ensuing energy crisis.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n",
+      "date": "2026-12-18T05:32:25+00:00",
+      "age": 5.307015229722222,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high",
+          "url": "https://www.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-bid-to-stabilise-inflation-marking-n",
+          "date": "2026-12-18T05:32:25+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.85
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Cyberattack on Polish oil giant Orlen disrupts operations in three European countries",
+      "summary": "Polish oil giant Orlen was hit by a major cyberattack on Thursday, disrupting operations in Poland, Lithuania and the Czech Republic and forcing the company to suspend gas trading on the Polish Power Exchange.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+      "date": "2026-12-18T07:20:14+00:00",
+      "age": 3.510070785277778,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Cyberattack on Polish oil giant Orlen disrupts operations in three European countries",
+          "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+          "date": "2026-12-18T07:20:14+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.9,
+      "expanded": "Polish oil company Orlen was hit by a major cyberattack on Thursday, disrupting its operations in Poland, Lithuania and the Czech Republic. The attack forced Orlen to suspend gas trading on the Polish Power Exchange.",
+      "why": "The disruption affected gas trading and operations across three European countries, potentially impacting energy markets and supply chains.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Victorian Labor Party announces new leader after disastrous election result",
+      "summary": "Until the November election, Gabrielle Williams was Victoria's deputy premier. Now she has the task of rebuilding Victoria's Labor Party.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548",
+      "date": "2026-12-18T01:40:13+00:00",
+      "age": 9.17701522972222,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Victorian Labor Party announces new leader after disastrous election result",
+          "url": "https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548",
+          "date": "2026-12-18T01:40:13+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.75
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
+      "summary": "Former B.C. NDP premier David Eby is stepping down as MLA months after he called a snap election that led to the party being ousted from government.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485?cmp=rss",
+      "date": "2026-12-17T22:38:04+00:00",
+      "age": 12.212848563055555,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485?cmp=rss",
+          "date": "2026-12-17T22:38:04+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.66
+    },
+    {
+      "cat": "Environment & Climate",
+      "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+      "summary": "prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”… The post Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature appeared first on Carbon Brief .",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+      "date": "2026-12-17T17:56:27+00:00",
+      "age": 16.906459674166666,
+      "sources": [
+        {
+          "name": "Carbon Brief",
+          "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+          "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+          "date": "2026-12-17T17:56:27+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "What we know about Andy Burnham's 10-year plan",
+          "url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-17T07:10:05+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 4.03,
+      "expanded": "UK Prime Minister Andy Burnham has announced a new 10‑year plan that, according to briefings, will not abandon efforts to address national security concerns related to climate, energy and nature. The plan is set to be unveiled in further announcements today.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
-    "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
-    "Newsbook: URLError: <urlopen error timed out>"
-  ],
-  "afternoon_checked_at": "2026-12-17T20:31:35.175756+01:00"
+    "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
+  ]
 }
