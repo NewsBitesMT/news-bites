@@ -284,9 +284,31 @@
       "score": 3.87
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+      "date": "2026-12-20T15:29:28+00:00",
+      "age": 3.5642751083333333,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+          "date": "2026-12-20T15:29:28+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 8.9
+    }
+  ],
   "feed_warnings": [
     "ScienceDaily: ParseError: junk after document element: line 440, column 46",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-20T20:03:19.390376+01:00"
 }
