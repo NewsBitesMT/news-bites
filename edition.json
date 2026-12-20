@@ -1,135 +1,69 @@
 {
-  "edition_date": "2026-12-19",
-  "generated_at": "2026-12-19T11:22:19.493041+01:00",
+  "edition_date": "2026-12-20",
+  "generated_at": "2026-12-20T11:28:15.483104+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Crime, War & Justice",
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-17T14:54:00+00:00",
-      "age": 43.472081404722225,
+      "cat": "Science & Technology",
+      "title": "Cyberattack hits Australia’s Home Affairs Department",
+      "summary": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+      "date": "2026-12-20T09:04:55+00:00",
+      "age": 1.3890230888888888,
       "sources": [
         {
+          "name": "Al Jazeera English",
+          "title": "Cyberattack hits Australia’s Home Affairs Department",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+          "date": "2026-12-20T09:04:55+00:00"
+        },
+        {
           "name": "Deutsche Welle",
-          "title": "ECB raises interest rates again amid Iran war energy inflation",
-          "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-17T14:54:00+00:00"
+          "title": "Australia's Home Affairs Department hit in latest cyberattack",
+          "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-20T07:13:00+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-20T05:26:43+00:00"
+        },
+        {
+          "name": "Al Jazeera English",
+          "title": "Australia’s Department of Home Affairs hit by cyberattack",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+          "date": "2026-12-20T03:55:02+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "malta_relevant": false,
-      "score": 13.0,
-      "expanded": "The European Central Bank increased its benchmark interest rate for the eurozone for the third time in 2026, citing an energy shock that began in March due to the conflict between Iran and the United States.",
-      "why": "Higher rates may affect borrowing costs and inflation in the eurozone.",
+      "score": 7.96,
+      "expanded": "Australia’s Home Affairs Department reported a cyber incident that affected a limited number of non‑core online services. The incident is part of a recent wave of cyber‑attacks that have also disrupted banking and breached confidential data in the country.",
+      "why": "It shows the growing threat to Australian government services and the broader impact of the country’s cyber‑attack wave.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Politics & Government",
-      "title": "French government passes 2027 budget after surviving all no-confidence votes",
-      "summary": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-      "date": "2026-12-18T20:50:07+00:00",
-      "age": 13.536803626944444,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "French government passes 2027 budget after surviving all no-confidence votes",
-          "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
-          "date": "2026-12-18T20:50:07+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 8.62
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T15:34:08+00:00",
-      "age": 42.80319251583334,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-17T15:34:08+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.0
-    },
-    {
-      "cat": "Business & Marketing",
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T13:43:08+00:00",
-      "age": 44.65319251583334,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-          "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-17T13:43:08+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.0
-    },
-    {
       "cat": "Crime, War & Justice",
-      "title": "Arkansas Supreme Court chief justice challenges suspension over bar exam scandal",
-      "summary": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade tampering scandal that elevated bar exam scores of dozens of aspiring attorneys.",
+      "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+      "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions.",
       "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal",
-      "date": "2026-12-18T22:43:46+00:00",
-      "age": 11.642636960277777,
+      "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+      "date": "2026-12-19T22:46:45+00:00",
+      "age": 11.691800866666666,
       "sources": [
         {
           "name": "PBS NewsHour",
-          "title": "Arkansas Supreme Court chief justice challenges suspension over bar exam scandal",
-          "url": "https://www.pbs.org/newshour/politics/arkansas-supreme-court-chief-justice-challenges-suspension-over-bar-exam-scandal",
-          "date": "2026-12-18T22:43:46+00:00"
+          "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
+          "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+          "date": "2026-12-19T22:46:45+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.68,
-      "expanded": "The Arkansas Supreme Court’s chief justice has filed a challenge to her suspension after a scandal involving the tampering of bar exam grades, which boosted the scores of dozens of prospective attorneys.",
-      "why": "The case raises concerns about the integrity of the state’s judicial and legal licensing processes.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Canada Supreme Court rules random traffic stops 'racial profiling'",
-      "summary": "The Supreme Court said that random traffic stops in Quebec impose \"significant harms\" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-18T20:39:00+00:00",
-      "age": 13.722081404722221,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Canada Supreme Court rules random traffic stops 'racial profiling'",
-          "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-18T20:39:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.62
+      "score": 6.68
     },
     {
       "cat": "Major World Events",
@@ -138,7 +72,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
       "date": "2026-12-18T11:17:06+00:00",
-      "age": 23.087081404722223,
+      "age": 47.18596753333333,
       "sources": [
         {
           "name": "The Guardian",
@@ -149,73 +83,159 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.36,
-      "expanded": "A large storm system moved across the eastern United States on Monday and Tuesday, producing record rainfall, strong winds, and tornado activity. Florida received 10 severe thunderstorm warnings and 11 tornado warnings, mainly in central and northern regions, with an EF0 tornado touching down in Port Orange and causing minor damage. Flood warnings were issued along several rivers, especially north of Tampa.",
-      "why": "The extreme weather posed significant flooding and structural risks to communities in Florida, potentially disrupting infrastructure and daily life.",
+      "score": 6.0,
+      "expanded": "A large storm system moved across the eastern United States on Monday and Tuesday, producing record rainfall, strong winds, and tornado activity. Florida received 10 severe thunderstorm warnings and 11 tornado warnings, mainly in central and northern regions, with an EF0 tornado touching down in Port Orange and causing minor damage. Heavy rain triggered flood warnings along several rivers, especially north of Tampa.",
+      "why": "The severe weather posed significant risks to life and property, prompting widespread warnings and potential flooding.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Crime, War & Justice",
-      "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
-      "summary": "es to protect and restore peatlands in their South Sumatra concessions — a landmark ruling that holds them strictly liable for environmental damage caused by fires and recognizes their contribution to losses from smoke haze in surrounding areas.",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
-      "date": "2026-12-18T04:03:28+00:00",
-      "age": 30.314303626944444,
+      "cat": "Major World Events",
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "date": "2026-12-20T03:32:09+00:00",
+      "age": 6.9351342,
       "sources": [
         {
-          "name": "Mongabay",
-          "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
-          "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
-          "date": "2026-12-18T04:03:28+00:00"
+          "name": "Al Jazeera English",
+          "title": "5.7 magnitude earthquake hits eastern Turkiye",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+          "date": "2026-12-20T03:32:09+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.16
+      "score": 5.81
     },
     {
       "cat": "Major World Events",
-      "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-      "summary": "The Japanese prime minister advised those that \"experienced strong shaking\" to remain vigilant, warning that \"further earthquakes of a similar magnitude may occur.\"",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-      "date": "2026-12-18T14:50:55+00:00",
-      "age": 19.523470293611112,
+      "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+      "summary": "A second Google engineer has resigned because of concerns about artificial intelligence safety.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss",
+      "date": "2026-12-19T17:04:40+00:00",
+      "age": 17.393189755555554,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-          "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-          "date": "2026-12-18T14:50:55+00:00"
+          "name": "CBC News",
+          "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
+          "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss",
+          "date": "2026-12-19T17:04:40+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.46
+      "score": 5.52
     },
     {
-      "cat": "Major World Events",
-      "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
-      "summary": "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
-      "date": "2026-12-18T23:50:58+00:00",
-      "age": 10.522636960277778,
+      "cat": "Environment & Climate",
+      "title": "It takes a village to prepare for climate disasters, advocates say, as interest in prepping grows",
+      "summary": "Climate change is expected to supercharge storms, flooding, wildfires and extreme heat across the country, and communities and people have been preparing.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/radio/whatonearth/climate-disasters-prepping-resilience-9.7468129?cmp=rss",
+      "date": "2026-12-20T09:00:00+00:00",
+      "age": 1.4709675333333332,
       "sources": [
+        {
+          "name": "CBC News",
+          "title": "It takes a village to prepare for climate disasters, advocates say, as interest in prepping grows",
+          "url": "https://www.cbc.ca/radio/whatonearth/climate-disasters-prepping-resilience-9.7468129?cmp=rss",
+          "date": "2026-12-20T09:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.96,
+      "expanded": "Climate change is projected to intensify storms, flooding, wildfires and extreme heat nationwide, prompting communities and individuals to increase preparedness efforts.",
+      "why": "Growing climate risks demand coordinated local and personal readiness to protect lives and property.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+      "summary": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+      "date": "2026-12-20T09:52:08+00:00",
+      "age": 0.6020786444444444,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+          "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+          "date": "2026-12-20T09:52:08+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-20T09:24:29+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 4.48,
+      "expanded": "Israeli Prime Minister Gadi Eisenkot declared he would not surrender after violent anti‑government protests that erupted in Tel Aviv the night before. The demonstrations were sparked by calls from former Prime Minister Benjamin Netanyahu.",
+      "why": "The statement signals the government's resolve amid escalating civil unrest.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "summary": "rael blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "date": "2026-12-20T06:27:11+00:00",
+      "age": 4.017911977777778,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "date": "2026-12-20T06:27:11+00:00"
+        },
         {
           "name": "PBS NewsHour",
-          "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
-          "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
-          "date": "2026-12-18T23:50:58+00:00"
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+          "date": "2026-12-19T20:35:41+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 4.71,
-      "expanded": "The Democratic Republic of the Congo is experiencing its second‑largest Ebola outbreak, with over 13,000 confirmed cases and more than 6,500 deaths. The strain is rare and no approved vaccine exists.",
-      "why": "The outbreak threatens a densely populated area and strains public health resources.",
+      "score": 4.39
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "summary": "Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "date": "2026-12-20T03:07:36+00:00",
+      "age": 7.344300866666667,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+          "date": "2026-12-20T03:07:36+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-19T13:01:23+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 4.3,
+      "expanded": "Prince William announced that Sydney will host the 2027 Earthshot Prize, a prestigious environmental award he founded that grants funds to environmental projects. The announcement comes as William plans a visit to Australia, his first in over a decade.",
+      "why": "It marks a significant environmental engagement by the Prince of Wales and highlights Sydney’s role in global climate action.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
@@ -226,7 +246,7 @@
       "source": "Euronews",
       "url": "https://www.euronews.com/2026/12/18/fact-check-whats-real-and-whats-fake-in-viral-claims-circulating-after-spains-election",
       "date": "2026-12-18T17:35:35+00:00",
-      "age": 16.779025849166665,
+      "age": 40.87791197777778,
       "sources": [
         {
           "name": "Euronews",
@@ -237,13 +257,36 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.53
+      "score": 4.0,
+      "expanded": "Euronews Verify debunks false claims that circulated after Spain’s election, revealing AI‑generated videos, fabricated images and misleading social media posts.",
+      "why": "Misinformation can distort public perception of election outcomes.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
+      "summary": "In Kharkiv, less than 30 kilometres from the front line with Russia, the war has driven many people away from their homes.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+      "date": "2026-12-20T05:43:51+00:00",
+      "age": 4.7401342,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
+          "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
+          "date": "2026-12-20T05:43:51+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 3.87
     }
   ],
   "afternoon": [],
   "feed_warnings": [
     "ScienceDaily: ParseError: junk after document element: line 440, column 46",
-    "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
-    "Newsbook: URLError: <urlopen error timed out>"
+    "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
   ]
 }
