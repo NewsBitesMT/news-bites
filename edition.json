@@ -280,10 +280,60 @@
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Art, Artists & History of Art",
+      "title": "The best new law of 2026? France’s long-awaited heritage restitution legislation bien sûr",
+      "summary": "Nine years after a groundbreaking speech, President Macron has made good on his promise to ensure African heritage is returned from French institutions",
+      "source": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2026/12/21/the-best-new-law-of-2026-frances-long-awaited-heritage-restitution-legislation",
+      "date": "2026-12-21T13:08:40+00:00",
+      "age": 9.246439110277779,
+      "sources": [
+        {
+          "name": "The Art Newspaper",
+          "title": "The best new law of 2026? France’s long-awaited heritage restitution legislation bien sûr",
+          "url": "https://www.theartnewspaper.com/2026/12/21/the-best-new-law-of-2026-frances-long-awaited-heritage-restitution-legislation",
+          "date": "2026-12-21T13:08:40+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 9.74,
+      "expanded": "President Emmanuel Macron fulfilled a promise made nine years earlier by passing legislation that will return African heritage objects from French institutions to their countries of origin.",
+      "why": "It marks a significant step toward addressing historical injustices related to colonial-era art acquisitions.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Health & Wellness",
+      "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+      "summary": "ongo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until vaccines and treatments are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
+      "date": "2026-12-21T17:24:27+00:00",
+      "age": 4.983383554722223,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+          "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
+          "date": "2026-12-21T17:24:27+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 7.86,
+      "expanded": "Violence in eastern Congo is accelerating the fastest‑growing Ebola outbreak on record, and WHO chief Tedros Adhanom Ghebreyesus warned it could continue until vaccines and treatments become available, urging truces.",
+      "why": "The conflict hampers outbreak control, prolonging disease spread and delaying vaccine deployment.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "Al Jazeera English: HTTPError: HTTP Error 403: Forbidden",
     "ScienceDaily: ParseError: junk after document element: line 440, column 46",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-21T23:23:27.180785+01:00"
 }
