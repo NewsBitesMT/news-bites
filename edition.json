@@ -1,47 +1,109 @@
 {
-  "edition_date": "2026-12-20",
-  "generated_at": "2026-12-20T11:28:15.483104+01:00",
+  "edition_date": "2026-12-21",
+  "generated_at": "2026-12-21T13:24:23.164780+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Science & Technology",
-      "title": "Cyberattack hits Australia’s Home Affairs Department",
-      "summary": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-      "date": "2026-12-20T09:04:55+00:00",
-      "age": 1.3890230888888888,
+      "cat": "Crime, War & Justice",
+      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+      "summary": "ies ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "date": "2026-12-21T02:00:16+00:00",
+      "age": 10.401990219444444,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "Cyberattack hits Australia’s Home Affairs Department",
-          "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-          "date": "2026-12-20T09:04:55+00:00"
+          "name": "The Guardian",
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "date": "2026-12-21T02:00:16+00:00"
         },
         {
-          "name": "Deutsche Welle",
-          "title": "Australia's Home Affairs Department hit in latest cyberattack",
-          "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-20T07:13:00+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-          "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-20T05:26:43+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "Australia’s Department of Home Affairs hit by cyberattack",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-          "date": "2026-12-20T03:55:02+00:00"
+          "name": "NPR",
+          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "date": "2026-12-20T13:41:34+00:00"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 7.96,
-      "expanded": "Australia’s Home Affairs Department reported a cyber incident that affected a limited number of non‑core online services. The incident is part of a recent wave of cyber‑attacks that have also disrupted banking and breached confidential data in the country.",
-      "why": "It shows the growing threat to Australian government services and the broader impact of the country’s cyber‑attack wave.",
+      "score": 7.21,
+      "expanded": "Hezbollah’s chief declared the group’s protest against Lebanese authorities would have ‘no limits’ and accused the government of being under American tutelage. About 200,000 supporters gathered in central Beirut, and the army said shots fired at the demonstrators killed one person.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Second teen charged with murder of Toronto musician during home invasion: police",
+      "summary": "A 16-year-old boy has been arrested in connection with the death of a 39-year-old musician, who was killed during a midtown Toronto home invasion last month, police say.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss",
+      "date": "2026-12-20T17:41:30+00:00",
+      "age": 18.71476799722222,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Second teen charged with murder of Toronto musician during home invasion: police",
+          "url": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss",
+          "date": "2026-12-20T17:41:30+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.48,
+      "expanded": "A 16‑year‑old boy was arrested for the murder of a 39‑year‑old Toronto musician who was killed during a home invasion in midtown Toronto last month, according to police.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "date": "2026-12-20T14:12:40+00:00",
+      "age": 22.195323552777776,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "date": "2026-12-20T14:12:40+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.38
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
+      "summary": "ousted Netanyahu – Israel’s longest serving premier – indirectly accused his predecessor of inciting violence and chaos to achieve political gains, while other ministers in his cabinet openly slammed Netanyahu over organising the violent riots.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
+      "date": "2026-12-21T04:37:49+00:00",
+      "age": 7.776156886111111,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
+          "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
+          "date": "2026-12-21T04:37:49+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Israel's prime minister condemns anti-government protest that turned violent",
+          "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+          "date": "2026-12-20T17:16:27+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 6.28,
+      "expanded": "Israel’s new Prime Minister, who succeeded Benjamin Netanyahu, denounced anti‑government demonstrations that escalated into violence. He suggested that Netanyahu’s supporters had incited the unrest, while other cabinet ministers also criticized Netanyahu for organizing the riots.",
+      "why": "The remarks highlight a sharp political divide and raise concerns about the stability of Israel’s new government amid ongoing protests.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
@@ -52,7 +114,7 @@
       "source": "PBS NewsHour",
       "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
       "date": "2026-12-19T22:46:45+00:00",
-      "age": 11.691800866666666,
+      "age": 37.627267997222226,
       "sources": [
         {
           "name": "PBS NewsHour",
@@ -63,46 +125,22 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.68
+      "score": 6.0
     },
     {
-      "cat": "Major World Events",
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "summary": "rn US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "date": "2026-12-18T11:17:06+00:00",
-      "age": 47.18596753333333,
+      "cat": "Politics & Government",
+      "title": "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
+      "summary": "Victoria's new parliament sat for the first time today as the Coalition pushed ahead with plans to introduce law and order-focused bills ahead of Christmas.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
+      "date": "2026-12-21T05:34:43+00:00",
+      "age": 6.827823552777778,
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-          "date": "2026-12-18T11:17:06+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.0,
-      "expanded": "A large storm system moved across the eastern United States on Monday and Tuesday, producing record rainfall, strong winds, and tornado activity. Florida received 10 severe thunderstorm warnings and 11 tornado warnings, mainly in central and northern regions, with an EF0 tornado touching down in Port Orange and causing minor damage. Heavy rain triggered flood warnings along several rivers, especially north of Tampa.",
-      "why": "The severe weather posed significant risks to life and property, prompting widespread warnings and potential flooding.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "5.7 magnitude earthquake hits eastern Turkiye",
-      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-      "date": "2026-12-20T03:32:09+00:00",
-      "age": 6.9351342,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "5.7 magnitude earthquake hits eastern Turkiye",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-          "date": "2026-12-20T03:32:09+00:00"
+          "name": "ABC News Australia",
+          "title": "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
+          "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
+          "date": "2026-12-21T05:34:43+00:00"
         }
       ],
       "source_count": 1,
@@ -110,205 +148,142 @@
       "score": 5.81
     },
     {
-      "cat": "Major World Events",
-      "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
-      "summary": "A second Google engineer has resigned because of concerns about artificial intelligence safety.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss",
-      "date": "2026-12-19T17:04:40+00:00",
-      "age": 17.393189755555554,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
-          "url": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss",
-          "date": "2026-12-19T17:04:40+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.52
-    },
-    {
-      "cat": "Environment & Climate",
-      "title": "It takes a village to prepare for climate disasters, advocates say, as interest in prepping grows",
-      "summary": "Climate change is expected to supercharge storms, flooding, wildfires and extreme heat across the country, and communities and people have been preparing.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/radio/whatonearth/climate-disasters-prepping-resilience-9.7468129?cmp=rss",
-      "date": "2026-12-20T09:00:00+00:00",
-      "age": 1.4709675333333332,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "It takes a village to prepare for climate disasters, advocates say, as interest in prepping grows",
-          "url": "https://www.cbc.ca/radio/whatonearth/climate-disasters-prepping-resilience-9.7468129?cmp=rss",
-          "date": "2026-12-20T09:00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.96,
-      "expanded": "Climate change is projected to intensify storms, flooding, wildfires and extreme heat nationwide, prompting communities and individuals to increase preparedness efforts.",
-      "why": "Growing climate risks demand coordinated local and personal readiness to protect lives and property.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
       "cat": "Politics & Government",
-      "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-      "summary": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
-      "date": "2026-12-20T09:52:08+00:00",
-      "age": 0.6020786444444444,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Israel PM vows no 'surrender' after violent anti-government protests",
-          "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
-          "date": "2026-12-20T09:52:08+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-20T09:24:29+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 4.48,
-      "expanded": "Israeli Prime Minister Gadi Eisenkot declared he would not surrender after violent anti‑government protests that erupted in Tel Aviv the night before. The demonstrations were sparked by calls from former Prime Minister Benjamin Netanyahu.",
-      "why": "The statement signals the government's resolve amid escalating civil unrest.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-      "summary": "rael blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-      "date": "2026-12-20T06:27:11+00:00",
-      "age": 4.017911977777778,
-      "sources": [
-        {
-          "name": "NPR",
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-          "date": "2026-12-20T06:27:11+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
-          "date": "2026-12-19T20:35:41+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 4.39
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-      "summary": "Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize.",
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "summary": "ally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament.",
       "source": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-      "date": "2026-12-20T03:07:36+00:00",
-      "age": 7.344300866666667,
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "date": "2026-12-21T04:07:50+00:00",
+      "age": 8.275879108333333,
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-          "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-          "date": "2026-12-20T03:07:36+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-          "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-19T13:01:23+00:00"
+          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+          "date": "2026-12-21T04:07:50+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "malta_relevant": false,
-      "score": 4.3,
-      "expanded": "Prince William announced that Sydney will host the 2027 Earthshot Prize, a prestigious environmental award he founded that grants funds to environmental projects. The announcement comes as William plans a visit to Australia, his first in over a decade.",
-      "why": "It marks a significant environmental engagement by the Prince of Wales and highlights Sydney’s role in global climate action.",
+      "score": 5.77,
+      "expanded": "Thousands of protesters gathered in Melbourne’s CBD on the first day of the new parliament to oppose Premier Jess Wilson’s pledge to repeal Victoria’s First Nations treaty. The demonstrators marched along Spring Street, holding signs and Aboriginal flags, while Wilson was present at the opening ceremony.",
+      "why": "",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Politics & Government",
-      "title": "Fact check: What's real and what's fake in viral claims circulating after Spain's election?",
-      "summary": "Euronews Verify debunks viral false claims spread in the aftermath of Spain's election, exposing AI-generated videos, fabricated images and misleading social media posts.",
+      "cat": "Science & Technology",
+      "title": "Eurostar suffers cyberattack affecting customer data",
+      "summary": "Incident comes as people will be using Eurostar services to travel home from Christmas.",
+      "source": "Politico Europe",
+      "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "date": "2026-12-21T11:22:02+00:00",
+      "age": 1.0392124416666666,
+      "sources": [
+        {
+          "name": "Politico Europe",
+          "title": "Eurostar suffers cyberattack affecting customer data",
+          "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+          "date": "2026-12-21T11:22:02+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.97
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
+      "summary": "Personal data, including names and postcodes, was stolen in the attack, while around 27,000 people also had their addresses and bank account numbers exposed.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/18/fact-check-whats-real-and-whats-fake-in-viral-claims-circulating-after-spains-election",
-      "date": "2026-12-18T17:35:35+00:00",
-      "age": 40.87791197777778,
+      "url": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
+      "date": "2026-12-21T08:25:17+00:00",
+      "age": 3.985045775,
       "sources": [
         {
           "name": "Euronews",
-          "title": "Fact check: What's real and what's fake in viral claims circulating after Spain's election?",
-          "url": "https://www.euronews.com/2026/12/18/fact-check-whats-real-and-whats-fake-in-viral-claims-circulating-after-spains-election",
-          "date": "2026-12-18T17:35:35+00:00"
+          "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
+          "url": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
+          "date": "2026-12-21T08:25:17+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.89,
+      "expanded": "A cyberattack on Belgium’s tax authority compromised personal data of about 600,000 individuals, including names and postcodes. Roughly 27,000 victims also had their addresses and bank account numbers exposed.",
+      "why": "The breach threatens privacy and could enable financial fraud for hundreds of thousands of citizens.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Corruption watchdog investigates Sydney council over alleged fraud",
+      "summary": "The public inquiry set for February next year will look at whether some council employees partially or dishonestly exercised their official functions in awarding council contracts.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314",
+      "date": "2026-12-21T04:50:00+00:00",
+      "age": 7.573101330555556,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Corruption watchdog investigates Sydney council over alleged fraud",
+          "url": "https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314",
+          "date": "2026-12-21T04:50:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.79
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Australia's Home Affairs Department hit in latest cyberattack",
+      "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-20T07:13:00+00:00",
+      "age": 29.18976799722222,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Australia's Home Affairs Department hit in latest cyberattack",
+          "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-20T07:13:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.19
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Organized crime: Next-gen technology from Italian research cuts EU authorities' investigation times by up to 50%",
+      "summary": "Authorities, law enforcement agencies and investigative journalists across Europe have described it as a watershed moment: the adoption of Transcrime's investigative platform.",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-crime-gen-technology-italian-eu.html",
+      "date": "2026-12-21T12:20:04+00:00",
+      "age": 0.07199021944444443,
+      "sources": [
+        {
+          "name": "Phys.org",
+          "title": "Organized crime: Next-gen technology from Italian research cuts EU authorities' investigation times by up to 50%",
+          "url": "https://phys.org/news/2026-12-crime-gen-technology-italian-eu.html",
+          "date": "2026-12-21T12:20:04+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
       "score": 4.0,
-      "expanded": "Euronews Verify debunks false claims that circulated after Spain’s election, revealing AI‑generated videos, fabricated images and misleading social media posts.",
-      "why": "Misinformation can distort public perception of election outcomes.",
+      "expanded": "Transcrime’s investigative platform, created by the research center Transcrime and its spinoff Crime&tech from Università Cattolica del Sacro Cuore in Milan, is a product of the DATACROS III project. European authorities, law‑enforcement agencies and investigative journalists say the tool can cut investigation times by up to 50%.",
+      "why": "If the platform works as claimed, it could significantly speed up European investigations into organized crime.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
-      "summary": "In Kharkiv, less than 30 kilometres from the front line with Russia, the war has driven many people away from their homes.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
-      "date": "2026-12-20T05:43:51+00:00",
-      "age": 4.7401342,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
-          "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
-          "date": "2026-12-20T05:43:51+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 3.87
     }
   ],
-  "afternoon": [
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-      "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-      "date": "2026-12-20T15:29:28+00:00",
-      "age": 3.5642751083333333,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-          "date": "2026-12-20T15:29:28+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 8.9
-    }
-  ],
+  "afternoon": [],
   "feed_warnings": [
+    "Al Jazeera English: HTTPError: HTTP Error 403: Forbidden",
     "ScienceDaily: ParseError: junk after document element: line 440, column 46",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-20T20:03:19.390376+01:00"
+  ]
 }
