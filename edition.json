@@ -266,9 +266,47 @@
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Politics & Government",
+      "title": "Franco Mercieca Appointed Tourism Minister As Jo Etienne Abela Resigns",
+      "summary": "Franco Mercieca will take over as Malta’s Tourism Minister after Prime Minister Robert Abela accepted Jo Etienne Abela’s resignation from Cabinet.",
+      "source": "Lovin Malta",
+      "url": "https://lovinmalta.com/news/franco-mercieca-appointed-tourism-minister-as-jo-etienne-abela-resigns/",
+      "date": "2026-12-22T14:17:41+00:00",
+      "age": 6.388215580000001,
+      "sources": [
+        {
+          "name": "Lovin Malta",
+          "title": "Franco Mercieca Appointed Tourism Minister As Jo Etienne Abela Resigns",
+          "url": "https://lovinmalta.com/news/franco-mercieca-appointed-tourism-minister-as-jo-etienne-abela-resigns/",
+          "date": "2026-12-22T14:17:41+00:00"
+        },
+        {
+          "name": "Newsbook",
+          "title": "Franco Mercieca made tourism minister as Jo Etienne Abela resigns",
+          "url": "https://newsbook.com.mt/en/franco-mercieca-made-tourism-minister-as-jo-etienne-abela-resigns/",
+          "date": "2026-12-22T14:14:27+00:00"
+        },
+        {
+          "name": "Lovin Malta",
+          "title": "Tourism Minister Jo Etienne Abela Submits Resignation",
+          "url": "https://lovinmalta.com/news/local/tourism-minister-jo-etienne-abela-submits-resignation/",
+          "date": "2026-12-22T14:09:52+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": true,
+      "score": 8.82,
+      "expanded": "Franco Mercieca, a Gozitan surgeon, has been appointed Malta’s Tourism Minister after Jo Etienne Abela resigned from the cabinet. The Prime Minister accepted Abela’s resignation and confirmed Mercieca’s new role in an official statement.",
+      "why": "The change reflects a cabinet reshuffle and may influence Malta’s tourism policy and leadership.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "France 24: HTTPError: HTTP Error 403: Forbidden",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2026-12-22T21:40:58.576070+01:00"
 }
