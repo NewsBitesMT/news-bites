@@ -1,286 +1,34 @@
 {
-  "edition_date": "2026-12-21",
-  "generated_at": "2026-12-21T13:24:23.164780+01:00",
+  "edition_date": "2026-12-22",
+  "generated_at": "2026-12-22T13:11:25.482953+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Crime, War & Justice",
-      "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-      "summary": "ies ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-      "date": "2026-12-21T02:00:16+00:00",
-      "age": 10.401990219444444,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-          "date": "2026-12-21T02:00:16+00:00"
-        },
-        {
-          "name": "NPR",
-          "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-          "date": "2026-12-20T13:41:34+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 7.21,
-      "expanded": "Hezbollah’s chief declared the group’s protest against Lebanese authorities would have ‘no limits’ and accused the government of being under American tutelage. About 200,000 supporters gathered in central Beirut, and the army said shots fired at the demonstrators killed one person.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Second teen charged with murder of Toronto musician during home invasion: police",
-      "summary": "A 16-year-old boy has been arrested in connection with the death of a 39-year-old musician, who was killed during a midtown Toronto home invasion last month, police say.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss",
-      "date": "2026-12-20T17:41:30+00:00",
-      "age": 18.71476799722222,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "Second teen charged with murder of Toronto musician during home invasion: police",
-          "url": "https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss",
-          "date": "2026-12-20T17:41:30+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.48,
-      "expanded": "A 16‑year‑old boy was arrested for the murder of a 39‑year‑old Toronto musician who was killed during a home invasion in midtown Toronto last month, according to police.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-      "date": "2026-12-20T14:12:40+00:00",
-      "age": 22.195323552777776,
-      "sources": [
-        {
-          "name": "NPR",
-          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-          "date": "2026-12-20T14:12:40+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.38
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
-      "summary": "ousted Netanyahu – Israel’s longest serving premier – indirectly accused his predecessor of inciting violence and chaos to achieve political gains, while other ministers in his cabinet openly slammed Netanyahu over organising the violent riots.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
-      "date": "2026-12-21T04:37:49+00:00",
-      "age": 7.776156886111111,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
-          "url": "https://www.euronews.com/2026/12/21/israels-newly-appointed-prime-minister-eisenkot-condemns-anti-government-demonstrations-th",
-          "date": "2026-12-21T04:37:49+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Israel's prime minister condemns anti-government protest that turned violent",
-          "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
-          "date": "2026-12-20T17:16:27+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.28,
-      "expanded": "Israel’s new Prime Minister, who succeeded Benjamin Netanyahu, denounced anti‑government demonstrations that escalated into violence. He suggested that Netanyahu’s supporters had incited the unrest, while other cabinet ministers also criticized Netanyahu for organizing the riots.",
-      "why": "The remarks highlight a sharp political divide and raise concerns about the stability of Israel’s new government amid ongoing protests.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-      "summary": "House Bill 68 bars doctors from prescribing hormone therapy or puberty-blocking drugs to patients under 18 for the purpose of gender transitions.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
-      "date": "2026-12-19T22:46:45+00:00",
-      "age": 37.627267997222226,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "Ohio Supreme Court upholds state ban on hormone therapy, puberty blockers for trans youth",
-          "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
-          "date": "2026-12-19T22:46:45+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.0
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
-      "summary": "Victoria's new parliament sat for the first time today as the Coalition pushed ahead with plans to introduce law and order-focused bills ahead of Christmas.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
-      "date": "2026-12-21T05:34:43+00:00",
-      "age": 6.827823552777778,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
-          "url": "https://www.abc.net.au/news/2026-12-21/victoria-treaty-rally-jess-wilson-parliament/107523656",
-          "date": "2026-12-21T05:34:43+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.81
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-      "summary": "ally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In their thousands, protesters descended on Victoria’s parliament.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-      "date": "2026-12-21T04:07:50+00:00",
-      "age": 8.275879108333333,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-          "date": "2026-12-21T04:07:50+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.77,
-      "expanded": "Thousands of protesters gathered in Melbourne’s CBD on the first day of the new parliament to oppose Premier Jess Wilson’s pledge to repeal Victoria’s First Nations treaty. The demonstrators marched along Spring Street, holding signs and Aboriginal flags, while Wilson was present at the opening ceremony.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Eurostar suffers cyberattack affecting customer data",
-      "summary": "Incident comes as people will be using Eurostar services to travel home from Christmas.",
-      "source": "Politico Europe",
-      "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "date": "2026-12-21T11:22:02+00:00",
-      "age": 1.0392124416666666,
-      "sources": [
-        {
-          "name": "Politico Europe",
-          "title": "Eurostar suffers cyberattack affecting customer data",
-          "url": "https://www.politico.eu/article/eurostar-suffers-cyberattack-affecting-customer-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "date": "2026-12-21T11:22:02+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.97
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
-      "summary": "Personal data, including names and postcodes, was stolen in the attack, while around 27,000 people also had their addresses and bank account numbers exposed.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
-      "date": "2026-12-21T08:25:17+00:00",
-      "age": 3.985045775,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
-          "url": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
-          "date": "2026-12-21T08:25:17+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.89,
-      "expanded": "A cyberattack on Belgium’s tax authority compromised personal data of about 600,000 individuals, including names and postcodes. Roughly 27,000 victims also had their addresses and bank account numbers exposed.",
-      "why": "The breach threatens privacy and could enable financial fraud for hundreds of thousands of citizens.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
       "cat": "Major World Events",
-      "title": "Corruption watchdog investigates Sydney council over alleged fraud",
-      "summary": "The public inquiry set for February next year will look at whether some council employees partially or dishonestly exercised their official functions in awarding council contracts.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314",
-      "date": "2026-12-21T04:50:00+00:00",
-      "age": 7.573101330555556,
+      "title": "UK borrows less than expected in November as debt interest rates fall",
+      "summary": "n £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+      "date": "2026-12-22T11:53:39+00:00",
+      "age": 0.29624526833333337,
       "sources": [
         {
-          "name": "ABC News Australia",
-          "title": "Corruption watchdog investigates Sydney council over alleged fraud",
-          "url": "https://www.abc.net.au/news/2026-12-21/nsw-icac-inquiry-alleged-fraud-at-canterbury-bankstown-council/107524314",
-          "date": "2026-12-21T04:50:00+00:00"
+          "name": "The Guardian",
+          "title": "UK borrows less than expected in November as debt interest rates fall",
+          "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+          "date": "2026-12-22T11:53:39+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "UK government borrows less than expected in November",
+          "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-22T10:32:49+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 4.79
+      "score": 9.49
     },
-    {
-      "cat": "Science & Technology",
-      "title": "Australia's Home Affairs Department hit in latest cyberattack",
-      "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-20T07:13:00+00:00",
-      "age": 29.18976799722222,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Australia's Home Affairs Department hit in latest cyberattack",
-          "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-20T07:13:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.19
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Organized crime: Next-gen technology from Italian research cuts EU authorities' investigation times by up to 50%",
-      "summary": "Authorities, law enforcement agencies and investigative journalists across Europe have described it as a watershed moment: the adoption of Transcrime's investigative platform.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-crime-gen-technology-italian-eu.html",
-      "date": "2026-12-21T12:20:04+00:00",
-      "age": 0.07199021944444443,
-      "sources": [
-        {
-          "name": "Phys.org",
-          "title": "Organized crime: Next-gen technology from Italian research cuts EU authorities' investigation times by up to 50%",
-          "url": "https://phys.org/news/2026-12-crime-gen-technology-italian-eu.html",
-          "date": "2026-12-21T12:20:04+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.0,
-      "expanded": "Transcrime’s investigative platform, created by the research center Transcrime and its spinoff Crime&tech from Università Cattolica del Sacro Cuore in Milan, is a product of the DATACROS III project. European authorities, law‑enforcement agencies and investigative journalists say the tool can cut investigation times by up to 50%.",
-      "why": "If the platform works as claimed, it could significantly speed up European investigations into organized crime.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    }
-  ],
-  "afternoon": [
     {
       "cat": "Art, Artists & History of Art",
       "title": "The best new law of 2026? France’s long-awaited heritage restitution legislation bien sûr",
@@ -288,7 +36,7 @@
       "source": "The Art Newspaper",
       "url": "https://www.theartnewspaper.com/2026/12/21/the-best-new-law-of-2026-frances-long-awaited-heritage-restitution-legislation",
       "date": "2026-12-21T13:08:40+00:00",
-      "age": 9.246439110277779,
+      "age": 23.045967490555554,
       "sources": [
         {
           "name": "The Art Newspaper",
@@ -299,41 +47,228 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 9.74,
-      "expanded": "President Emmanuel Macron fulfilled a promise made nine years earlier by passing legislation that will return African heritage objects from French institutions to their countries of origin.",
-      "why": "It marks a significant step toward addressing historical injustices related to colonial-era art acquisitions.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 9.36
     },
     {
-      "cat": "Health & Wellness",
-      "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
-      "summary": "ongo has fueled the fastest-growing Ebola outbreak on record and could keep it raging at least until vaccines and treatments are ready, the head of the World Health Organization has told The Associated Press as he pressed for a series of truces.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
-      "date": "2026-12-21T17:24:27+00:00",
-      "age": 4.983383554722223,
+      "cat": "Crime, War & Justice",
+      "title": "One Nation tells members of $16m war chest ahead of next federal election",
+      "summary": "Get our breaking news email , free app or daily news podcast One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations increasing from $2.1m to $11m in just 12 months, according to a leaked report.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+      "date": "2026-12-22T04:54:35+00:00",
+      "age": 7.280689712777778,
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "title": "Violence means Congo's Ebola outbreak could last at least until vaccine is ready, WHO chief says",
-          "url": "https://www.pbs.org/newshour/world/violence-means-congos-ebola-outbreak-could-last-at-least-until-vaccine-is-ready-who-chief-says",
-          "date": "2026-12-21T17:24:27+00:00"
+          "name": "The Guardian",
+          "title": "One Nation tells members of $16m war chest ahead of next federal election",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+          "date": "2026-12-22T04:54:35+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.86,
-      "expanded": "Violence in eastern Congo is accelerating the fastest‑growing Ebola outbreak on record, and WHO chief Tedros Adhanom Ghebreyesus warned it could continue until vaccines and treatments become available, urging truces.",
-      "why": "The conflict hampers outbreak control, prolonging disease spread and delaying vaccine deployment.",
+      "score": 7.8
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "date": "2026-12-20T14:12:40+00:00",
+      "age": 45.97930082388889,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "date": "2026-12-20T14:12:40+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.0
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Tough on crime and scrapping Treaty? Victoria is about to walk a familar path",
+      "summary": "servative government with a mandate to fix crime, and a Labor party reduced to rubble — the NT got there before Victoria, and the Country Liberal Party's past two years in power could offer a blueprint for Jess Wilson's new Coalition government.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846",
+      "date": "2026-12-21T20:49:55+00:00",
+      "age": 15.358467490555556,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Tough on crime and scrapping Treaty? Victoria is about to walk a familar path",
+          "url": "https://www.abc.net.au/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846",
+          "date": "2026-12-21T20:49:55+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.57,
+      "expanded": "Victoria’s new Coalition government, led by Jess Wilson, holds a majority and has a mandate to tackle crime. The Labor party has been weakened, and the state may look to the Country Liberal Party’s two‑year tenure in the Northern Territory as a model for its approach.",
+      "why": "It signals a potential shift toward tougher crime policies in Victoria, following a precedent set in the Northern Territory.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T02:55:57+00:00",
+      "age": 9.257911935000001,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "US passes bill to ban prediction market bets on death and war",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-22T02:55:57+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Congress passes bill to ban prediction market bets on deaths, assassinations and wars",
+          "url": "https://www.pbs.org/newshour/nation/congress-passes-bill-to-ban-prediction-market-bets-on-deaths-assassinations-and-wars",
+          "date": "2026-12-21T19:55:16+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.24,
+      "expanded": "The United States Congress approved legislation that prohibits betting on events involving death, assassination, or war through prediction markets. The bill follows increased scrutiny of such platforms after users reportedly profited from controversial wagers.",
+      "why": "It limits the scope of prediction markets, potentially affecting how these platforms operate and how related regulatory frameworks are applied.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Australian PM Albanese warns cyberattacks 'increasing in speed and sophistication'",
+      "summary": "Australian Prime Minister Anthony Albanese has warned that cyberattacks are increasing in speed, sophistication and persistence as a growing number of organisations face security breaches.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/22/australian-pm-albanese-warns-cyberattacks-increasing-in-speed-and-sophistication",
+      "date": "2026-12-22T09:01:20+00:00",
+      "age": 3.1681897127777776,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Australian PM Albanese warns cyberattacks 'increasing in speed and sophistication'",
+          "url": "https://www.euronews.com/video/2026/12/22/australian-pm-albanese-warns-cyberattacks-increasing-in-speed-and-sophistication",
+          "date": "2026-12-22T09:01:20+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.91,
+      "expanded": "Prime Minister Anthony Albanese cautioned that cyberattacks are becoming faster, more sophisticated and persistent, noting that over 50 major Australian businesses have been targeted in the last month.",
+      "why": "The rise in cyber threats poses significant risks to Australian businesses and national security.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Who is Azur, the hacking group claiming responsibility for Alberta's cyberattack?",
+      "summary": "The new group that claimed responsibility for a massive cyberattack on the government of Alberta is part of a recent influx of hacking groups that shows no sign of slowing, cybersecurity experts say.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/azur-group-behind-alberta-cyberattack-9.7471219?cmp=rss",
+      "date": "2026-12-22T09:00:00+00:00",
+      "age": 3.1904119349999998,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Who is Azur, the hacking group claiming responsibility for Alberta's cyberattack?",
+          "url": "https://www.cbc.ca/news/canada/azur-group-behind-alberta-cyberattack-9.7471219?cmp=rss",
+          "date": "2026-12-22T09:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.91,
+      "expanded": "A previously unknown hacking group named Azur claimed responsibility for a cyberattack on Alberta’s government that reportedly impacted about 350,000 residents. The group emerged this month and has no prior public record.",
+      "why": "The attack highlights the growing threat from new hacking groups targeting government infrastructure.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+      "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+      "date": "2026-12-22T04:15:33+00:00",
+      "age": 7.931245268333333,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+          "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+          "date": "2026-12-22T04:15:33+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.78
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "India bans foreigners from joining anti-government protests",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T07:46:08+00:00",
+      "age": 4.421523046111111,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "India bans foreigners from joining anti-government protests",
+          "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-22T07:46:08+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "India news: New orders bar foreigners from joining protests",
+          "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-22T07:08:00+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 4.38,
+      "expanded": "India has issued new immigration rules that forbid foreigners and OCI cardholders from taking part in anti‑government protests, strikes, or demonstrations. The directive follows a recent incident where Bollywood actor Imran Khan was ordered to leave the country after joining a protest.",
+      "why": "The ban limits foreign participation in political dissent, potentially affecting international observers and expatriate communities in India.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
+      "summary": "The remark suggests Pyongyang is not only unwilling to give up its nuclear weapons but also has no intention of halting the expansion of its arsenal.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
+      "date": "2026-12-22T08:28:36+00:00",
+      "age": 3.713745268333333,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
+          "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
+          "date": "2026-12-22T08:28:36+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 3.9,
+      "expanded": "North Korean leader Kim Jong‑un pledged to strengthen nuclear forces during a year‑end party meeting, implying the regime is not willing to abandon its weapons program and plans to expand its arsenal.",
+      "why": "It signals ongoing nuclear development, affecting regional security and diplomatic efforts.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
-    "Al Jazeera English: HTTPError: HTTP Error 403: Forbidden",
-    "ScienceDaily: ParseError: junk after document element: line 440, column 46",
+    "France 24: HTTPError: HTTP Error 403: Forbidden",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-21T23:23:27.180785+01:00"
+  ]
 }
