@@ -1,52 +1,28 @@
 {
-  "edition_date": "2026-12-24",
-  "generated_at": "2026-12-24T12:58:38.115799+01:00",
+  "edition_date": "2026-12-25",
+  "generated_at": "2026-12-25T12:50:24.636174+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
       "cat": "Crime, War & Justice",
-      "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-      "summary": "wo-week Christmas ceasefire Former defence secretary, Sir Ben Wallace , said he has been told he was scheduled to appear in a court in Moscow on Thursday, in what he described as a “desperate” tactic by Russia to try to intimidate its opponents.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-      "date": "2026-12-24T11:36:45+00:00",
-      "age": 0.36475439277777777,
+      "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+      "summary": "A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-25T10:03:00+00:00",
+      "age": 1.790176718888889,
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
-          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-          "date": "2026-12-24T11:36:45+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-          "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-          "date": "2026-12-24T11:03:44+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-          "date": "2026-12-24T10:10:38+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Christmas truce takes effect in war-weary Ukraine",
-          "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-          "date": "2026-12-24T09:53:20+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-          "date": "2026-12-24T05:45:04+00:00"
-        },
-        {
           "name": "Deutsche Welle",
-          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-23T13:17:00+00:00"
+          "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+          "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-25T10:03:00+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+          "date": "2026-12-24T19:54:09+00:00"
         },
         {
           "name": "PBS NewsHour",
@@ -55,19 +31,65 @@
           "date": "2026-12-23T23:50:00+00:00"
         }
       ],
-      "source_count": 5,
+      "source_count": 3,
       "malta_relevant": false,
-      "score": 8.49
+      "score": 9.95,
+      "expanded": "A 48‑hour Christmas ceasefire between Ukraine and Russia was largely in effect on Thursday, though both sides accused each other of violations. It is the first of three planned holiday truce periods. Earlier that week, Russia launched drone and ballistic missile strikes on Kyiv and other cities, killing at least 17 people.",
+      "why": "The ceasefire offers a brief pause in hostilities, but mutual accusations and prior attacks highlight ongoing tensions and the fragility of temporary truces.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "date": "2026-12-24T11:30:18+00:00",
-      "age": 0.47225439277777775,
+      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "summary": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+      "date": "2026-12-24T23:50:41+00:00",
+      "age": 11.995454496666666,
       "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+          "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+          "date": "2026-12-24T23:50:41+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 9.67,
+      "expanded": "Officials in Kyiv and Moscow report that a two‑day Christmas ceasefire is largely holding, though both sides accuse each other of violations. The situation was discussed by William Brangham with retired Rear Admiral Mark Montgomery, who has a 32‑year Navy career and former National Security Council staff experience.",
+      "why": "The fragile ceasefire reflects ongoing tensions and the potential for renewed hostilities in the Ukraine conflict.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+      "summary": "Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+      "date": "2026-12-24T18:55:23+00:00",
+      "age": 16.91712116333333,
+      "sources": [
+        {
+          "name": "ABC News Australia",
+          "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
+          "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
+          "date": "2026-12-24T18:55:23+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+          "date": "2026-12-24T16:45:08+00:00"
+        },
+        {
+          "name": "NPR",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "date": "2026-12-24T14:40:34+00:00"
+        },
         {
           "name": "NPR",
           "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
@@ -75,183 +97,165 @@
           "date": "2026-12-24T11:30:18+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "malta_relevant": false,
-      "score": 6.99,
-      "expanded": "Thousands of flights were delayed after a powerful winter storm hit the East Coast, while a temporary ceasefire began between Ukraine and Russia a day after Russia launched deadly attacks.",
-      "why": "The storm disrupted travel plans for many, and the ceasefire marks a brief pause in the ongoing conflict.",
+      "score": 9.53,
+      "expanded": "Ukraine and Russia each claim the other violated a two‑day Christmas ceasefire that began hours earlier. The pause is the first of three 48‑hour holiday breaks scheduled for New Year’s and Orthodox Christmas.",
+      "why": "The ceasefire is intended to reduce hostilities during the holidays; violations undermine trust and could lead to renewed fighting.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-      "summary": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-      "date": "2026-12-24T10:34:32+00:00",
-      "age": 1.401698837222222,
+      "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+      "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+      "date": "2026-12-24T09:46:00+00:00",
+      "age": 26.073510052222222,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
-          "date": "2026-12-24T10:34:32+00:00"
+          "name": "NPR",
+          "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+          "date": "2026-12-24T09:46:00+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.96
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
-      "summary": "The scheduled start time for a 48-hour Christmas ceasefire came and went in Ukraine after a day of deadly Russian bombing.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887?cmp=rss",
-      "date": "2026-12-23T23:49:56+00:00",
-      "age": 12.145032170555554,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
-          "url": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887?cmp=rss",
-          "date": "2026-12-23T23:49:56+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.66
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "France: 2027 presidential election dates changed",
-      "summary": "France has brought forward the second round of its 2027 presidential election to April 25, instead of May 2.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
-      "date": "2026-12-24T09:59:54+00:00",
-      "age": 1.9789210594444444,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "France: 2027 presidential election dates changed",
-          "url": "https://www.france24.com/en/video/20261224-france-2027-presidential-election-dates-changed",
-          "date": "2026-12-24T09:59:54+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "France's 2027 presidential election brought forward to avoid post-May Day vote",
-          "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote",
-          "date": "2026-12-23T16:23:33+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "France reschedules 2027 presidential election following May Day concerns",
-          "url": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
-          "date": "2026-12-23T15:46:57+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.45,
-      "expanded": "France has moved the second round of its 2027 presidential election from May 2 to April 25, with the first round on April 11. The change was made after concerns that the original schedule would clash with May Day demonstrations and could disrupt campaigning.",
-      "why": "The rescheduling aims to avoid conflicts with public demonstrations and ensure a smoother electoral process.",
+      "score": 9.28,
+      "expanded": "NPR’s Leila Fadel interviewed Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are celebrating Christmas while Russia’s full‑scale invasion continues.",
+      "why": "It shows how civilians maintain cultural traditions amid conflict.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Major World Events",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T03:03:02+00:00",
-      "age": 32.926698837222226,
+      "title": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+      "summary": "Families in Caraballeda, Venezuela mark Christmas amid rubble, honouring loved ones killed in June earthquakes that claimed at least 6,500 lives.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+      "date": "2026-12-25T09:03:19+00:00",
+      "age": 2.7848989411111114,
       "sources": [
         {
-          "name": "BBC News",
-          "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-23T03:03:02+00:00"
+          "name": "Euronews",
+          "title": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+          "url": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+          "date": "2026-12-25T09:03:19+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.09
+      "score": 5.92
     },
     {
-      "cat": "Art, Artists & History of Art",
-      "title": "Comment | Censorship of art criticising Ice reflected a troubling trend in the US in 2026",
-      "summary": "From university galleries to high school art projects, fears of political and financial repercussions are increasingly dictating what art can be shown in the US",
-      "source": "The Art Newspaper",
-      "url": "https://www.theartnewspaper.com/2026/12/22/leader-national-coalition-against-censorship-ice-art",
-      "date": "2026-12-22T18:47:34+00:00",
-      "age": 41.184476614999994,
+      "cat": "Major World Events",
+      "title": "A Christmas of grief for Venezuela families six months after earthquake",
+      "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+      "date": "2026-12-25T08:46:24+00:00",
+      "age": 3.0668433855555555,
       "sources": [
         {
-          "name": "The Art Newspaper",
-          "title": "Comment | Censorship of art criticising Ice reflected a troubling trend in the US in 2026",
-          "url": "https://www.theartnewspaper.com/2026/12/22/leader-national-coalition-against-censorship-ice-art",
-          "date": "2026-12-22T18:47:34+00:00"
+          "name": "Al Jazeera English",
+          "title": "A Christmas of grief for Venezuela families six months after earthquake",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+          "date": "2026-12-25T08:46:24+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.0
+      "score": 5.91
     },
     {
-      "cat": "Business & Marketing",
-      "title": "U.S. and China agree to extend their trade truce for 6 months",
-      "summary": "e world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "date": "2026-12-24T06:33:05+00:00",
-      "age": 5.425865503888889,
+      "cat": "Major World Events",
+      "title": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants",
+      "summary": "Swiss health authorities are dealing with a measles outbreak in the Basel region. Although no further infections have been confirmed so far, the risk of new cases remains. Infants are particularly vulnerable.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
+      "date": "2026-12-25T09:13:20+00:00",
+      "age": 2.6179544966666666,
       "sources": [
         {
-          "name": "NPR",
-          "title": "U.S. and China agree to extend their trade truce for 6 months",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-          "date": "2026-12-24T06:33:05+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "US and China agree to extend trade truce by six months",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24T04:50:47+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "US, China extend trade truce by six months amid AI chip tensions",
-          "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-24T03:37:00+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "US and China extend trade truce by six months, freezing tariffs until July",
-          "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-          "date": "2026-12-24T00:54:09+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "US and China agree to extend trade truce for another six months",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-          "date": "2026-12-23T22:48:12+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-          "url": "https://www.pbs.org/newshour/politics/trump-administration-says-the-u-s-and-china-have-agreed-to-extend-their-trade-truce-for-6-months",
-          "date": "2026-12-23T22:24:08+00:00"
+          "name": "Euronews",
+          "title": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants",
+          "url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
+          "date": "2026-12-25T09:13:20+00:00"
         }
       ],
-      "source_count": 6,
+      "source_count": 1,
       "malta_relevant": false,
-      "score": 3.85,
-      "expanded": "The United States and China have agreed to extend their trade truce for six months, maintaining lower tariff rates and easing export restrictions, including on rare earth elements used in electric vehicles, fighter jets, and missiles. President Trump has welcomed the extension, while Washington is also looking to tighten restrictions on advanced AI chips, a move that Beijing has criticized.",
-      "why": "The extension keeps key supply chains stable and delays further escalation of trade tensions, but the ongoing chip restrictions could affect global technology markets.",
+      "score": 4.93,
+      "expanded": "Swiss health authorities are managing a measles outbreak in the Basel region, quarantining 73 people, nine of whom are infants. No additional infections have been confirmed yet, but the risk of new cases remains.",
+      "why": "Infants are especially vulnerable to measles, making containment critical to prevent severe illness.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+      "summary": "At this point, it would be easier to list the companies and institutions that weren't hacked in 2026. Month by month, breach by breach, here's a look at the cyberattacks that affected Canadians this year.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss",
+      "date": "2026-12-25T09:00:00+00:00",
+      "age": 2.840176718888889,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+          "url": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss",
+          "date": "2026-12-25T09:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.92,
+      "expanded": "CBC News reports a month‑by‑month timeline of major cyberattacks that hit Canadian companies and institutions in 2026, noting which entities were not compromised.",
+      "why": "",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+      "summary": "France’s government decided on Wednesday to bring forward next year’s presidential election by a week, following complaints from candidates and concerns about potential unrest around May Day demonstrations.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+      "date": "2026-12-24T15:51:46+00:00",
+      "age": 19.97739894111111,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
+          "url": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
+          "date": "2026-12-24T15:51:46+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.45
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24T12:35:23+00:00",
+      "age": 23.250454496666666,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-24T12:35:23+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.35
     }
   ],
   "afternoon": [],
