@@ -1,131 +1,147 @@
 {
-  "edition_date": "2026-12-25",
-  "generated_at": "2026-12-25T12:50:24.636174+01:00",
+  "edition_date": "2026-12-26",
+  "generated_at": "2026-12-26T12:19:29.899758+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
       "cat": "Crime, War & Justice",
-      "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
-      "summary": "A Christmas ceasefire was still holding as of Thursday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-25T10:03:00+00:00",
-      "age": 1.790176718888889,
+      "title": "Kyiv, Moscow trade blame over ceasefire violations",
+      "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+      "date": "2026-12-25T11:33:43+00:00",
+      "age": 23.76302771472222,
       "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
-          "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-25T10:03:00+00:00"
-        },
         {
           "name": "France 24",
-          "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-          "date": "2026-12-24T19:54:09+00:00"
+          "title": "Kyiv, Moscow trade blame over ceasefire violations",
+          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "date": "2026-12-25T11:33:43+00:00"
         },
         {
-          "name": "PBS NewsHour",
-          "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
-          "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-          "date": "2026-12-23T23:50:00+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 9.95,
-      "expanded": "A 48‑hour Christmas ceasefire between Ukraine and Russia was largely in effect on Thursday, though both sides accused each other of violations. It is the first of three planned holiday truce periods. Earlier that week, Russia launched drone and ballistic missile strikes on Kyiv and other cities, killing at least 17 people.",
-      "why": "The ceasefire offers a brief pause in hostilities, but mutual accusations and prior attacks highlight ongoing tensions and the fragility of temporary truces.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-      "summary": "Officials in Kyiv and Moscow say a two-day Christmas ceasefire is largely holding.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
-      "date": "2026-12-24T23:50:41+00:00",
-      "age": 11.995454496666666,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
-          "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
-          "date": "2026-12-24T23:50:41+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 9.67,
-      "expanded": "Officials in Kyiv and Moscow report that a two‑day Christmas ceasefire is largely holding, though both sides accuse each other of violations. The situation was discussed by William Brangham with retired Rear Admiral Mark Montgomery, who has a 32‑year Navy career and former National Security Council staff experience.",
-      "why": "The fragile ceasefire reflects ongoing tensions and the potential for renewed hostilities in the Ukraine conflict.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-      "summary": "Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.",
-      "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-      "date": "2026-12-24T18:55:23+00:00",
-      "age": 16.91712116333333,
-      "sources": [
-        {
-          "name": "ABC News Australia",
-          "title": "Ukraine and Russia accuse each other of breaching holiday ceasefire",
-          "url": "https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120",
-          "date": "2026-12-24T18:55:23+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Russia and Ukraine accuse each other of violating 2-day Christmas ceasefire",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
-          "date": "2026-12-24T16:45:08+00:00"
+          "name": "Euronews",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+          "date": "2026-12-25T06:51:42+00:00"
         },
         {
           "name": "NPR",
-          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
           "date": "2026-12-24T14:40:34+00:00"
         },
         {
-          "name": "NPR",
-          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-          "date": "2026-12-24T11:30:18+00:00"
+          "name": "PBS NewsHour",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
+          "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
+          "date": "2026-12-25T18:53:46+00:00"
         }
       ],
-      "source_count": 3,
+      "source_count": 4,
       "malta_relevant": false,
-      "score": 9.53,
-      "expanded": "Ukraine and Russia each claim the other violated a two‑day Christmas ceasefire that began hours earlier. The pause is the first of three 48‑hour holiday breaks scheduled for New Year’s and Orthodox Christmas.",
-      "why": "The ceasefire is intended to reduce hostilities during the holidays; violations undermine trust and could lead to renewed fighting.",
+      "score": 9.34,
+      "expanded": "A 48‑hour ceasefire brokered by the US for the Christmas period was largely observed between Kyiv and Moscow, but both sides accused each other of violations along the front line. The truce is the first of three planned around the holidays, with further 48‑hour ceasefires scheduled for New Year’s and Orthodox Christmas.",
+      "why": "The ceasefire’s fragile compliance reflects ongoing stalemate in negotiations to end the war.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-      "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-      "date": "2026-12-24T09:46:00+00:00",
-      "age": 26.073510052222222,
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T09:35:19+00:00",
+      "age": 1.7363610480555556,
       "sources": [
         {
-          "name": "NPR",
-          "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-          "date": "2026-12-24T09:46:00+00:00"
+          "name": "BBC News",
+          "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-26T09:35:19+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "date": "2026-12-25T21:54:32+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 8.45,
+      "expanded": "A ceasefire between Russia and Ukraine ended on Friday evening. Following its conclusion, Russia resumed attacks, killing one person and injuring 13 in Kyiv, with additional strikes reported in Zaporizhzhia and Odessa.",
+      "why": "The resumption of hostilities signals a new phase of conflict and potential humanitarian impact.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "War and inflation define uncertain future prospects for Iranians",
+      "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "date": "2026-12-26T06:26:45+00:00",
+      "age": 4.8791388258333335,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "War and inflation define uncertain future prospects for Iranians",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+          "date": "2026-12-26T06:26:45+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 9.28,
-      "expanded": "NPR’s Leila Fadel interviewed Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are celebrating Christmas while Russia’s full‑scale invasion continues.",
-      "why": "It shows how civilians maintain cultural traditions amid conflict.",
+      "score": 6.86
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "summary": "en Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "date": "2026-12-26T05:10:34+00:00",
+      "age": 6.148861048055556,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "date": "2026-12-26T05:10:34+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.83
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Congo: Ebola outbreak death toll tops 7,000",
+      "summary": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-26T10:48:00+00:00",
+      "age": 0.5249721591666667,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Congo: Ebola outbreak death toll tops 7,000",
+          "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-26T10:48:00+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+          "date": "2026-12-26T10:12:49+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 6.49,
+      "expanded": "Ebola cases in the Democratic Republic of Congo’s North Kivu province have risen to more than 7,000 deaths, the highest count in the country’s history. The outbreak, declared on May 15, is the 17th in the nation and involves a strain for which no vaccine or treatment is approved. Medical experts warn that limited surveillance and access to care are hampering containment efforts.",
+      "why": "The death toll reflects a severe public health crisis and highlights gaps in disease monitoring and treatment availability in a region with ongoing conflict.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
@@ -136,7 +152,7 @@
       "source": "Euronews",
       "url": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
       "date": "2026-12-25T09:03:19+00:00",
-      "age": 2.7848989411111114,
+      "age": 26.269694381388888,
       "sources": [
         {
           "name": "Euronews",
@@ -147,49 +163,107 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.92
+      "score": 5.27
     },
     {
       "cat": "Major World Events",
-      "title": "A Christmas of grief for Venezuela families six months after earthquake",
-      "summary": "Six months after deadly earthquakes, Venezuelan families returned to the ruins on Christmas Eve to remember loved ones.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-      "date": "2026-12-25T08:46:24+00:00",
-      "age": 3.0668433855555555,
+      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+      "summary": "Japan plans to spend 66.3 trillion yen over the next five years to bolster military capabilities against China's growing naval activity.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+      "date": "2026-12-25T19:20:03+00:00",
+      "age": 15.9908054925,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "A Christmas of grief for Venezuela families six months after earthquake",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-          "date": "2026-12-25T08:46:24+00:00"
+          "name": "PBS NewsHour",
+          "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth capabilities",
+          "url": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
+          "date": "2026-12-25T19:20:03+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Japan approves a record €77.3 billion defence budget",
+          "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+          "date": "2026-12-25T16:29:51+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 5.06,
+      "expanded": "Japan has approved a record defense budget of 66.3 trillion yen (about $82.8 billion) for the next five years, aimed at expanding drone and stealth capabilities to counter China’s increased naval activity.",
+      "why": "The funding signals Japan’s heightened military readiness amid regional tensions with China.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Environment & Climate",
+      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+      "summary": "s of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "date": "2026-12-26T11:00:21+00:00",
+      "age": 0.31913882583333336,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+          "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+          "date": "2026-12-26T11:00:21+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.91
+      "score": 4.99,
+      "expanded": "A very strong El Niño, dubbed ‘Godzilla’, has already caused extreme flooding and high waves in California and is expected to affect the rest of the United States by 2027. Climate experts say this event could spark renewed political attention to the climate crisis in the U.S.",
+      "why": "The event may revive U.S. political interest in addressing climate change.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Major World Events",
-      "title": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants",
-      "summary": "Swiss health authorities are dealing with a measles outbreak in the Basel region. Although no further infections have been confirmed so far, the risk of new cases remains. Infants are particularly vulnerable.",
+      "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+      "summary": "Cubans are ending one of their most difficult years in decades, burdened by a sweeping U.S. energy blockade affecting every aspect of their lives and facing mounting questions over a possible U.S. military intervention.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
+      "date": "2026-12-25T19:47:31+00:00",
+      "age": 15.533027714722222,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
+          "url": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
+          "date": "2026-12-25T19:47:31+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.57,
+      "expanded": "Cuba is concluding a very hard year, strained by a broad U.S. energy blockade that impacts many aspects of daily life and raising concerns about potential U.S. military action.",
+      "why": "The blockade deepens economic and social hardship for Cubans and heightens geopolitical tension.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+      "summary": "The cyberattack on Iberia has exposed phone numbers, ticket numbers and baggage delivery addresses of some passengers. The airline says no passwords or payment cards were compromised.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
-      "date": "2026-12-25T09:13:20+00:00",
-      "age": 2.6179544966666666,
+      "url": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
+      "date": "2026-12-25T16:26:28+00:00",
+      "age": 18.883861048055554,
       "sources": [
         {
           "name": "Euronews",
-          "title": "Measles outbreak in Switzerland: 73 people quarantined, including nine infants",
-          "url": "https://www.euronews.com/2026/12/25/measles-outbreak-switzerland-73-people-quarantined-nine-infants",
-          "date": "2026-12-25T09:13:20+00:00"
+          "title": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+          "url": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach",
+          "date": "2026-12-25T16:26:28+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.93,
-      "expanded": "Swiss health authorities are managing a measles outbreak in the Basel region, quarantining 73 people, nine of whom are infants. No additional infections have been confirmed yet, but the risk of new cases remains.",
-      "why": "Infants are especially vulnerable to measles, making containment critical to prevent severe illness.",
+      "score": 4.48,
+      "expanded": "A cyberattack on Iberia’s lost‑luggage system revealed phone numbers, ticket numbers and baggage delivery addresses of some passengers, but the airline says passwords and payment card details were not accessed.",
+      "why": "Passenger personal data was exposed, raising privacy concerns for those affected.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
@@ -200,7 +274,7 @@
       "source": "CBC News",
       "url": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss",
       "date": "2026-12-25T09:00:00+00:00",
-      "age": 2.840176718888889,
+      "age": 26.324972159166666,
       "sources": [
         {
           "name": "CBC News",
@@ -211,78 +285,12 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.92,
-      "expanded": "CBC News reports a month‑by‑month timeline of major cyberattacks that hit Canadian companies and institutions in 2026, noting which entities were not compromised.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
-      "summary": "France’s government decided on Wednesday to bring forward next year’s presidential election by a week, following complaints from candidates and concerns about potential unrest around May Day demonstrations.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
-      "date": "2026-12-24T15:51:46+00:00",
-      "age": 19.97739894111111,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "France's presidential election: Shorter campaigns \"favour better-known candidates\"",
-          "url": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
-          "date": "2026-12-24T15:51:46+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.45
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T12:35:23+00:00",
-      "age": 23.250454496666666,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-24T12:35:23+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.35
+      "score": 4.27
     }
   ],
-  "afternoon": [
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-      "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "date": "2026-12-25T20:18:38+00:00",
-      "age": 0.10620110611111111,
-      "sources": [
-        {
-          "name": "Al Jazeera English",
-          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-          "date": "2026-12-25T20:18:38+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 7.0
-    }
-  ],
+  "afternoon": [],
   "feed_warnings": [
     "Politico Europe: HTTPError: HTTP Error 403: Forbidden",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2026-12-25T21:25:00.323972+01:00"
+  ]
 }
