@@ -1,299 +1,290 @@
 {
-  "edition_date": "2026-12-27",
-  "generated_at": "2026-12-27T12:28:43.707629+01:00",
+  "edition_date": "2026-12-28",
+  "generated_at": "2026-12-28T14:44:37.455126+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Crime, War & Justice",
-      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-      "date": "2026-12-26T21:11:33+00:00",
-      "age": 14.286307678888889,
+      "cat": "Politics & Government",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T03:10:33+00:00",
+      "age": 10.567904204722222,
       "sources": [
         {
-          "name": "France 24",
-          "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-          "date": "2026-12-26T21:11:33+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-          "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-          "date": "2026-12-26T16:58:49+00:00"
+          "name": "BBC News",
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-28T03:10:33+00:00"
         },
         {
           "name": "The Guardian",
-          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "date": "2026-12-26T14:39:23+00:00"
+          "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "date": "2026-12-27T22:33:48+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+          "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory",
+          "date": "2026-12-27T21:02:54+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "Serbia's student movement declares victory in presidential election",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-27T20:31:00+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
+          "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+          "date": "2026-12-27T16:10:01+00:00"
+        },
+        {
+          "name": "Newsbook",
+          "title": "Serbia heads to the polls in presidential election",
+          "url": "https://newsbook.com.mt/en/serbia-heads-to-the-polls-in-presidential-election/",
+          "date": "2026-12-27T15:19:57+00:00"
         }
       ],
-      "source_count": 2,
+      "source_count": 6,
       "malta_relevant": false,
-      "score": 8.1,
-      "expanded": "Russian ballistic missiles struck Kyiv about an hour after a 48‑hour Christmas ceasefire expired, killing one person and wounding 13. The attacks were reported by Ukrainian authorities and the mayor of Kyiv.",
-      "why": "The strikes resume hostilities after a temporary lull, indicating continued conflict intensity.",
+      "score": 7.71
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "date": "2026-12-28T06:40:12+00:00",
+      "age": 7.073737538055556,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+          "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+          "date": "2026-12-28T06:40:12+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.8,
+      "expanded": "Israel’s three‑year military campaign has left Gaza’s daily life nearly impossible, with over two‑thirds of housing damaged or destroyed. The bombardment released heavy metals and asbestos, and destroyed the wastewater system, creating rivers of sewage. A joint Oxfam and Conflict and Environment Observatory report called the Gaza Strip a \"toxic wasteland\". The UN Development Programme estimates the rubble covering much of the territory at 20…",
+      "why": "The environmental and infrastructural devastation hampers survival and health for Gaza residents.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Politics & Government",
-      "title": "Serbia votes for president in shadow of factory blasts",
-      "summary": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "summary": "facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "date": "2026-12-28T13:06:30+00:00",
+      "age": 0.6354042047222223,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "date": "2026-12-28T13:06:30+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Ousted PM Hasina says she was denied entry into Bangladesh",
+          "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+          "date": "2026-12-28T06:10:21+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-28T02:53:00+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 5.98,
+      "expanded": "Sheikh Hasina, the former prime minister of Bangladesh, attempted to return from India after more than two years in exile. She was denied entry at the Bangladesh‑India border and was prevented from crossing into Bangladesh. Dhaka officials warned she would be arrested if she entered.",
+      "why": "The denial reflects ongoing political tensions and the legal threat of a death sentence against Hasina.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "date": "2026-12-28T07:51:47+00:00",
+      "age": 5.8806819825000005,
+      "sources": [
+        {
+          "name": "Al Jazeera English",
+          "title": "Political earthquake: Serbia elects student-backed professor as president",
+          "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+          "date": "2026-12-28T07:51:47+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.84
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+      "summary": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within the next two years.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+      "date": "2026-12-27T18:01:49+00:00",
+      "age": 19.713459760277775,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+          "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+          "date": "2026-12-27T18:01:49+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.45
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+      "summary": "Bratislava relies on Russian energy and is challenging in court an EU decision to end Russian gas imports by late 2027.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+      "date": "2026-12-28T13:31:22+00:00",
+      "age": 0.22095976027777778,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+          "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+          "date": "2026-12-28T13:31:22+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.99
+    },
+    {
+      "cat": "Health & Wellness",
+      "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+      "summary": "The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
+      "date": "2026-12-28T10:00:00+00:00",
+      "age": 3.743737538055556,
+      "sources": [
+        {
+          "name": "ProPublica",
+          "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
+          "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
+          "date": "2026-12-28T10:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.9
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+      "summary": "India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-27T09:46:00+00:00",
-      "age": 1.7121410122222223,
+      "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-28T05:02:00+00:00",
+      "age": 8.710404204722222,
       "sources": [
         {
           "name": "Deutsche Welle",
-          "title": "Serbia votes for president in shadow of factory blasts",
-          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-27T09:46:00+00:00"
-        },
+          "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+          "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-28T05:02:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.76,
+      "expanded": "Saraswat Bank has halted its digital services after a cyber incident, and Axis Bank has also reported a security breach, indicating growing cybersecurity issues in India’s banking sector.",
+      "why": "The disruptions affect customers’ access to banking services and highlight increasing cyber threats to financial institutions.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+      "date": "2026-12-27T07:31:29+00:00",
+      "age": 30.21901531583333,
+      "sources": [
         {
           "name": "NPR",
           "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
           "date": "2026-12-27T07:31:29+00:00"
-        },
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.16,
+      "expanded": "Serbia held a presidential election after the government of long‑time leader Aleksandar Vucic was toppled. The vote is viewed as crucial for the student movement, which is expected to take control of the administration.",
+      "why": "It signals a potential shift in power and the rise of student activism in Serbia’s politics.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+      "summary": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "date": "2026-12-28T10:15:52+00:00",
+      "age": 3.4792930936111115,
+      "sources": [
         {
           "name": "Al Jazeera English",
-          "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
-          "date": "2026-12-27T03:55:34+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 7.95,
-      "expanded": "Serbia held a presidential election amid the aftermath of deadly factory blasts that disrupted campaigning. A student‑backed candidate, widely viewed as the frontrunner, is expected to win the vote.",
-      "why": "The election is pivotal for the student movement, which recently ousted long‑time leader Aleksandar Vucic and seeks to take control of the government.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-      "summary": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-      "date": "2026-12-26T10:12:49+00:00",
-      "age": 25.265196567777775,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-          "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-          "date": "2026-12-26T10:12:49+00:00"
+          "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+          "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+          "date": "2026-12-28T10:15:52+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 7.3,
-      "expanded": "Ebola has killed more than 7,000 people in the Democratic Republic of Congo, according to government data released on Saturday. The 17th outbreak, declared on May 15, is the worst so far and is caused by a species of Ebola for which no approved vaccine or treatment exists.",
-      "why": "The death toll surpasses 7,000, marking the most severe outbreak in the country’s history.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 3.9
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-      "summary": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut and that a funeral would take place at 2:30 pm local time.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-      "date": "2026-12-27T07:00:36+00:00",
-      "age": 4.468807678888889,
+      "title": "Victorian mother killed by tree falling on home",
+      "summary": "Police say the woman had been staying at the property with her husband and two children, who escaped unharmed.",
+      "source": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-28/victoria-sailors-falls-tree-death/107541010",
+      "date": "2026-12-28T05:36:38+00:00",
+      "age": 8.1331819825,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "Senior Hezbollah commander killed in Israeli strike on Lebanon",
-          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-          "date": "2026-12-27T07:00:36+00:00"
-        },
-        {
-          "name": "BBC News",
-          "title": "Hezbollah's top military commander killed in Israeli air strike",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-27T06:48:17+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-          "date": "2026-12-27T05:40:00+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 6.88,
-      "expanded": "Hezbollah confirmed that senior commander Abu Issa was killed in an Israeli strike on the Doha al-Hoss area south of Beirut. A funeral will be held at 2:30 pm local time.",
-      "why": "It is the most significant Israeli attack on Hezbollah since the new prime minister took office, marking a new level of escalation.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Serbians head to the polls as voting gets underway in presidential election",
-      "summary": "The vote comes two weeks after a deadly blast at an explosives factory killed at least 20 people and injured more than 1,700 others.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
-      "date": "2026-12-27T10:36:35+00:00",
-      "age": 0.8690854566666667,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Serbians head to the polls as voting gets underway in presidential election",
-          "url": "https://www.euronews.com/2026/12/27/serbians-head-to-the-polls-as-voting-gets-underway-in-presidential-election",
-          "date": "2026-12-27T10:36:35+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Serbia to hold presidential election",
-          "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-          "date": "2026-12-26T17:00:48+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 6.48,
-      "expanded": "Serbia is holding a presidential election with more than six million voters expected to go to the polls. The election follows a deadly explosion at an arms factory that killed at least 20 people and injured over 1,700. The front‑runner, Radomir Saičić of the Students List, is campaigning for closer EU integration.",
-      "why": "The election occurs amid recent tragedy and follows a parliamentary landslide, reflecting Serbia’s political direction and EU integration prospects.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T13:05:14+00:00",
-      "age": 22.391585456666665,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-26T13:05:14+00:00"
+          "name": "ABC News Australia",
+          "title": "Victorian mother killed by tree falling on home",
+          "url": "https://www.abc.net.au/news/2026-12-28/victoria-sailors-falls-tree-death/107541010",
+          "date": "2026-12-28T05:36:38+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.38
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-      "summary": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
-      "date": "2026-12-26T16:15:23+00:00",
-      "age": 19.22241879,
-      "sources": [
-        {
-          "name": "PBS NewsHour",
-          "title": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-          "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
-          "date": "2026-12-26T16:15:23+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-26T10:48:00+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 5.97
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Nigeria: At least 20 women killed in second Christmas stampede",
-      "summary": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-26T19:00:00+00:00",
-      "age": 16.478807678888888,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Nigeria: At least 20 women killed in second Christmas stampede",
-          "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-26T19:00:00+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-          "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-          "date": "2026-12-26T17:49:14+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 5.04,
-      "expanded": "In Bauchi State, Nigeria, a Christmas food distribution event turned deadly when a stampede killed at least 20 women. The incident follows a previous stampede in Calabar that claimed 19 lives.",
-      "why": "It highlights repeated safety failures at large charity events during the holiday season.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Books & Authors",
-      "title": "Malta’s Record-Breaking Authors Aged 13 And 70 Meet In Heartwarming Celebration Of Literature",
-      "summary": "Two Maltese authors separated by more than half a century have come together to celebrate their record-breaking literary achievements, proving that creativity knows no age.",
-      "source": "Lovin Malta",
-      "url": "https://lovinmalta.com/news/local/maltas-record-breaking-authors-aged-13-and-70-meet-in-heartwarming-celebration-of-literature/",
-      "date": "2026-12-26T14:52:55+00:00",
-      "age": 20.59686323444444,
-      "sources": [
-        {
-          "name": "Lovin Malta",
-          "title": "Malta’s Record-Breaking Authors Aged 13 And 70 Meet In Heartwarming Celebration Of Literature",
-          "url": "https://lovinmalta.com/news/local/maltas-record-breaking-authors-aged-13-and-70-meet-in-heartwarming-celebration-of-literature/",
-          "date": "2026-12-26T14:52:55+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": true,
-      "score": 4.93,
-      "expanded": "Two Maltese writers, Shezneia Grech Attard (13) and Anthony Zammit (70), gathered at Upper Barrakka Gardens in Valletta to celebrate their national record‑breaking literary achievements, highlighting the wide age range of Malta’s literary talent.",
-      "why": "",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "date": "2026-12-26T12:00:22+00:00",
-      "age": 23.472696567777778,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-          "date": "2026-12-26T12:00:22+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.35,
-      "expanded": "The Guardian reports that Nigerian voters are frustrated by rising cost of living, deteriorating security, and frequent power cuts under President Bola Tinubu. A police officer named Sunday, who requested only his first name, was seen at a border checkpoint between Rivers and Bayelsa, asking for a free ride to a market to sell rechargeable torches. He expressed worry about providing for his family, noting that he had not received his salary by 22 December, just before Christmas.",
-      "why": "The article highlights economic hardship and public dissatisfaction that could influence the upcoming presidential election.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 3.77
     }
   ],
   "afternoon": [],
   "feed_warnings": [
     "Politico Europe: HTTPError: HTTP Error 403: Forbidden",
-    "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
-    "Newsbook: URLError: <urlopen error timed out>"
+    "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
   ]
 }
