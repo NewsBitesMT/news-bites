@@ -1,6 +1,6 @@
 {
-  "edition_date": "2026-12-28",
-  "generated_at": "2026-12-28T14:44:37.455126+01:00",
+  "edition_date": "2026-12-29",
+  "generated_at": "2026-12-29T14:10:10.149886+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
@@ -10,7 +10,7 @@
       "source": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T03:10:33+00:00",
-      "age": 10.567904204722222,
+      "age": 33.99365274944444,
       "sources": [
         {
           "name": "BBC News",
@@ -25,33 +25,59 @@
           "date": "2026-12-27T22:33:48+00:00"
         },
         {
-          "name": "Euronews",
-          "title": "Serbia's student-backed Radomir Saičić claims decisive election victory",
-          "url": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory",
-          "date": "2026-12-27T21:02:54+00:00"
-        },
-        {
           "name": "Deutsche Welle",
           "title": "Serbia's student movement declares victory in presidential election",
           "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
           "date": "2026-12-27T20:31:00+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Serbia's student movement says its candidate Radomir Saicic won the presidential election",
-          "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
-          "date": "2026-12-27T16:10:01+00:00"
-        },
-        {
-          "name": "Newsbook",
-          "title": "Serbia heads to the polls in presidential election",
-          "url": "https://newsbook.com.mt/en/serbia-heads-to-the-polls-in-presidential-election/",
-          "date": "2026-12-27T15:19:57+00:00"
         }
       ],
-      "source_count": 6,
+      "source_count": 3,
       "malta_relevant": false,
-      "score": 7.71
+      "score": 7.06
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
+      "summary": "With the EU's budget talks on hold until the new year and a busy electoral calendar looming, Euronews explores four scenarios for how the negotiations could unfold in 2027.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/29/no-budget-no-deal-four-scenarios-for-the-eu-budget-as-europe-heads-into-election-season",
+      "date": "2026-12-29T06:01:51+00:00",
+      "age": 7.138652749444445,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "No budget, no deal? Four scenarios for the EU budget as Europe heads into election season",
+          "url": "https://www.euronews.com/2026/12/29/no-budget-no-deal-four-scenarios-for-the-eu-budget-as-europe-heads-into-election-season",
+          "date": "2026-12-29T06:01:51+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.8,
+      "expanded": "EU budget negotiations are paused until the new year, with the European Union facing a busy electoral calendar. Euronews outlines four possible scenarios for how the budget talks could unfold in 2027.",
+      "why": "The outcome of the budget negotiations will shape EU policy and funding priorities during a critical election period.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
+      "summary": "The attacks come days before a second temporary truce for the holiday season is due to take effect.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+      "date": "2026-12-28T18:30:25+00:00",
+      "age": 18.662541638333334,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
+          "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+          "date": "2026-12-28T18:30:25+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.48
     },
     {
       "cat": "Crime, War & Justice",
@@ -60,7 +86,7 @@
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
       "date": "2026-12-28T06:40:12+00:00",
-      "age": 7.073737538055556,
+      "age": 30.49948608277778,
       "sources": [
         {
           "name": "The Guardian",
@@ -71,107 +97,85 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.8,
-      "expanded": "Israel’s three‑year military campaign has left Gaza’s daily life nearly impossible, with over two‑thirds of housing damaged or destroyed. The bombardment released heavy metals and asbestos, and destroyed the wastewater system, creating rivers of sewage. A joint Oxfam and Conflict and Environment Observatory report called the Gaza Strip a \"toxic wasteland\". The UN Development Programme estimates the rubble covering much of the territory at 20…",
-      "why": "The environmental and infrastructural devastation hampers survival and health for Gaza residents.",
+      "score": 6.15,
+      "expanded": "Israel’s three‑year military campaign has devastated Gaza, leaving more than two‑thirds of housing damaged or destroyed. The bombardment released heavy metals and asbestos, and the destruction of the wastewater system has produced rivers of sewage, making the Strip a \"toxic wasteland\" according to a joint Oxfam and Conflict and Environment Observatory report. The UN Development Programme estimates that rubble covers much of the territory.",
+      "why": "The environmental and housing destruction severely hampers daily life and public health in Gaza.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Politics & Government",
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "summary": "facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "date": "2026-12-28T13:06:30+00:00",
-      "age": 0.6354042047222223,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-          "date": "2026-12-28T13:06:30+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Ousted PM Hasina says she was denied entry into Bangladesh",
-          "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
-          "date": "2026-12-28T06:10:21+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
-          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-28T02:53:00+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 5.98,
-      "expanded": "Sheikh Hasina, the former prime minister of Bangladesh, attempted to return from India after more than two years in exile. She was denied entry at the Bangladesh‑India border and was prevented from crossing into Bangladesh. Dhaka officials warned she would be arrested if she entered.",
-      "why": "The denial reflects ongoing political tensions and the legal threat of a death sentence against Hasina.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Political earthquake: Serbia elects student-backed professor as president",
-      "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+      "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
       "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-      "date": "2026-12-28T07:51:47+00:00",
-      "age": 5.8806819825000005,
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+      "date": "2026-12-29T09:05:38+00:00",
+      "age": 4.075597193888889,
       "sources": [
         {
           "name": "Al Jazeera English",
-          "title": "Political earthquake: Serbia elects student-backed professor as president",
-          "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
-          "date": "2026-12-28T07:51:47+00:00"
+          "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+          "date": "2026-12-29T09:05:38+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.84
+      "score": 4.89
     },
     {
-      "cat": "Science & Technology",
-      "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
-      "summary": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within the next two years.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-      "date": "2026-12-27T18:01:49+00:00",
-      "age": 19.713459760277775,
+      "cat": "Politics & Government",
+      "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+      "summary": "day confirmed a sweeping victory of chemistry academic Radomir Saicic in a weekend presidential election in Serbia, reasserting the dominance of a student movement, two months after it toppled the government of former strongman Aleksandar Vucic.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+      "date": "2026-12-28T20:36:21+00:00",
+      "age": 16.563652749444444,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
-          "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-          "date": "2026-12-27T18:01:49+00:00"
+          "name": "PBS NewsHour",
+          "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+          "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+          "date": "2026-12-28T20:36:21+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 5.45
+      "score": 4.54,
+      "expanded": "Early official results on Monday confirmed that chemistry academic Radomir Saicic won Serbia’s presidential election held over the weekend, reinforcing the influence of a student movement that had ousted former leader Aleksandar Vucic two months earlier.",
+      "why": "The victory solidifies the student movement’s hold on Serbian politics after toppling the previous government.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
-      "cat": "Major World Events",
-      "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
-      "summary": "Bratislava relies on Russian energy and is challenging in court an EU decision to end Russian gas imports by late 2027.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
-      "date": "2026-12-28T13:31:22+00:00",
-      "age": 0.22095976027777778,
+      "cat": "Environment & Climate",
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+      "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
+      "source": "Al Jazeera English",
+      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+      "date": "2026-12-29T06:25:22+00:00",
+      "age": 6.746708305,
       "sources": [
         {
-          "name": "Euronews",
-          "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
-          "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
-          "date": "2026-12-28T13:31:22+00:00"
+          "name": "Al Jazeera English",
+          "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+          "date": "2026-12-29T06:25:22+00:00"
+        },
+        {
+          "name": "Mongabay",
+          "title": "Climate change amplified most extreme weather events studied in 2026",
+          "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+          "date": "2026-12-29T05:12:19+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 4.99
+      "score": 4.31,
+      "expanded": "A World Weather Attribution report found that human‑caused climate change intensified at least 19 of 24 major extreme weather events in 2026, including heatwaves, fires and floods across six continents.",
+      "why": "It shows climate change is a major driver of the year’s most severe weather, underscoring the urgency of mitigation and adaptation efforts.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Health & Wellness",
@@ -180,7 +184,7 @@
       "source": "ProPublica",
       "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
       "date": "2026-12-28T10:00:00+00:00",
-      "age": 3.743737538055556,
+      "age": 27.16948608277778,
       "sources": [
         {
           "name": "ProPublica",
@@ -191,95 +195,87 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.9
+      "score": 4.25
     },
     {
-      "cat": "Science & Technology",
-      "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
-      "summary": "India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-28T05:02:00+00:00",
-      "age": 8.710404204722222,
+      "cat": "Health & Wellness",
+      "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+      "summary": "The 75,000-person toll does not include deaths due to \"cold, malnutrition, disease, severe weather or the collapse of buildings,\" health authorities said.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+      "date": "2026-12-29T12:14:48+00:00",
+      "age": 0.9228194161111112,
       "sources": [
         {
-          "name": "Deutsche Welle",
-          "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
-          "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-28T05:02:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.76,
-      "expanded": "Saraswat Bank has halted its digital services after a cyber incident, and Axis Bank has also reported a security breach, indicating growing cybersecurity issues in India’s banking sector.",
-      "why": "The disruptions affect customers’ access to banking services and highlight increasing cyber threats to financial institutions.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "date": "2026-12-27T07:31:29+00:00",
-      "age": 30.21901531583333,
-      "sources": [
+          "name": "Euronews",
+          "title": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+          "url": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority",
+          "date": "2026-12-29T12:14:48+00:00"
+        },
         {
-          "name": "NPR",
-          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-          "date": "2026-12-27T07:31:29+00:00"
+          "name": "France 24",
+          "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+          "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+          "date": "2026-12-29T00:47:40+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+          "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+          "date": "2026-12-28T22:04:33+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "malta_relevant": false,
-      "score": 4.16,
-      "expanded": "Serbia held a presidential election after the government of long‑time leader Aleksandar Vucic was toppled. The vote is viewed as crucial for the student movement, which is expected to take control of the administration.",
-      "why": "It signals a potential shift in power and the rise of student activism in Serbia’s politics.",
+      "score": 3.97,
+      "expanded": "Gaza’s health ministry, run by Hamas, reports that the death toll from the Israel-Hamas war has reached 75,000. The figure excludes deaths from cold, malnutrition, disease, severe weather or building collapse. The ministry also notes that thousands remain missing under rubble and that Israeli strikes have killed at least 1,849 Palestinians since the ceasefire began.",
+      "why": "The toll underscores the ongoing humanitarian crisis and the continued impact of hostilities even after a ceasefire.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-      "summary": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-      "date": "2026-12-28T10:15:52+00:00",
-      "age": 3.4792930936111115,
+      "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+      "summary": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+      "date": "2026-12-29T12:08:45+00:00",
+      "age": 1.0236527494444445,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-          "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-          "date": "2026-12-28T10:15:52+00:00"
+          "name": "France 24",
+          "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+          "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+          "date": "2026-12-29T12:08:45+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 3.9
+      "score": 3.97,
+      "expanded": "President Donald Trump claimed that Cuban drones could reach the United States in minutes to justify airstrikes on a Havana naval shipyard, but he offered no evidence and no military officials have identified such a threat.",
+      "why": "The claim was used to rationalize a military strike, raising concerns about the legitimacy of the action.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Victorian mother killed by tree falling on home",
-      "summary": "Police say the woman had been staying at the property with her husband and two children, who escaped unharmed.",
+      "title": "Woman killed by falling tree branch at Gippsland campsite",
+      "summary": "Police say the 56-year-old was struck while camping at Narracan.",
       "source": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-28/victoria-sailors-falls-tree-death/107541010",
-      "date": "2026-12-28T05:36:38+00:00",
-      "age": 8.1331819825,
+      "url": "https://www.abc.net.au/news/2026-12-29/woman-killed-by-falling-tree-branch-at-campsite-gippsland/107544124",
+      "date": "2026-12-29T10:34:34+00:00",
+      "age": 2.5933749716666665,
       "sources": [
         {
           "name": "ABC News Australia",
-          "title": "Victorian mother killed by tree falling on home",
-          "url": "https://www.abc.net.au/news/2026-12-28/victoria-sailors-falls-tree-death/107541010",
-          "date": "2026-12-28T05:36:38+00:00"
+          "title": "Woman killed by falling tree branch at Gippsland campsite",
+          "url": "https://www.abc.net.au/news/2026-12-29/woman-killed-by-falling-tree-branch-at-campsite-gippsland/107544124",
+          "date": "2026-12-29T10:34:34+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 3.77
+      "score": 3.93
     }
   ],
   "afternoon": [],
