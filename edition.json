@@ -1,69 +1,103 @@
 {
-  "edition_date": "2026-12-30",
-  "generated_at": "2026-12-30T13:21:27.655451+01:00",
+  "edition_date": "2026-12-31",
+  "generated_at": "2026-12-31T13:45:33.575230+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Crime, War & Justice",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T11:29:11+00:00",
-      "age": 0.8712931844444445,
+      "cat": "Science & Technology",
+      "title": "BOV sees cyberattacks as start of ‘digital pandemic’",
+      "summary": "ve Kenneth Farrugia described the cyberattacks that have disrupted the operations of various local banks as the beginning of a “digital pandemic” as he pledged that the bank was working day and night to restore its own suspended services safely.",
+      "source": "Newsbook",
+      "url": "https://newsbook.com.mt/en/bov-sees-cyberattacks-as-start-of-digital-pandemic/",
+      "date": "2026-12-31T12:40:59+00:00",
+      "age": 0.07627090111111111,
       "sources": [
         {
-          "name": "BBC News",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-30T11:29:11+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-          "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-30T03:36:00+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
-          "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-          "date": "2026-12-30T00:59:52+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "News Wrap: Russia intensifies attacks on Ukraine ahead of 2nd holiday ceasefire",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-russia-intensifies-attacks-on-ukraine-ahead-of-2nd-holiday-ceasefire",
-          "date": "2026-12-29T23:40:59+00:00"
+          "name": "Newsbook",
+          "title": "BOV sees cyberattacks as start of ‘digital pandemic’",
+          "url": "https://newsbook.com.mt/en/bov-sees-cyberattacks-as-start-of-digital-pandemic/",
+          "date": "2026-12-31T12:40:59+00:00"
         }
       ],
-      "source_count": 4,
+      "source_count": 1,
       "malta_relevant": false,
-      "score": 9.98,
-      "expanded": "Russia launched a large-scale missile and drone attack on Ukraine, striking Kyiv and other locations, including Kryvyi Rih, shortly after midnight. The assault occurred just before a 48‑hour New Year ceasefire was scheduled to begin, and it coincided with a planned prisoner exchange between Moscow and Kyiv.",
-      "why": "The timing of the attack undermines the forthcoming ceasefire and prisoner swap, potentially escalating tensions and disrupting diplomatic efforts.",
+      "score": 11.0,
+      "expanded": "Bank of Valletta CEO Kenneth Farrugia said recent cyberattacks that disrupted several local banks mark the start of a ‘digital pandemic’ and that BOV is working around the clock to restore its suspended services safely.",
+      "why": "The attacks threaten the stability of Malta’s banking sector and could affect customers’ access to services.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-      "summary": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-      "source": "Al Jazeera English",
-      "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-      "date": "2026-12-30T07:24:08+00:00",
-      "age": 4.955459851111111,
+      "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+      "summary": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbor almost five years ago.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
+      "date": "2026-12-31T12:35:42+00:00",
+      "age": 0.16432645666666668,
       "sources": [
         {
-          "name": "Al Jazeera English",
-          "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-          "url": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-          "date": "2026-12-30T07:24:08+00:00"
+          "name": "CBC News",
+          "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
+          "date": "2026-12-31T12:35:42+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-31T11:25:36+00:00"
+        },
+        {
+          "name": "NPR",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "date": "2026-12-31T09:56:52+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+          "date": "2026-12-30T23:40:09+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
+          "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+          "date": "2026-12-30T21:47:42+00:00"
+        }
+      ],
+      "source_count": 5,
+      "malta_relevant": false,
+      "score": 10.0,
+      "expanded": "Russia and Ukraine began a 48‑hour ceasefire on New Year’s Day and exchanged 700 additional prisoners of war, the largest swap since the invasion began nearly five years ago.",
+      "why": "The pause and prisoner exchange reduce immediate conflict intensity and may influence future diplomatic negotiations.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "summary": "had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "date": "2026-12-30T23:18:16+00:00",
+      "age": 13.454882012222223,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "date": "2026-12-30T23:18:16+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.86
+      "score": 6.63,
+      "expanded": "Russia launched a large missile and drone strike on Ukraine just before the second of three short ceasefires for the Christmas and New Year holidays began. U.S. President Donald Trump said his call with Russian President Vladimir Putin left him with a strong feeling that Russia wants peace.",
+      "why": "The attack shows that hostilities continue even during scheduled ceasefires, highlighting the fragility of peace efforts.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
@@ -72,7 +106,7 @@
       "source": "Mongabay",
       "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
       "date": "2026-12-30T06:00:07+00:00",
-      "age": 6.355737628888889,
+      "age": 30.757382012222223,
       "sources": [
         {
           "name": "Mongabay",
@@ -83,175 +117,245 @@
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 6.82
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
-      "summary": "The 20-meter telescope at Onsala Space Observatory in Sweden played a key role in proving that Earth's tectonic plates are in motion.",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
-      "date": "2026-12-29T18:40:01+00:00",
-      "age": 17.69073762888889,
-      "sources": [
-        {
-          "name": "Phys.org",
-          "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
-          "url": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
-          "date": "2026-12-29T18:40:01+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.51,
-      "expanded": "A U.S.–Swedish team using the 20‑meter Onsala Space Observatory telescope in Sweden and other radio telescopes measured Earth's tectonic plates moving at 1.7 cm per year, a first confirmation of plate motion 40 years ago.",
-      "why": "It established a precise method for monitoring plate movement, now essential for timekeeping, navigation and climate studies.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+      "score": 6.15
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-      "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-      "date": "2026-12-28T06:40:12+00:00",
-      "age": 53.687682073333335,
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T10:52:37+00:00",
+      "age": 1.8823820122222221,
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-          "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-          "date": "2026-12-28T06:40:12+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.0
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "South Korea says cyberattacks may have exposed foreign travellers' immigration records",
-      "summary": "The disclosure comes days after South Korea’s customs authorities reported a separate cyberattack that may have exposed the personal data of 860,000 travellers. The agency suspects hackers used AI in the attack.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/30/south-korea-says-cyberattacks-may-have-exposed-foreign-travellers-immigration-records",
-      "date": "2026-12-30T09:11:48+00:00",
-      "age": 3.1610154066666665,
-      "sources": [
+          "name": "BBC News",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-31T10:52:37+00:00"
+        },
         {
-          "name": "Euronews",
-          "title": "South Korea says cyberattacks may have exposed foreign travellers' immigration records",
-          "url": "https://www.euronews.com/2026/12/30/south-korea-says-cyberattacks-may-have-exposed-foreign-travellers-immigration-records",
-          "date": "2026-12-30T09:11:48+00:00"
+          "name": "Al Jazeera English",
+          "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+          "date": "2026-12-31T08:06:57+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 4.91,
-      "expanded": "South Korea’s customs authorities reported a cyberattack that may have exposed the personal data of 860,000 foreign travellers. The agency suspects hackers used AI in the attack.",
-      "why": "The breach could compromise the privacy and security of a large number of international visitors.",
+      "score": 5.45,
+      "expanded": "Al‑Jazeera cameraman Eltayib (or Al‑Tayeb) Hassan was killed when a drone strike hit a hotel in Gedaref, Sudan, according to Al‑Jazeera and BBC reports.",
+      "why": "The incident highlights the risks faced by journalists in conflict zones and the escalation of violence in Sudan.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Science & Technology",
-      "title": "France's National Assembly website down after cyberattack",
-      "summary": "The website of France's National Assembly was hit by an overnight cyberattack from Tuesday to Wednesday, leaving it inaccessible, with a notice on the homepage stating that it is \"under maintenance\".",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
-      "date": "2026-12-30T09:08:05+00:00",
-      "age": 3.222959851111111,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "France's National Assembly website down after cyberattack",
-          "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
-          "date": "2026-12-30T09:08:05+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.91,
-      "expanded": "The National Assembly’s website was taken offline by a cyberattack that began overnight between Tuesday and Wednesday. The site showed a black page with the message “Defaced by 0xRuby” and an illustration of a pink‑haired character, before displaying a maintenance notice.",
-      "why": "The attack disrupted access to the Assembly’s official portal, affecting public and parliamentary communications.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "France facing 'wave of cyberattacks of unprecdented scale', PM Lecornu says",
-      "summary": "Early on Wednesday morning, the websites of the National Assembly and the legislative elections displayed a message indicating that they were \"under maintenance\".",
+      "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+      "summary": "Anthropic has urged AI companies to increase investment in cybersecurity, even if it means slowing down model development.",
       "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack",
-      "date": "2026-12-30T07:45:55+00:00",
-      "age": 4.592404295555555,
+      "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+      "date": "2026-12-31T08:58:53+00:00",
+      "age": 3.777937567777778,
       "sources": [
         {
           "name": "Euronews",
-          "title": "France facing 'wave of cyberattacks of unprecdented scale', PM Lecornu says",
-          "url": "https://www.euronews.com/2026/12/30/french-national-assembly-and-legislative-election-websites-hit-by-overnight-cyberattack",
-          "date": "2026-12-30T07:45:55+00:00"
+          "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+          "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+          "date": "2026-12-31T08:58:53+00:00"
         }
       ],
       "source_count": 1,
       "malta_relevant": false,
-      "score": 4.87
+      "score": 4.9
     },
     {
-      "cat": "Health & Wellness",
-      "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-      "summary": "The post Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise. appeared first on ProPublica .",
-      "source": "ProPublica",
-      "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
-      "date": "2026-12-28T10:00:00+00:00",
-      "age": 50.357682073333336,
-      "sources": [
-        {
-          "name": "ProPublica",
-          "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-          "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
-          "date": "2026-12-28T10:00:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.0
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Google's Gemini AI code stolen by unknown hacker",
-      "summary": "The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.",
+      "cat": "Science & Technology",
+      "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+      "summary": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
       "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-30T10:06:00+00:00",
-      "age": 2.2576820733333336,
+      "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-31T01:31:00+00:00",
+      "age": 11.24265979,
       "sources": [
         {
           "name": "Deutsche Welle",
-          "title": "Google's Gemini AI code stolen by unknown hacker",
-          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-30T10:06:00+00:00"
+          "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+          "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-31T01:31:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.69,
+      "expanded": "French Prime Minister Sebastien Lecornu said France is experiencing an unprecedented wave of AI‑powered cyberattacks that are occurring on an industrial scale. The most recent attacks targeted the websites of the French National Assembly and a page about parliamentary elections.",
+      "why": "The attacks threaten the integrity and accessibility of key governmental and electoral information.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "California storm forces historic Rose Parade postponement",
+      "summary": "A powerful storm bringing heavy rain, strong winds and flood risks has forced organisers to postpone the iconic New Year's Day parade for the first time in its history.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2026-12-31T06:20:00+00:00",
+      "age": 6.425993123333333,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "California storm forces historic Rose Parade postponement",
+          "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-31T06:20:00+00:00"
         },
         {
-          "name": "France 24",
-          "title": "Hacker copied code for two Gemini AI models, Google says",
-          "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-          "date": "2026-12-30T08:16:15+00:00"
+          "name": "PBS NewsHour",
+          "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
+          "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
+          "date": "2026-12-31T00:31:26+00:00"
+        }
+      ],
+      "source_count": 2,
+      "malta_relevant": false,
+      "score": 4.32,
+      "expanded": "A severe storm with heavy rain, strong winds and flood risks has caused the Pasadena Tournament of Roses to postpone its New Year’s Day parade, the first time the event has been delayed in its history. Organizers aim to hold the parade on Saturday, Jan. 2, but the exact date remains unconfirmed.",
+      "why": "The postponement marks an unprecedented interruption of a long‑standing cultural tradition, affecting attendees, performers, and the local economy.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "date": "2026-12-29T23:07:29+00:00",
+      "age": 37.634604234444446,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "title": "The “impossible” LED breakthrough that could change everything",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+          "date": "2026-12-29T23:07:29+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.0,
+      "expanded": "Scientists used tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light, overcoming a fundamental barrier in electronics. The new LED technology could enable advanced cancer detection, deep‑tissue imaging, and high‑speed data transmission.",
+      "why": "It offers a new class of LEDs that may improve medical imaging and communication technologies.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T11:19:18+00:00",
+      "age": 1.4376597899999999,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-31T11:19:18+00:00"
         },
         {
-          "name": "Euronews",
-          "title": "Google says hacker stole code behind two of its Gemini AI models",
-          "url": "https://www.euronews.com/2026/12/30/google-says-hacker-stole-code-behind-two-of-its-gemini-ai-models",
-          "date": "2026-12-30T07:38:15+00:00"
+          "name": "The Guardian",
+          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+          "date": "2026-12-31T11:12:01+00:00"
+        },
+        {
+          "name": "CBC News",
+          "title": "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
+          "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+          "date": "2026-12-31T10:43:02+00:00"
         }
       ],
       "source_count": 3,
       "malta_relevant": false,
-      "score": 3.94,
-      "expanded": "Google confirmed that an unidentified hacker accessed and copied the code for its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a cloud‑based testing environment. The company is working with the FBI to investigate the breach.",
-      "why": "It is the first confirmed theft of proprietary AI code by an outsider, raising concerns about cybersecurity risks for advanced AI systems.",
+      "score": 3.96,
+      "expanded": "A massive avalanche struck the remote village of Gund Gul Sheikh in Indian Kashmir, killing at least 28 people and leaving more than 60 missing. The village’s access has been cut off for a week due to heavy snowfall, and many houses are believed to be buried.",
+      "why": "The incident highlights the severe winter storm conditions in the region and the ongoing risk to isolated communities.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Bus crash in eastern Turkey kills 23, state media reports",
+      "summary": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss",
+      "date": "2026-12-31T11:05:56+00:00",
+      "age": 1.6604375677777776,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Bus crash in eastern Turkey kills 23, state media reports",
+          "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss",
+          "date": "2026-12-31T11:05:56+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+          "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-31T08:31:00+00:00"
+        },
+        {
+          "name": "Al Jazeera English",
+          "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+          "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+          "date": "2026-12-31T07:17:31+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+          "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+          "date": "2026-12-31T06:57:46+00:00"
+        }
+      ],
+      "source_count": 4,
+      "malta_relevant": false,
+      "score": 3.95,
+      "expanded": "A tour bus traveling on the Erzurum‑Tortum highway in northeastern Turkey fell off the road, plunging about 50 m into a ravine and overturning. The crash killed 23 people and injured 25‑26 others.",
+      "why": "The incident highlights road safety risks on Turkey’s mountainous highways, especially during holiday travel.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "summary": "usiness live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "date": "2026-12-31T10:27:05+00:00",
+      "age": 2.3079375677777776,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "date": "2026-12-31T10:27:05+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "US: Trump signs bill banning Chinese cars until 2042",
+          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2026-12-31T08:22:00+00:00"
+        },
+        {
+          "name": "ABC News Australia",
+          "title": "US bans Chinese cars until at least 2042",
+          "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
+          "date": "2026-12-31T06:51:37+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 3.94
     }
   ],
   "afternoon": [],
