@@ -262,9 +262,47 @@
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
-  "afternoon": [],
+  "afternoon": [
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+      "summary": "Russian attacks across Ukraine killed six people and wounded 15 despite a U.S.-brokered ceasefire to mark the New Year holiday, Ukraine's military said Friday.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
+      "date": "2027-01-01T17:15:55+00:00",
+      "age": 4.326198910833333,
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+          "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
+          "date": "2027-01-01T17:15:55+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Russia, Ukraine accuse each other of ceasefire violations",
+          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+          "date": "2027-01-01T16:50:24+00:00"
+        },
+        {
+          "name": "CBC News",
+          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
+          "date": "2027-01-01T15:45:47+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 9.88,
+      "expanded": "Ukraine’s General Staff reported that Russian attacks across the country killed six people and wounded 15 after a U.S.-brokered 48‑hour New Year ceasefire began. Both sides have accused each other of violating the truce, with Moscow claiming Ukraine committed over 4,000 breaches.",
+      "why": "The incidents highlight the fragility of the temporary ceasefire and the ongoing risk of civilian casualties during the conflict.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    }
+  ],
   "feed_warnings": [
     "Politico Europe: HTTPError: HTTP Error 403: Forbidden",
     "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ]
+  ],
+  "afternoon_checked_at": "2027-01-01T22:35:29.316066+01:00"
 }
