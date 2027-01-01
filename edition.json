@@ -1,361 +1,265 @@
 {
-  "edition_date": "2026-12-31",
-  "generated_at": "2026-12-31T13:45:33.575230+01:00",
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T14:15:38.246622+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
-      "cat": "Science & Technology",
-      "title": "BOV sees cyberattacks as start of ‘digital pandemic’",
-      "summary": "ve Kenneth Farrugia described the cyberattacks that have disrupted the operations of various local banks as the beginning of a “digital pandemic” as he pledged that the bank was working day and night to restore its own suspended services safely.",
-      "source": "Newsbook",
-      "url": "https://newsbook.com.mt/en/bov-sees-cyberattacks-as-start-of-digital-pandemic/",
-      "date": "2026-12-31T12:40:59+00:00",
-      "age": 0.07627090111111111,
-      "sources": [
-        {
-          "name": "Newsbook",
-          "title": "BOV sees cyberattacks as start of ‘digital pandemic’",
-          "url": "https://newsbook.com.mt/en/bov-sees-cyberattacks-as-start-of-digital-pandemic/",
-          "date": "2026-12-31T12:40:59+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 11.0,
-      "expanded": "Bank of Valletta CEO Kenneth Farrugia said recent cyberattacks that disrupted several local banks mark the start of a ‘digital pandemic’ and that BOV is working around the clock to restore its suspended services safely.",
-      "why": "The attacks threaten the stability of Malta’s banking sector and could affect customers’ access to services.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
       "cat": "Crime, War & Justice",
-      "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
-      "summary": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbor almost five years ago.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
-      "date": "2026-12-31T12:35:42+00:00",
-      "age": 0.16432645666666668,
+      "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+      "summary": "The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite occasional compromises.",
+      "source": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+      "date": "2027-01-01T00:22:07+00:00",
+      "age": 12.892012954166667,
       "sources": [
         {
-          "name": "CBC News",
-          "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
-          "date": "2026-12-31T12:35:42+00:00"
+          "name": "PBS NewsHour",
+          "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
+          "date": "2027-01-01T00:22:07+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+          "date": "2026-12-31T21:51:20+00:00"
         },
         {
           "name": "BBC News",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-31T11:25:36+00:00"
+          "date": "2026-12-31T20:15:31+00:00"
         },
         {
           "name": "NPR",
           "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
           "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
           "date": "2026-12-31T09:56:52+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "News Wrap: Ukraine and Russia swap prisoners ahead of 2nd holiday ceasefire",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
-          "date": "2026-12-30T23:40:09+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "US-brokered New Year ceasefire between Russia and Ukraine comes into effect",
-          "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
-          "date": "2026-12-30T21:47:42+00:00"
-        }
-      ],
-      "source_count": 5,
-      "malta_relevant": false,
-      "score": 10.0,
-      "expanded": "Russia and Ukraine began a 48‑hour ceasefire on New Year’s Day and exchanged 700 additional prisoners of war, the largest swap since the invasion began nearly five years ago.",
-      "why": "The pause and prisoner exchange reduce immediate conflict intensity and may influence future diplomatic negotiations.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-      "summary": "had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a huge missile and drone attack on Ukraine, shortly before the second of three short ceasefires marking the Christmas and new year holidays began on Wednesday.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "date": "2026-12-30T23:18:16+00:00",
-      "age": 13.454882012222223,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-          "date": "2026-12-30T23:18:16+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.63,
-      "expanded": "Russia launched a large missile and drone strike on Ukraine just before the second of three short ceasefires for the Christmas and New Year holidays began. U.S. President Donald Trump said his call with Russian President Vladimir Putin left him with a strong feeling that Russia wants peace.",
-      "why": "The attack shows that hostilities continue even during scheduled ceasefires, highlighting the fragility of peace efforts.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
-      "summary": "e risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request.",
-      "source": "Mongabay",
-      "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
-      "date": "2026-12-30T06:00:07+00:00",
-      "age": 30.757382012222223,
-      "sources": [
-        {
-          "name": "Mongabay",
-          "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
-          "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
-          "date": "2026-12-30T06:00:07+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.15
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T10:52:37+00:00",
-      "age": 1.8823820122222221,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-31T10:52:37+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-          "date": "2026-12-31T08:06:57+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 5.45,
-      "expanded": "Al‑Jazeera cameraman Eltayib (or Al‑Tayeb) Hassan was killed when a drone strike hit a hotel in Gedaref, Sudan, according to Al‑Jazeera and BBC reports.",
-      "why": "The incident highlights the risks faced by journalists in conflict zones and the escalation of violence in Sudan.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
-      "summary": "Anthropic has urged AI companies to increase investment in cybersecurity, even if it means slowing down model development.",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
-      "date": "2026-12-31T08:58:53+00:00",
-      "age": 3.777937567777778,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
-          "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
-          "date": "2026-12-31T08:58:53+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.9
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-      "summary": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-31T01:31:00+00:00",
-      "age": 11.24265979,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-          "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-31T01:31:00+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.69,
-      "expanded": "French Prime Minister Sebastien Lecornu said France is experiencing an unprecedented wave of AI‑powered cyberattacks that are occurring on an industrial scale. The most recent attacks targeted the websites of the French National Assembly and a page about parliamentary elections.",
-      "why": "The attacks threaten the integrity and accessibility of key governmental and electoral information.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "California storm forces historic Rose Parade postponement",
-      "summary": "A powerful storm bringing heavy rain, strong winds and flood risks has forced organisers to postpone the iconic New Year's Day parade for the first time in its history.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2026-12-31T06:20:00+00:00",
-      "age": 6.425993123333333,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "California storm forces historic Rose Parade postponement",
-          "url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-31T06:20:00+00:00"
-        },
-        {
-          "name": "PBS NewsHour",
-          "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
-          "url": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
-          "date": "2026-12-31T00:31:26+00:00"
-        }
-      ],
-      "source_count": 2,
-      "malta_relevant": false,
-      "score": 4.32,
-      "expanded": "A severe storm with heavy rain, strong winds and flood risks has caused the Pasadena Tournament of Roses to postpone its New Year’s Day parade, the first time the event has been delayed in its history. Organizers aim to hold the parade on Saturday, Jan. 2, but the exact date remains unconfirmed.",
-      "why": "The postponement marks an unprecedented interruption of a long‑standing cultural tradition, affecting attendees, performers, and the local economy.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "The “impossible” LED breakthrough that could change everything",
-      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
-      "date": "2026-12-29T23:07:29+00:00",
-      "age": 37.634604234444446,
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "title": "The “impossible” LED breakthrough that could change everything",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
-          "date": "2026-12-29T23:07:29+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.0,
-      "expanded": "Scientists used tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light, overcoming a fundamental barrier in electronics. The new LED technology could enable advanced cancer detection, deep‑tissue imaging, and high‑speed data transmission.",
-      "why": "It offers a new class of LEDs that may improve medical imaging and communication technologies.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T11:19:18+00:00",
-      "age": 1.4376597899999999,
-      "sources": [
-        {
-          "name": "BBC News",
-          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-31T11:19:18+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
-          "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-          "date": "2026-12-31T11:12:01+00:00"
-        },
-        {
-          "name": "CBC News",
-          "title": "At least 28 people killed, dozens feared dead after avalanche in Himalayan village in Kashmir",
-          "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-          "date": "2026-12-31T10:43:02+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 3.96,
-      "expanded": "A massive avalanche struck the remote village of Gund Gul Sheikh in Indian Kashmir, killing at least 28 people and leaving more than 60 missing. The village’s access has been cut off for a week due to heavy snowfall, and many houses are believed to be buried.",
-      "why": "The incident highlights the severe winter storm conditions in the region and the ongoing risk to isolated communities.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Bus crash in eastern Turkey kills 23, state media reports",
-      "summary": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss",
-      "date": "2026-12-31T11:05:56+00:00",
-      "age": 1.6604375677777776,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "Bus crash in eastern Turkey kills 23, state media reports",
-          "url": "https://www.cbc.ca/news/world/fatal-bus-crash-turkey-9.7477855?cmp=rss",
-          "date": "2026-12-31T11:05:56+00:00"
-        },
-        {
-          "name": "Deutsche Welle",
-          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
-          "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-31T08:31:00+00:00"
-        },
-        {
-          "name": "Al Jazeera English",
-          "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-          "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-          "date": "2026-12-31T07:17:31+00:00"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-          "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-          "date": "2026-12-31T06:57:46+00:00"
         }
       ],
       "source_count": 4,
       "malta_relevant": false,
-      "score": 3.95,
-      "expanded": "A tour bus traveling on the Erzurum‑Tortum highway in northeastern Turkey fell off the road, plunging about 50 m into a ravine and overturning. The crash killed 23 people and injured 25‑26 others.",
-      "why": "The incident highlights road safety risks on Turkey’s mountainous highways, especially during holiday travel.",
+      "score": 9.64,
+      "expanded": "Russia and Ukraine entered a 48‑hour New Year ceasefire and exchanged 350 prisoners of war each, the largest swap since the war began. Both sides accused the other of violating the truce, yet the pause largely held, though a deadly drone strike was reported in Kharkiv and Ukraine said three people were killed on the first day.",
+      "why": "The ceasefire and prisoner exchange demonstrate limited diplomatic progress amid ongoing conflict, while reported violations highlight the fragility of temporary pauses.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Family killed as Israeli strikes on Gaza continue",
+      "summary": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2027-01-01T12:49:00+00:00",
+      "age": 0.4439573986111111,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Family killed as Israeli strikes on Gaza continue",
+          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2027-01-01T12:49:00+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "14 killed in Israeli strikes on Gaza",
+          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+          "date": "2027-01-01T11:43:12+00:00"
+        },
+        {
+          "name": "CBC News",
+          "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
+          "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
+          "date": "2027-01-01T10:54:22+00:00"
+        }
+      ],
+      "source_count": 3,
+      "malta_relevant": false,
+      "score": 6.99,
+      "expanded": "Israeli air strikes in Gaza killed at least 14 Palestinians, including seven members of a single family and a 4‑year‑old child, according to health officials. The casualties were reported early Friday morning.",
+      "why": "The deaths highlight the ongoing humanitarian impact of the conflict and the continued loss of life amid Israeli operations.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+      "summary": "ld have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+      "date": "2027-01-01T11:00:17+00:00",
+      "age": 2.2559018430555557,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
+          "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
+          "date": "2027-01-01T11:00:17+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.94,
+      "expanded": "The Supreme Court ruled that Pimlico Plumbers had used a legal workaround to classify its engineers as self‑employed, thereby denying them worker rights such as sick pay and holiday entitlement. The firm’s actions were found to contravene a 2018 court decision that had classified at least one engineer as a worker.",
+      "why": "It confirms that the company unlawfully withheld benefits from its engineers, highlighting enforcement of worker status and the importance of proper classification for employee rights.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "summary": "as made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "date": "2027-01-01T10:45:20+00:00",
+      "age": 2.5050685097222223,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+          "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+          "date": "2027-01-01T10:45:20+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.93,
+      "expanded": "The Democratic Republic of the Congo government and the Front for the Refoundation of the Nation (FRN) rebel alliance have agreed to a one‑month ceasefire in the eastern provinces of North Kivu and South Kivu. The pause is described as a ‘humanitarian’ or ‘humanitarian pause’ and is intended to help address the Ebola outbreak that has been difficult to contain amid ongoing conflict.",
+      "why": "It may improve Ebola containment efforts and reduce violence in a region where fighting has hindered public health responses.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
+      "summary": "Alberta’s technology minister says his department is working to enhance and improve its security systems following a cyberattack earlier this month.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655?cmp=rss",
+      "date": "2026-12-31T23:41:11+00:00",
+      "age": 13.574235176388889,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
+          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655?cmp=rss",
+          "date": "2026-12-31T23:41:11+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.62,
+      "expanded": "Alberta’s technology minister said his department is working to enhance and improve its security systems after a cyberattack earlier this month.",
+      "why": "The government is responding to a recent cyberattack by accelerating security upgrades.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Science & Technology",
+      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+      "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases.",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+      "date": "2026-12-31T04:05:50+00:00",
+      "age": 33.16340184305556,
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+          "date": "2026-12-31T04:05:50+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.08,
+      "expanded": "Scientists found rare DNA molecules that can detect “zombie cells,” which are linked to aging and diseases. The discovery was made in mouse cells and may lead to therapies that target these cells in humans.",
+      "why": "Identifying and targeting zombie cells could advance treatments for age‑related diseases.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Politics & Government",
+      "title": "France’s 2027 presidential election has the country and Europe on edge",
+      "summary": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
+      "date": "2027-01-01T06:29:22+00:00",
+      "age": 6.771179620833333,
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "France’s 2027 presidential election has the country and Europe on edge",
+          "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
+          "date": "2027-01-01T06:29:22+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.81,
+      "expanded": "France’s upcoming 2027 presidential election is seen as potentially transformative, with the country weighing radical new agendas against rejecting traditional parties. The outcome could reshape France’s position in Europe and its international role.",
+      "why": "The election’s result may alter France’s influence in European affairs and its global standing.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
+      "summary": "From luxury hotels and supermarkets to banks and money transfers, Cuba's military-run conglomerate GAESA controls much of the island's economy. But how much money does it make, where does it go and why is Washington targeting it?",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
+      "date": "2026-12-31T12:45:44+00:00",
+      "age": 24.498401843055557,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
+          "url": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
+          "date": "2026-12-31T12:45:44+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 4.32,
+      "expanded": "Cuba’s military-run conglomerate GAESA runs a wide range of businesses—from luxury hotels and supermarkets to banks and money‑transfer services—giving it significant influence over the island’s economy. The U.S. has imposed sanctions on GAESA, targeting its operations and financial flows.",
+      "why": "The sanctions aim to curb the military’s economic power and pressure Cuba’s leadership.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Major World Events",
-      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-      "summary": "usiness live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect the American automotive sector from cheap electric vehicles and allay national security concerns.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-      "date": "2026-12-31T10:27:05+00:00",
-      "age": 2.3079375677777776,
+      "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+      "summary": "The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2027-01-01T11:11:00+00:00",
+      "age": 2.0772907319444447,
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-          "date": "2026-12-31T10:27:05+00:00"
-        },
-        {
           "name": "Deutsche Welle",
-          "title": "US: Trump signs bill banning Chinese cars until 2042",
-          "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2026-12-31T08:22:00+00:00"
+          "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+          "url": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2027-01-01T11:11:00+00:00"
         },
         {
-          "name": "ABC News Australia",
-          "title": "US bans Chinese cars until at least 2042",
-          "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
-          "date": "2026-12-31T06:51:37+00:00"
+          "name": "Euronews",
+          "title": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
+          "url": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
+          "date": "2027-01-01T10:37:11+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+          "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+          "date": "2027-01-01T03:16:07+00:00"
         }
       ],
       "source_count": 3,
       "malta_relevant": false,
-      "score": 3.94
+      "score": 3.94,
+      "expanded": "A bar fire at Le Constellation in Crans‑Montana on 1 January 2026 killed 41 people, mostly teenagers and young adults, and left many injured. A year later, mourners gathered at the resort and the Swiss president urged justice and truth as a criminal investigation continues.",
+      "why": "The tragedy highlights safety failures in public venues and the ongoing demand for accountability.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
   "afternoon": [],
