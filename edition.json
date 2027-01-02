@@ -1,308 +1,301 @@
 {
-  "edition_date": "2027-01-01",
-  "generated_at": "2027-01-01T14:15:38.246622+01:00",
+  "edition_date": "2027-01-02",
+  "generated_at": "2027-01-02T12:48:35.943922+01:00",
   "mode": "Source-linked RSS preview; optional AI context, not fact-checked",
   "stories": [
     {
       "cat": "Crime, War & Justice",
-      "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-      "summary": "The war will mark its fifth anniversary in February with no sign the fighting is coming to an end, despite occasional compromises.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
-      "date": "2027-01-01T00:22:07+00:00",
-      "age": 12.892012954166667,
+      "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire",
+      "summary": "Moscow also accused Ukrainian forces of violating the ceasefire more than 4,000 times. A third truce is due to take place between 6 and 8 January to cover Orthodox Christmas.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire",
+      "date": "2027-01-02T08:18:11+00:00",
+      "age": 3.506928871111111,
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
-          "date": "2027-01-01T00:22:07+00:00"
+          "name": "Euronews",
+          "title": "Ukraine says Russian attacks killed 16 during New Year ceasefire",
+          "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire",
+          "date": "2027-01-02T08:18:11+00:00"
         },
         {
           "name": "France 24",
-          "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-          "date": "2026-12-31T21:51:20+00:00"
+          "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+          "date": "2027-01-01T21:59:01+00:00"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+          "date": "2027-01-01T13:26:36+00:00"
         },
         {
           "name": "BBC News",
           "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "date": "2026-12-31T20:15:31+00:00"
-        },
-        {
-          "name": "NPR",
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "date": "2026-12-31T09:56:52+00:00"
         }
       ],
       "source_count": 4,
       "malta_relevant": false,
-      "score": 9.64,
-      "expanded": "Russia and Ukraine entered a 48‑hour New Year ceasefire and exchanged 350 prisoners of war each, the largest swap since the war began. Both sides accused the other of violating the truce, yet the pause largely held, though a deadly drone strike was reported in Kharkiv and Ukraine said three people were killed on the first day.",
-      "why": "The ceasefire and prisoner exchange demonstrate limited diplomatic progress amid ongoing conflict, while reported violations highlight the fragility of temporary pauses.",
+      "score": 12.9,
+      "expanded": "Ukraine reported that Russian attacks during the New Year ceasefire killed 16 people, while Russia and Ukraine both accused each other of violating the truce thousands of times with drone attacks and shelling. The ceasefire, which lasted 48 hours, was largely observed but ended with accusations of breaches.",
+      "why": "The incident highlights ongoing violations of temporary ceasefires in the conflict, affecting civilian safety and undermining trust between the parties.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
     {
       "cat": "Crime, War & Justice",
-      "title": "Family killed as Israeli strikes on Gaza continue",
-      "summary": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2027-01-01T12:49:00+00:00",
-      "age": 0.4439573986111111,
+      "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+      "date": "2027-01-01T21:31:53+00:00",
+      "age": 14.278595537777779,
       "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Family killed as Israeli strikes on Gaza continue",
-          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2027-01-01T12:49:00+00:00"
-        },
         {
           "name": "France 24",
-          "title": "14 killed in Israeli strikes on Gaza",
-          "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-          "date": "2027-01-01T11:43:12+00:00"
+          "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+          "date": "2027-01-01T21:31:53+00:00"
         },
-        {
-          "name": "CBC News",
-          "title": "7 members of the same family among 14 killed in Israeli strikes across Gaza: health officials",
-          "url": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss",
-          "date": "2027-01-01T10:54:22+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 6.99,
-      "expanded": "Israeli air strikes in Gaza killed at least 14 Palestinians, including seven members of a single family and a 4‑year‑old child, according to health officials. The casualties were reported early Friday morning.",
-      "why": "The deaths highlight the ongoing humanitarian impact of the conflict and the continued loss of life amid Israeli operations.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-      "summary": "ld have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
-      "date": "2027-01-01T11:00:17+00:00",
-      "age": 2.2559018430555557,
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-          "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
-          "date": "2027-01-01T11:00:17+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.94,
-      "expanded": "The Supreme Court ruled that Pimlico Plumbers had used a legal workaround to classify its engineers as self‑employed, thereby denying them worker rights such as sick pay and holiday entitlement. The firm’s actions were found to contravene a 2018 court decision that had classified at least one engineer as a worker.",
-      "why": "It confirms that the company unlawfully withheld benefits from its engineers, highlighting enforcement of worker status and the importance of proper classification for employee rights.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Crime, War & Justice",
-      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "summary": "as made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola.",
-      "source": "The Guardian",
-      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "date": "2027-01-01T10:45:20+00:00",
-      "age": 2.5050685097222223,
-      "sources": [
         {
           "name": "The Guardian",
           "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
           "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-          "date": "2027-01-01T10:45:20+00:00"
+          "date": "2027-01-01T15:49:49+00:00"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "malta_relevant": false,
-      "score": 6.93,
-      "expanded": "The Democratic Republic of the Congo government and the Front for the Refoundation of the Nation (FRN) rebel alliance have agreed to a one‑month ceasefire in the eastern provinces of North Kivu and South Kivu. The pause is described as a ‘humanitarian’ or ‘humanitarian pause’ and is intended to help address the Ebola outbreak that has been difficult to contain amid ongoing conflict.",
-      "why": "It may improve Ebola containment efforts and reduce violence in a region where fighting has hindered public health responses.",
+      "score": 8.1,
+      "expanded": "The Democratic Republic of the Congo government and the Front for the Refoundation of the Nation, a Rwanda‑backed rebel alliance, agreed to a one‑month humanitarian ceasefire covering North and South Kivu provinces in eastern DR Congo. The truce is intended to allow humanitarian aid to reach civilians amid ongoing conflict and an Ebola outbreak.",
+      "why": "The pause could improve access to aid and help control the Ebola outbreak in a region where fighting has hindered relief efforts.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     },
-    {
-      "cat": "Politics & Government",
-      "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
-      "summary": "Alberta’s technology minister says his department is working to enhance and improve its security systems following a cyberattack earlier this month.",
-      "source": "CBC News",
-      "url": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655?cmp=rss",
-      "date": "2026-12-31T23:41:11+00:00",
-      "age": 13.574235176388889,
-      "sources": [
-        {
-          "name": "CBC News",
-          "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
-          "url": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655?cmp=rss",
-          "date": "2026-12-31T23:41:11+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 6.62,
-      "expanded": "Alberta’s technology minister said his department is working to enhance and improve its security systems after a cyberattack earlier this month.",
-      "why": "The government is responding to a recent cyberattack by accelerating security upgrades.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Science & Technology",
-      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
-      "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases.",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
-      "date": "2026-12-31T04:05:50+00:00",
-      "age": 33.16340184305556,
-      "sources": [
-        {
-          "name": "ScienceDaily",
-          "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
-          "date": "2026-12-31T04:05:50+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 5.08,
-      "expanded": "Scientists found rare DNA molecules that can detect “zombie cells,” which are linked to aging and diseases. The discovery was made in mouse cells and may lead to therapies that target these cells in humans.",
-      "why": "Identifying and targeting zombie cells could advance treatments for age‑related diseases.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Politics & Government",
-      "title": "France’s 2027 presidential election has the country and Europe on edge",
-      "summary": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course.",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-      "date": "2027-01-01T06:29:22+00:00",
-      "age": 6.771179620833333,
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "France’s 2027 presidential election has the country and Europe on edge",
-          "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-          "date": "2027-01-01T06:29:22+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.81,
-      "expanded": "France’s upcoming 2027 presidential election is seen as potentially transformative, with the country weighing radical new agendas against rejecting traditional parties. The outcome could reshape France’s position in Europe and its international role.",
-      "why": "The election’s result may alter France’s influence in European affairs and its global standing.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Business & Marketing",
-      "title": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
-      "summary": "From luxury hotels and supermarkets to banks and money transfers, Cuba's military-run conglomerate GAESA controls much of the island's economy. But how much money does it make, where does it go and why is Washington targeting it?",
-      "source": "Euronews",
-      "url": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-      "date": "2026-12-31T12:45:44+00:00",
-      "age": 24.498401843055557,
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
-          "url": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
-          "date": "2026-12-31T12:45:44+00:00"
-        }
-      ],
-      "source_count": 1,
-      "malta_relevant": false,
-      "score": 4.32,
-      "expanded": "Cuba’s military-run conglomerate GAESA runs a wide range of businesses—from luxury hotels and supermarkets to banks and money‑transfer services—giving it significant influence over the island’s economy. The U.S. has imposed sanctions on GAESA, targeting its operations and financial flows.",
-      "why": "The sanctions aim to curb the military’s economic power and pressure Cuba’s leadership.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    },
-    {
-      "cat": "Major World Events",
-      "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
-      "summary": "The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them.",
-      "source": "Deutsche Welle",
-      "url": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-xml-mrss",
-      "date": "2027-01-01T11:11:00+00:00",
-      "age": 2.0772907319444447,
-      "sources": [
-        {
-          "name": "Deutsche Welle",
-          "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
-          "url": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-xml-mrss",
-          "date": "2027-01-01T11:11:00+00:00"
-        },
-        {
-          "name": "Euronews",
-          "title": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
-          "url": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
-          "date": "2027-01-01T10:37:11+00:00"
-        },
-        {
-          "name": "France 24",
-          "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-          "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-          "date": "2027-01-01T03:16:07+00:00"
-        }
-      ],
-      "source_count": 3,
-      "malta_relevant": false,
-      "score": 3.94,
-      "expanded": "A bar fire at Le Constellation in Crans‑Montana on 1 January 2026 killed 41 people, mostly teenagers and young adults, and left many injured. A year later, mourners gathered at the resort and the Swiss president urged justice and truth as a criminal investigation continues.",
-      "why": "The tragedy highlights safety failures in public venues and the ongoing demand for accountability.",
-      "story_so_far": "",
-      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
-    }
-  ],
-  "afternoon": [
     {
       "cat": "Crime, War & Justice",
-      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-      "summary": "Russian attacks across Ukraine killed six people and wounded 15 despite a U.S.-brokered ceasefire to mark the New Year holiday, Ukraine's military said Friday.",
-      "source": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
-      "date": "2027-01-01T17:15:55+00:00",
-      "age": 4.326198910833333,
+      "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+      "summary": "resubmitting request to commute death sentences of all 548 people on state’s death row California ’s supreme court has blocked the outgoing governor, Gavin Newsom , from carrying out mass commutations for hundreds of people with death sentences.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+      "date": "2027-01-01T21:32:45+00:00",
+      "age": 14.264151093333334,
       "sources": [
         {
-          "name": "PBS NewsHour",
-          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-          "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
-          "date": "2027-01-01T17:15:55+00:00"
-        },
+          "name": "The Guardian",
+          "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+          "date": "2027-01-01T21:32:45+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.6,
+      "expanded": "California’s Supreme Court has blocked Governor Gavin Newsom’s plan to commute the death sentences of all 548 inmates on the state’s death row, preventing the governor from changing those sentences to life without parole.",
+      "why": "The decision halts a significant clemency effort that would have ended the death penalty for every inmate on California’s death row.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Crime, War & Justice",
+      "title": "Russia, Ukraine accuse each other of ceasefire violations",
+      "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce.",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+      "date": "2027-01-01T16:50:24+00:00",
+      "age": 18.969984426666667,
+      "sources": [
         {
           "name": "France 24",
           "title": "Russia, Ukraine accuse each other of ceasefire violations",
           "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
           "date": "2027-01-01T16:50:24+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 6.47,
+      "expanded": "Ukraine and Russia have each accused the other of violating a US‑mediated New Year ceasefire that began 48 hours ago. Kyiv reports six civilians killed by Russian attacks, while Moscow says Ukraine has committed over 4,000 violations. The truce is set to end later this Friday evening.",
+      "why": "The accusations threaten to destabilize the fragile truce and could lead to renewed hostilities.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Business & Marketing",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T10:51:56+00:00",
+      "age": 0.9444288711111112,
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Middle East conflict could tip world closer to recession, economist warns",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-02T10:51:56+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.97,
+      "expanded": "An economist warns that if the recent escalation involving the US, Israel, and Iran persists, higher energy costs and mortgage rates are likely to follow.",
+      "why": "Such increases could push the global economy nearer to a recession.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "summary": "le communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "date": "2027-01-02T08:00:45+00:00",
+      "age": 3.7974844266666667,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+          "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+          "date": "2027-01-02T08:00:45+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 5.89,
+      "expanded": "The Guardian reports that a proposed UN tax treaty, the Framework Convention on International Tax Cooperation, could require oil and gas companies to contribute to climate finance for vulnerable communities. Rich countries are delaying the treaty due to disputes over existing tax arrangements.",
+      "why": "If adopted, the treaty could generate billions annually for climate‑impacted communities, but delays hinder timely climate finance.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Iran retaliates after US, Israel launch new strikes",
+      "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
+      "source": "Deutsche Welle",
+      "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+      "date": "2027-01-02T11:31:00+00:00",
+      "age": 0.29331776,
+      "sources": [
+        {
+          "name": "Deutsche Welle",
+          "title": "Iran retaliates after US, Israel launch new strikes",
+          "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2027-01-02T11:31:00+00:00"
         },
         {
-          "name": "CBC News",
-          "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
-          "date": "2027-01-01T15:45:47+00:00"
+          "name": "France 24",
+          "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+          "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+          "date": "2027-01-02T02:04:40+00:00"
+        },
+        {
+          "name": "France 24",
+          "title": "US and Israel launch new strikes on Iran as Tehran fires back",
+          "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back",
+          "date": "2027-01-02T00:14:13+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "Live updates: U.S., Israel launch new strikes against Iran",
+          "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+          "date": "2027-01-02T00:00:21+00:00"
+        },
+        {
+          "name": "Euronews",
+          "title": "US and Israel launch strikes against Iran as war resumes across region",
+          "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+          "date": "2027-01-01T23:43:42+00:00"
+        },
+        {
+          "name": "PBS NewsHour",
+          "title": "U.S., Israel launch heavy strikes on Iran as Trump says its Revolutionary Guard is a 'cancer' and 'must be eradicated'",
+          "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+          "date": "2027-01-01T23:16:01+00:00"
+        },
+        {
+          "name": "Deutsche Welle",
+          "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+          "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-xml-mrss",
+          "date": "2027-01-01T22:46:00+00:00"
+        }
+      ],
+      "source_count": 4,
+      "malta_relevant": false,
+      "score": 3.99,
+      "expanded": "Iran’s state media reported explosions across the country, including Tehran, after the U.S. and Israel launched a new wave of joint strikes on Iran. Iran has fired missiles at Israel and Gulf states in retaliation.",
+      "why": "The exchange of attacks raises the risk of a broader regional conflict.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
+      "summary": "Trump has warned that the US \"may go all the way\" in Cuba, suggesting a potential push to topple the island's government.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive",
+      "date": "2027-01-02T09:50:02+00:00",
+      "age": 1.9760955377777776,
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Cuba calls drones targeted in US strikes 'purely defensive'",
+          "url": "https://www.euronews.com/2027/01/02/cuba-calls-drones-targeted-in-us-strikes-purely-defensive",
+          "date": "2027-01-02T09:50:02+00:00"
+        },
+        {
+          "name": "ABC News Australia",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "url": "https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990",
+          "date": "2027-01-01T20:32:05+00:00"
+        },
+        {
+          "name": "BBC News",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+          "date": "2027-01-01T18:18:02+00:00"
         }
       ],
       "source_count": 3,
       "malta_relevant": false,
-      "score": 9.88,
-      "expanded": "Ukraine’s General Staff reported that Russian attacks across the country killed six people and wounded 15 after a U.S.-brokered 48‑hour New Year ceasefire began. Both sides have accused each other of violating the truce, with Moscow claiming Ukraine committed over 4,000 breaches.",
-      "why": "The incidents highlight the fragility of the temporary ceasefire and the ongoing risk of civilian casualties during the conflict.",
+      "score": 3.95,
+      "expanded": "Cuba stated that the drones hit by U.S. strikes were used for defensive purposes, noting the military complex housed up to 30 aerial and 50 naval drones, none intended for offensive use.",
+      "why": "The U.S. strikes on Cuban drone facilities raise concerns about escalating tensions and the potential impact on regional security.",
+      "story_so_far": "",
+      "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
+    },
+    {
+      "cat": "Major World Events",
+      "title": "New laws to prevent lithium-ion battery fires in Ontario are now in effect",
+      "summary": "The province is putting new rules in place surrounding safe storage, charging and disposal of lithium-ion batteries.",
+      "source": "CBC News",
+      "url": "https://www.cbc.ca/news/canada/toronto/new-lithium-ion-battery-rules-9.7464316?cmp=rss",
+      "date": "2027-01-02T09:00:00+00:00",
+      "age": 2.8099844266666665,
+      "sources": [
+        {
+          "name": "CBC News",
+          "title": "New laws to prevent lithium-ion battery fires in Ontario are now in effect",
+          "url": "https://www.cbc.ca/news/canada/toronto/new-lithium-ion-battery-rules-9.7464316?cmp=rss",
+          "date": "2027-01-02T09:00:00+00:00"
+        }
+      ],
+      "source_count": 1,
+      "malta_relevant": false,
+      "score": 3.92,
+      "expanded": "Ontario has enacted new regulations governing the safe storage, charging, and disposal of lithium‑ion batteries to curb the rising number of battery‑related fires.",
+      "why": "The laws aim to protect public safety by reducing fire risks from common rechargeable power sources.",
       "story_so_far": "",
       "explanation_method": "AI-assisted from RSS excerpts; not independently fact-checked"
     }
   ],
+  "afternoon": [],
   "feed_warnings": [
     "Politico Europe: HTTPError: HTTP Error 403: Forbidden",
-    "Hyperallergic: HTTPError: HTTP Error 404: Not Found"
-  ],
-  "afternoon_checked_at": "2027-01-01T22:35:29.316066+01:00"
+    "Hyperallergic: HTTPError: HTTP Error 404: Not Found",
+    "Newsbook: URLError: <urlopen error timed out>"
+  ]
 }
